@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 22 오류 처리와 assert - 반환값으로 실패 알리기, 결과는 포인터로 돌려받기, assert로 가정 확인하기
+ * 스택이 비었다는 신호와 꺼낸 값 0을 어떻게 구별할까요?
  */
 #include <assert.h>
 #include <stdbool.h>

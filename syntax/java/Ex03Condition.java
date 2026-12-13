@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 03 조건문 - if와 else if, 문자열 switch, 삼항 연산자, 조건은 반드시 boolean
+ * 스택에서 값을 꺼내기 전에 어떤 조건부터 확인해야 할까요?
  */
 import java.util.ArrayDeque;
 import java.util.Deque;

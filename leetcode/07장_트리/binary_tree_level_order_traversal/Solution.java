@@ -1,4 +1,5 @@
 // 102. Binary Tree Level Order Traversal
+// 한 층을 시작할 때 큐에 몇 개가 있었는지 먼저 셉니다. 새로 넣은 자식은 다음 층의 몫입니다.
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.List;

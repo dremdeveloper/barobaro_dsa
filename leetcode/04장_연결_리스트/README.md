@@ -1,4 +1,6 @@
-# 04장_연결_리스트
+[전체 목차](../../README.md) / [LeetCode](../README.md) / 04장　 ·　 [책 예제](../../examples/04장_연결_리스트/README.md) · [책 실전 문제](../../practice/04장_연결_리스트/README.md)
+
+# 04장 연결 리스트
 
 노드의 `next` 포인터를 바꾸는 순서를 연습합니다.
 
@@ -6,7 +8,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
 |---|---|---|---|---|
 | 1 | [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | `prev`, `cur`, `next` 세 포인터를 움직이는 연결 리스트의 기본기입니다. 다른 문제의 한 단계로도 자주 쓰입니다. | [열기](reverse_linked_list/) |
 | 2 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | 결과 리스트 앞에 가짜 노드를 두는 방법을 익힙니다. 첫 노드를 따로 처리하는 조건문이 사라집니다. | [열기](merge_two_sorted_lists/) |

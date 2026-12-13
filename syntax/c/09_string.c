@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 09 문자열 - 널 문자로 끝나는 문자 배열, strlen과 sizeof, 복사와 비교, 이어 붙이기, 투 포인터로 뒤집기
+ * 두 문자열을 비교할 때 처음으로 다른 글자는 어디에 있나요?
  */
 #include <stdio.h>
 #include <string.h>

@@ -1,3 +1,5 @@
+[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/08장_우선순위_큐와_힙/README.md)
+
 # 1046. Last Stone Weight
 
 Easy, [LeetCode 문제](https://leetcode.com/problems/last-stone-weight/)
@@ -10,7 +12,7 @@ Easy, [LeetCode 문제](https://leetcode.com/problems/last-stone-weight/)
 
 `[2, 7, 4, 1, 8, 1]`이면 8과 7이 부딪쳐 1이 남고, 이런 식으로 계속해 마지막에 1이 남습니다.
 
-## 파일
+## 풀이가 필요할 때
 
 - [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
 - [solution.c](solution.c): C 풀이

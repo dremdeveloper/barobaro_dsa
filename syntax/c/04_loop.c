@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 04 반복문 - for, while, do-while, break와 continue, 반복 횟수로 시간 복잡도 세기
+ * 같은 반복문을 한 번 더 이어 쓸 때와 안에 넣을 때, 실행 횟수는 어떻게 달라질까요?
  */
 #include <stdio.h>
 

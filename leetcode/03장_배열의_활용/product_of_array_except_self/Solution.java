@@ -1,4 +1,5 @@
 // 238. Product of Array Except Self
+// 한 칸을 기준으로 왼쪽의 곱과 오른쪽의 곱을 모읍니다. 나눗셈이 없어 0이 섞여도 됩니다.
 class Solution {
     public int[] productExceptSelf(int[] nums) {
         int n = nums.length;

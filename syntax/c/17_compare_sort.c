@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 17 비교 함수와 정렬 - 함수 포인터, qsort, 비교 함수 작성 규칙
+ * 점수가 같은 두 사람의 순서를 무엇으로 정할지 먼저 생각해 보세요.
  */
 #include <stdio.h>
 #include <stdlib.h>

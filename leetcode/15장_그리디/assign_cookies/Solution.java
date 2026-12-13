@@ -1,4 +1,5 @@
 // 455. Assign Cookies
+// 가장 작은 과자가 지금 아이에게도 작다면, 뒤에 기다리는 아이에게도 작습니다.
 import java.util.Arrays;
 
 class Solution {

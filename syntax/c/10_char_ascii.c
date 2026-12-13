@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 10 문자와 아스키 코드 - 문자는 정수, 문자로 계산하기, 알파벳 빈도 세기, ctype.h, 카이사르 암호
+ * 소문자 a를 0번 칸에 대응시켰다면 z는 어느 칸에 들어갈까요?
  */
 #include <ctype.h>
 #include <stdio.h>

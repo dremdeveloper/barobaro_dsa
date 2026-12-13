@@ -1,4 +1,6 @@
-# 07장_트리
+[전체 목차](../../README.md) / [LeetCode](../README.md) / 07장　 ·　 [책 예제](../../examples/07장_트리/README.md) · [책 실전 문제](../../practice/07장_트리/README.md)
+
+# 07장 트리
 
 재귀로 서브트리의 답을 모으는 방법과, 큐로 층마다 방문하는 방법을 연습합니다.
 
@@ -6,7 +8,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
 |---|---|---|---|---|
 | 1 | [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | 트리 재귀의 기본 모양입니다. 빈 트리를 끝나는 조건으로 두는 습관을 들입니다. | [열기](maximum_depth_of_binary_tree/) |
 | 2 | [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | 큐로 층을 나눠 방문합니다. 10장의 그래프 BFS로 그대로 이어지는 방법입니다. | [열기](binary_tree_level_order_traversal/) |

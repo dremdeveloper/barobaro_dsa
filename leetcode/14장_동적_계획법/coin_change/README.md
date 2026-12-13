@@ -1,3 +1,5 @@
+[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/14장_동적_계획법/README.md)
+
 # 322. Coin Change
 
 Medium, [LeetCode 문제](https://leetcode.com/problems/coin-change/)
@@ -8,7 +10,7 @@ Medium, [LeetCode 문제](https://leetcode.com/problems/coin-change/)
 
 `amount`를 만드는 데 필요한 동전의 최소 개수를 돌려줍니다. 만들 수 없으면 -1입니다. `coins = [1, 2, 5]`, `amount = 11`이면 5 + 5 + 1로 3개입니다.
 
-## 파일
+## 풀이가 필요할 때
 
 - [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
 - [solution.c](solution.c): C 풀이

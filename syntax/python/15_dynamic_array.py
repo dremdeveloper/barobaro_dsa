@@ -1,5 +1,6 @@
 # Author : 박경록
 # Topic  : 15 동적 배열 - 리스트가 크기를 늘리는 원리, 앞쪽 삭제 비용, deque
+# 다음 원소를 넣을 빈자리가 없을 때 기존 원소를 몇 번 옮기는지 세어 보세요.
 
 from collections import deque
 

@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 15 동적 배열 - vector의 size와 capacity, 재할당, reserve, 재할당 후 포인터 무효화
+ * 다음 원소를 넣을 빈자리가 없을 때 기존 원소를 몇 번 옮기는지 세어 보세요.
  */
 #include <iostream>
 #include <vector>

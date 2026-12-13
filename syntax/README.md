@@ -1,6 +1,8 @@
-# syntax
+[전체 목차](../README.md) / 문법 사전　 ·　 [실행 도움말](../guide/help.md)
 
-책에서 따로 설명하지 않는 문법 가운데 자료구조 공부에 필요한 것을 24개 주제로 골랐습니다.
+# 문법 사전
+
+02장에서 배운 문법을 더 연습하거나, 코드에 낯선 표현이 나왔을 때 찾아볼 수 있는 예제입니다.
 
 같은 내용을 C, 파이썬, C++, 자바로 썼습니다.
 
@@ -27,11 +29,7 @@ syntax/
 
 ## 주제별 파일
 
-표에는 C 파일만 걸었습니다.
-
-같은 번호의 파일이 python/, cpp/, java/에도 있습니다.
-
-자바는 클래스 이름이 숫자로 시작할 수 없어서 `Ex07Array.java`처럼 앞에 Ex를 붙였습니다.
+가령 04장 연결 리스트에서 `Node *next`를 만났다면 **11번 포인터**와 **13번 구조체**부터 보세요. 아래 표에서 같은 주제의 네 언어를 바로 열 수 있습니다.
 
 ### 1부. 기초 문법 (01~10)
 
@@ -39,18 +37,18 @@ syntax/
 
 책을 읽기 전에 한 번 훑어 둡니다.
 
-| 번호 | 주제 | 자료구조와 알고리즘에서 쓰이는 곳 | C 예제 |
+| 번호 | 주제 | 자료구조와 알고리즘에서 쓰이는 곳 | 코드 |
 |---|---|---|---|
-| 01 | 변수와 자료형 | 합계가 int 범위를 넘을 때, 실수 비교 | [01_variable.c](c/01_variable.c) |
-| 02 | 연산자 | 원형 큐의 나머지 연산, 이진 탐색의 가운데 위치 | [02_operator.c](c/02_operator.c) |
-| 03 | 조건문 | 스택이 가득 찼는지, 비었는지 검사 | [03_condition.c](c/03_condition.c) |
-| 04 | 반복문 | 선형 탐색, 반복 횟수로 시간 복잡도 세기 | [04_loop.c](c/04_loop.c) |
-| 05 | 입력과 출력 | 코딩 테스트 입력 읽기, 결과 출력 형식 | [05_input_output.c](c/05_input_output.c) |
-| 06 | 함수 기초 | push, pop처럼 연산을 함수로 나누기 | [06_function.c](c/06_function.c) |
-| 07 | 배열 | 스택, 큐, 힙, 해시 테이블의 저장 공간 | [07_array.c](c/07_array.c) |
-| 08 | 2차원 배열과 격자 | 미로 찾기 지도, 인접 행렬, 동적 계획법 표 | [08_array_2d.c](c/08_array_2d.c) |
-| 09 | 문자열 | 회문 검사, 문자열 비교와 정렬 | [09_string.c](c/09_string.c) |
-| 10 | 문자와 아스키 코드 | 글자 빈도 세기, 문자를 인덱스로 바꾸기 | [10_char_ascii.c](c/10_char_ascii.c) |
+| 01 | 변수와 자료형 | 합계가 int 범위를 넘을 때, 실수 비교 | [C](c/01_variable.c) · [C++](cpp/01_variable.cpp) · [Java](java/Ex01Variable.java) · [Python](python/01_variable.py) |
+| 02 | 연산자 | 원형 큐의 나머지 연산, 이진 탐색의 가운데 위치 | [C](c/02_operator.c) · [C++](cpp/02_operator.cpp) · [Java](java/Ex02Operator.java) · [Python](python/02_operator.py) |
+| 03 | 조건문 | 스택이 가득 찼는지, 비었는지 검사 | [C](c/03_condition.c) · [C++](cpp/03_condition.cpp) · [Java](java/Ex03Condition.java) · [Python](python/03_condition.py) |
+| 04 | 반복문 | 선형 탐색, 반복 횟수로 시간 복잡도 세기 | [C](c/04_loop.c) · [C++](cpp/04_loop.cpp) · [Java](java/Ex04Loop.java) · [Python](python/04_loop.py) |
+| 05 | 입력과 출력 | 코딩 테스트 입력 읽기, 결과 출력 형식 | [C](c/05_input_output.c) · [C++](cpp/05_input_output.cpp) · [Java](java/Ex05InputOutput.java) · [Python](python/05_input_output.py) |
+| 06 | 함수 기초 | push, pop처럼 연산을 함수로 나누기 | [C](c/06_function.c) · [C++](cpp/06_function.cpp) · [Java](java/Ex06Function.java) · [Python](python/06_function.py) |
+| 07 | 배열 | 스택, 큐, 힙, 해시 테이블의 저장 공간 | [C](c/07_array.c) · [C++](cpp/07_array.cpp) · [Java](java/Ex07Array.java) · [Python](python/07_array.py) |
+| 08 | 2차원 배열과 격자 | 미로 찾기 지도, 인접 행렬, 동적 계획법 표 | [C](c/08_array_2d.c) · [C++](cpp/08_array_2d.cpp) · [Java](java/Ex08Array2D.java) · [Python](python/08_array_2d.py) |
+| 09 | 문자열 | 회문 검사, 문자열 비교와 정렬 | [C](c/09_string.c) · [C++](cpp/09_string.cpp) · [Java](java/Ex09String.java) · [Python](python/09_string.py) |
+| 10 | 문자와 아스키 코드 | 글자 빈도 세기, 문자를 인덱스로 바꾸기 | [C](c/10_char_ascii.c) · [C++](cpp/10_char_ascii.cpp) · [Java](java/Ex10CharAscii.java) · [Python](python/10_char_ascii.py) |
 
 ### 2부. 자료구조를 만드는 문법 (11~17)
 
@@ -58,33 +56,33 @@ syntax/
 
 연결 리스트, 트리, 그래프를 다루는 장을 읽을 때 함께 봅니다.
 
-| 번호 | 주제 | 자료구조와 알고리즘에서 쓰이는 곳 | C 예제 |
+| 번호 | 주제 | 자료구조와 알고리즘에서 쓰이는 곳 | 코드 |
 |---|---|---|---|
-| 11 | 포인터와 참조 | 연결 리스트와 트리에서 노드를 잇는 방법 | [11_pointer.c](c/11_pointer.c) |
-| 12 | 함수와 인자 전달 | 노드를 넣고 빼는 함수, 정렬의 swap | [12_argument_passing.c](c/12_argument_passing.c) |
-| 13 | 구조체와 클래스 | 노드 정의 | [13_struct.c](c/13_struct.c) |
-| 14 | 동적 메모리 할당 | 실행 중에 노드를 만들고 해제하기 | [14_dynamic_memory.c](c/14_dynamic_memory.c) |
-| 15 | 동적 배열 | 크기가 늘어나는 스택, 큐, 리스트 | [15_dynamic_array.c](c/15_dynamic_array.c) |
-| 16 | 재귀 호출 | 트리 순회, 분할 정복, 깊이 우선 탐색 | [16_recursion.c](c/16_recursion.c) |
-| 17 | 비교 함수와 정렬 | 정렬, 우선순위 큐의 순서 기준 | [17_compare_sort.c](c/17_compare_sort.c) |
+| 11 | 포인터와 참조 | 연결 리스트와 트리에서 노드를 잇는 방법 | [C](c/11_pointer.c) · [C++](cpp/11_pointer.cpp) · [Java](java/Ex11Pointer.java) · [Python](python/11_pointer.py) |
+| 12 | 함수와 인자 전달 | 노드를 넣고 빼는 함수, 정렬의 swap | [C](c/12_argument_passing.c) · [C++](cpp/12_argument_passing.cpp) · [Java](java/Ex12ArgumentPassing.java) · [Python](python/12_argument_passing.py) |
+| 13 | 구조체와 클래스 | 노드 정의 | [C](c/13_struct.c) · [C++](cpp/13_struct.cpp) · [Java](java/Ex13Struct.java) · [Python](python/13_struct.py) |
+| 14 | 동적 메모리 할당 | 실행 중에 노드를 만들고 해제하기 | [C](c/14_dynamic_memory.c) · [C++](cpp/14_dynamic_memory.cpp) · [Java](java/Ex14DynamicMemory.java) · [Python](python/14_dynamic_memory.py) |
+| 15 | 동적 배열 | 크기가 늘어나는 스택, 큐, 리스트 | [C](c/15_dynamic_array.c) · [C++](cpp/15_dynamic_array.cpp) · [Java](java/Ex15DynamicArray.java) · [Python](python/15_dynamic_array.py) |
+| 16 | 재귀 호출 | 트리 순회, 분할 정복, 깊이 우선 탐색 | [C](c/16_recursion.c) · [C++](cpp/16_recursion.cpp) · [Java](java/Ex16Recursion.java) · [Python](python/16_recursion.py) |
+| 17 | 비교 함수와 정렬 | 정렬, 우선순위 큐의 순서 기준 | [C](c/17_compare_sort.c) · [C++](cpp/17_compare_sort.cpp) · [Java](java/Ex17CompareSort.java) · [Python](python/17_compare_sort.py) |
 
 ### 3부. 알고리즘을 위한 도구 (18~24)
 
 알고리즘 문제를 풀고 내가 짠 코드나 AI가 짠 코드를 검증할 때 씁니다.
 
-| 번호 | 주제 | 자료구조와 알고리즘에서 쓰이는 곳 | C 예제 |
+| 번호 | 주제 | 자료구조와 알고리즘에서 쓰이는 곳 | 코드 |
 |---|---|---|---|
-| 18 | 비트 연산 | 부분 집합 완전 탐색, 상태를 정수 하나에 담기 | [18_bit_operation.c](c/18_bit_operation.c) |
-| 19 | 상수와 열거형 | 자료구조의 최대 크기, 시뮬레이션의 방향 | [19_constant_enum.c](c/19_constant_enum.c) |
-| 20 | 제네릭 | 어떤 자료형이든 담는 스택과 큐 | [20_generic.c](c/20_generic.c) |
-| 21 | 반복자와 순회 | 자료구조의 모든 원소를 같은 방식으로 돌기, 순회하며 지우기 | [21_iterator.c](c/21_iterator.c) |
-| 22 | 오류 처리와 assert | 빈 스택에서 꺼낼 때, 구현 중 가정 확인 | [22_error_handling.c](c/22_error_handling.c) |
-| 23 | 시간 측정과 난수 | 시간 복잡도를 숫자로 확인, 무작위 입력으로 코드 검증 | [23_time_random.c](c/23_time_random.c) |
-| 24 | 표준 라이브러리 자료구조 | 코딩 테스트에서 바로 쓰는 스택, 큐, 힙, 해시 맵 | [24_standard_library.c](c/24_standard_library.c) |
+| 18 | 비트 연산 | 부분 집합 완전 탐색, 상태를 정수 하나에 담기 | [C](c/18_bit_operation.c) · [C++](cpp/18_bit_operation.cpp) · [Java](java/Ex18BitOperation.java) · [Python](python/18_bit_operation.py) |
+| 19 | 상수와 열거형 | 자료구조의 최대 크기, 시뮬레이션의 방향 | [C](c/19_constant_enum.c) · [C++](cpp/19_constant_enum.cpp) · [Java](java/Ex19ConstantEnum.java) · [Python](python/19_constant_enum.py) |
+| 20 | 제네릭 | 어떤 자료형이든 담는 스택과 큐 | [C](c/20_generic.c) · [C++](cpp/20_generic.cpp) · [Java](java/Ex20Generic.java) · [Python](python/20_generic.py) |
+| 21 | 반복자와 순회 | 자료구조의 모든 원소를 같은 방식으로 돌기, 순회하며 지우기 | [C](c/21_iterator.c) · [C++](cpp/21_iterator.cpp) · [Java](java/Ex21Iterator.java) · [Python](python/21_iterator.py) |
+| 22 | 오류 처리와 assert | 빈 스택에서 꺼낼 때, 구현 중 가정 확인 | [C](c/22_error_handling.c) · [C++](cpp/22_error_handling.cpp) · [Java](java/Ex22ErrorHandling.java) · [Python](python/22_error_handling.py) |
+| 23 | 시간 측정과 난수 | 시간 복잡도를 숫자로 확인, 무작위 입력으로 코드 검증 | [C](c/23_time_random.c) · [C++](cpp/23_time_random.cpp) · [Java](java/Ex23TimeRandom.java) · [Python](python/23_time_random.py) |
+| 24 | 표준 라이브러리 자료구조 | 코딩 테스트에서 바로 쓰는 스택, 큐, 힙, 해시 맵 | [C](c/24_standard_library.c) · [C++](cpp/24_standard_library.cpp) · [Java](java/Ex24StandardLibrary.java) · [Python](python/24_standard_library.py) |
 
 ## 파일 읽는 법
 
-모든 파일은 맨 위 주석에 지은이와 주제를, 맨 아래 주석에 입력과 예상 출력을 같은 형식으로 적어 두었습니다.
+각 예제는 맨 위 주석에 지은이와 주제, 생각할 질문을, 맨 아래 주석에 입력과 예상 출력을 같은 형식으로 적어 두었습니다.
 
 ```text
 맨 위   Author : 지은이
@@ -106,8 +104,8 @@ Output을 가린 채 결과를 먼저 예측하고 실행해 봅니다.
 
 | 파일 | 바꿀 곳 | 확인할 것 |
 |---|---|---|
-| [c/07_array.c](c/07_array.c) | 첫 번째 for 문의 조건 `i < n`을 `i <= n`으로 바꾸고, `-fsanitize=address -g`를 붙여 컴파일합니다. | 일반 컴파일에서는 그냥 실행되던 코드가 stack-buffer-overflow 오류와 줄 번호를 내며 멈춥니다. C가 범위를 검사하지 않는다는 말이 무슨 뜻인지 보입니다. |
-| [c/14_dynamic_memory.c](c/14_dynamic_memory.c) | `free_list(head);` 줄을 지우고, 리눅스에서 `-fsanitize=address -g`를 붙여 컴파일합니다. | 프로그램이 끝날 때 노드 3개, 48바이트가 해제되지 않았다는 메모리 누수 보고가 나옵니다. |
+| [c/07_array.c](c/07_array.c) | 첫 번째 for 문의 조건 `i < n`을 `i <= n`으로 바꾸고, `-fsanitize=address -g`를 붙여 컴파일합니다. | 배열 밖을 읽으면 결과가 정의되지 않습니다. 주소 검사기를 켠 실행에서 `stack-buffer-overflow`가 보고되는지 확인합니다. 실험 뒤에는 원상 복구하세요. |
+| [c/14_dynamic_memory.c](c/14_dynamic_memory.c) | `main` 마지막의 `free_list(head);` 줄을 주석으로 바꾸고, 리눅스에서 `-fsanitize=address -g`를 붙여 컴파일합니다. | 프로그램이 끝날 때 노드 3개가 해제되지 않았는지 누수 보고서를 확인합니다. 바이트 수는 환경에 따라 달라집니다. |
 | [c/16_recursion.c](c/16_recursion.c) | `targets` 배열에 40을 추가하고, `fib_memo(30)`을 `fib_memo(40)`으로 바꿉니다. | 실행하기 전에 fib(40)의 호출 횟수를 먼저 예측해 봅니다. 3억 번이 넘어서 실행이 눈에 띄게 느려지는데, fib_memo(40)은 79번이면 끝납니다. |
 | [python/15_dynamic_array.py](python/15_dynamic_array.py) | `[1000, 10000]`을 `[10000, 20000]`으로 바꿉니다. | n이 2배가 되면 1칸씩 늘리는 쪽의 옮긴 횟수는 약 4배가 되고, 2배씩 늘리는 쪽은 약 2배가 됩니다. |
 | [java/Ex11Pointer.java](java/Ex11Pointer.java) | 127과 128을 -128과 -129로 바꿉니다. | 미리 만들어 둔 Integer의 범위가 음수 쪽에서는 어디까지인지 확인합니다. |
@@ -124,11 +122,11 @@ C는 프로그래머가 직접 받고 돌려줍니다.
 
 | 개념 | C | Python | C++ | Java |
 |---|---|---|---|---|
-| 정수의 크기 | `int` 4바이트, `long`은 운영체제마다 다름 | 제한 없음 | C와 같음 | `int` 4바이트, `long` 8바이트로 고정 |
+| 정수의 크기 | 이 예제 환경에서 `int`는 4바이트, `long`은 환경에 따라 다름 | 제한 없음 | C와 같음 | `int` 4바이트, `long` 8바이트로 고정 |
 | -7을 2로 나눈 몫과 나머지 | -3, -1 | -4, 1 (`//`, `%`) | -3, -1 | -3, -1 (`Math.floorMod`로 1) |
 | 아무것도 가리키지 않는 값 | `NULL` | `None` | `nullptr` | `null` |
 | 배열 길이 | 따로 변수에 저장 | `len(a)` | `v.size()` | `a.length` |
-| 범위를 벗어난 인덱스 | 오류 없이 다른 메모리에 접근 | `IndexError` | `[]`는 검사 없이 접근, `at()`은 예외 | `ArrayIndexOutOfBoundsException` |
+| 범위를 벗어난 인덱스 | 정의되지 않은 동작 | 범위 밖이면 `IndexError`, 음수 인덱스는 뒤에서부터 셈 | `vector`의 `[]`로 범위를 벗어나면 정의되지 않은 동작, `at()`은 예외 | `ArrayIndexOutOfBoundsException` |
 | 문자열 | `'\0'`으로 끝나는 문자 배열 | 바꿀 수 없는 `str` | 바꿀 수 있는 `string` | 바꿀 수 없는 `String`, 만들 때는 `StringBuilder` |
 | 노드 정의 | 구조체와 포인터 | 클래스 | 구조체와 포인터 | 클래스 |
 | 메모리 해제 | `free` | 자동 (참조 수 세기와 가비지 컬렉터) | `delete`, `delete[]` | 자동 (가비지 컬렉터) |
@@ -141,6 +139,8 @@ C는 프로그래머가 직접 받고 돌려줍니다.
 | 실패를 알리는 방법 | 반환값 | 예외 | 예외 또는 `optional` | 예외 또는 `null` |
 
 ## 실행 방법
+
+아래 명령은 선택한 언어의 폴더에서 실행합니다. `run.py`는 본문과 실전 문제용입니다.
 
 | 언어 | 명령 | 필요한 버전 |
 |---|---|---|

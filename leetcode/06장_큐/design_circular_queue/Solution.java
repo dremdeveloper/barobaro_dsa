@@ -1,4 +1,5 @@
 // 622. Design Circular Queue
+// 현재 개수를 따로 세면 배열을 한 칸 비워 두지 않아도 꽉 찬 상태와 빈 상태를 구별합니다.
 class MyCircularQueue {
     private final int[] data;
     private int front;

@@ -1,4 +1,5 @@
 // 98. Validate Binary Search Tree
+// 부모와의 비교만으로는 부족합니다. 왼쪽으로 내려갈 때는 조상에서 정한 상한도 지켜야 합니다.
 class Solution {
     public boolean isValidBST(TreeNode root) {
         return check(root, Long.MIN_VALUE, Long.MAX_VALUE);

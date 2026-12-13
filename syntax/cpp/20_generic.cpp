@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 20 제네릭 - 함수 템플릿, 클래스 템플릿으로 만든 스택, 자료형 검사는 컴파일할 때
+ * 정수를 문자열로 바꾸더라도 그대로 쓸 수 있는 부분을 찾아보세요.
  */
 #include <iostream>
 #include <stdexcept>

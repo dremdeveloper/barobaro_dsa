@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 18 비트 연산 - &, |, ^, ~, 시프트, bitset으로 2진수 보기, 비트 기술, 부분 집합 나열
+ * 원소가 세 개인 집합에서 101이라는 이진수는 어떤 두 원소를 고른 걸까요?
  */
 #include <bitset>
 #include <iostream>

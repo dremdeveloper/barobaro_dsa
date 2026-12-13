@@ -1,4 +1,5 @@
 // 70. Climbing Stairs
+// 3칸을 오르는 마지막 걸음은 한 칸 또는 두 칸입니다. 직전 두 계단의 답만 있으면 됩니다.
 
 class Solution {
     public int climbStairs(int n) {

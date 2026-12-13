@@ -1,5 +1,6 @@
 # Author : 박경록
 # Topic  : 24 표준 라이브러리 자료구조 - list 스택, deque 큐, heapq 우선순위 큐, dict와 defaultdict, Counter, set, bisect
+# 1, 3, 2를 넣은 뒤 스택과 큐에서 각각 어떤 값이 먼저 나올지 생각해 보세요.
 import bisect
 import heapq
 from collections import Counter, defaultdict, deque

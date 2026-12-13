@@ -1,4 +1,6 @@
-# 06장_큐
+[전체 목차](../../README.md) / [LeetCode](../README.md) / 06장　 ·　 [책 예제](../../examples/06장_큐/README.md) · [책 실전 문제](../../practice/06장_큐/README.md)
+
+# 06장 큐
 
 먼저 들어온 것을 먼저 꺼내는 큐를 직접 만들고 활용합니다.
 
@@ -6,7 +8,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
 |---|---|---|---|---|
 | 1 | [933. Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | 오래된 것부터 버리는 상황이 큐와 맞아떨어지는 것을 확인합니다. 구간 경계를 포함하는지 따지는 연습도 됩니다. | [열기](number_of_recent_calls/) |
 | 2 | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | 스택 두 개로 순서를 뒤집어 큐를 만듭니다. 분할 상환 O(1)이 무슨 뜻인지 이해하기 좋은 문제입니다. | [열기](implement_queue_using_stacks/) |

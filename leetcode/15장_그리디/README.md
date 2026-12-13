@@ -1,4 +1,6 @@
-# 15장_그리디
+[전체 목차](../../README.md) / [LeetCode](../README.md) / 15장　 ·　 [책 예제](../../examples/15장_그리디/README.md) · [책 실전 문제](../../practice/15장_그리디/README.md)
+
+# 15장 그리디
 
 그리디는 매 순간 가장 좋아 보이는 선택을 하고 되돌아보지 않는 방법입니다.
 
@@ -6,7 +8,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
 |---|---|---|---|---|
 | 1 | [455. Assign Cookies](https://leetcode.com/problems/assign-cookies/) | Easy | 정렬한 뒤 작은 것끼리 짝을 맞추는 기본 그리디입니다. 왜 낭비가 없는지 설명해 보는 연습이 됩니다. | [열기](assign_cookies/) |
 | 2 | [860. Lemonade Change](https://leetcode.com/problems/lemonade-change/) | Easy | 선택지가 한 군데뿐인 짧은 문제입니다. 어느 쪽을 먼저 써야 하는지 반례로 확인합니다. | [열기](lemonade_change/) |

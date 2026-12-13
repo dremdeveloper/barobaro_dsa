@@ -1,4 +1,5 @@
 /* 189. Rotate Array */
+// 5칸을 7번 회전한 결과는 2번 회전한 결과와 같습니다. 먼저 실제 이동할 칸 수를 구합니다.
 
 static void reverse(int *nums, int left, int right) {
     while (left < right) {

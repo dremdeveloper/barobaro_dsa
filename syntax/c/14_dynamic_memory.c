@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 14 동적 메모리 할당 - malloc, calloc, free, 노드 만들고 해제하기
+ * 노드 하나를 더 만들었다고 생각해 보세요. 마지막으로 그 노드를 가리키는 곳은 어디인가요?
  */
 #include <stdio.h>
 #include <stdlib.h>

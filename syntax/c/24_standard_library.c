@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 24 표준 라이브러리 자료구조 - C에는 없는 것, qsort와 bsearch, 배열로 바로 쓰는 스택과 큐
+ * 1, 3, 2를 넣은 뒤 스택과 큐에서 각각 어떤 값이 먼저 나올지 생각해 보세요.
  */
 #include <stdio.h>
 #include <stdlib.h>

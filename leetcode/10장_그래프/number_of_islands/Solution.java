@@ -1,4 +1,5 @@
 // 200. Number of Islands
+// 땅 한 칸을 발견하면 붙어 있는 땅을 한꺼번에 표시합니다. 대각선으로만 닿은 땅은 따로 셉니다.
 import java.util.ArrayDeque;
 import java.util.Queue;
 

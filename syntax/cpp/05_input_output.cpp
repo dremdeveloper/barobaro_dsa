@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 05 입력과 출력 - cin과 cout, 빠른 입출력 설정, 숫자 다음에 getline, 출력 서식, endl과 '\n'
+ * 입력 예의 첫 줄은 숫자의 개수입니다. 두 번째 줄의 숫자 수와 맞춰 보세요.
  */
 #include <iomanip>
 #include <iostream>

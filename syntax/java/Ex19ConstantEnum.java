@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 19 상수와 열거형 - static final 상수, 필드와 메서드를 가진 enum, values와 ordinal, 방향 회전 시뮬레이션
+ * 동서남북을 숫자로 바꿀 때 순서까지 정해 두면 방향 전환을 계산할 수 있습니다.
  */
 public class Ex19ConstantEnum {
     /* static final을 붙인 필드는 한 번 정하면 바꿀 수 없는 상수입니다. 이름은 대문자와 밑줄로 짓는 것이 관례입니다. */

@@ -1,3 +1,5 @@
+[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/12장_백트래킹/README.md)
+
 # 39. Combination Sum
 
 Medium, [LeetCode 문제](https://leetcode.com/problems/combination-sum/)
@@ -10,7 +12,7 @@ Medium, [LeetCode 문제](https://leetcode.com/problems/combination-sum/)
 
 `candidates = [2, 3, 6, 7]`, `target = 7`이면 `[2, 2, 3]`과 `[7]`입니다.
 
-## 파일
+## 풀이가 필요할 때
 
 - [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
 - [solution.c](solution.c): C 풀이

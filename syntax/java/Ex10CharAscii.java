@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 10 문자와 아스키 코드 - char는 2바이트 정수, 문자로 계산하기, 알파벳 빈도 세기, Character 메서드, 카이사르 암호
+ * 소문자 a를 0번 칸에 대응시켰다면 z는 어느 칸에 들어갈까요?
  */
 public class Ex10CharAscii {
     public static void main(String[] args) {

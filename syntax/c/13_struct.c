@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 13 구조체와 클래스 - 구조체 정의, typedef, 멤버 접근, 자기 참조 구조체
+ * 연결 리스트의 노드에서 값과 다음 노드로 가는 연결을 각각 찾아보세요.
  */
 #include <stdio.h>
 #include <string.h>

@@ -1,4 +1,5 @@
 # 215. Kth Largest Element in an Array
+# 같은 값도 따로 셉니다. 9, 9, 4에서 두 번째로 큰 값은 9입니다.
 import heapq
 from typing import List
 

@@ -1,4 +1,5 @@
 /* 933. Number of Recent Calls */
+// 시각이 3001이면 1에 들어온 요청도 아직 셉니다. 왼쪽 경계와 같은 요청은 버리지 않습니다.
 #include <stdlib.h>
 
 #define MAX_CALLS 10000     /* 문제에서 ping은 최대 10^4번 호출됩니다. */

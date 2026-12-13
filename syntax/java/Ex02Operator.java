@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 02 연산자 - 나눗셈과 나머지, floorMod, 증감 연산자, 단락 평가, 가운데 위치 계산의 오버플로
+ * 원형 큐의 마지막 칸에서 1을 더한 뒤 칸 수로 나눈 나머지를 구해 보세요.
  */
 public class Ex02Operator {
     public static void main(String[] args) {

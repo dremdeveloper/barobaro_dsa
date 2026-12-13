@@ -1,4 +1,6 @@
-# 10장_그래프
+[전체 목차](../../README.md) / [LeetCode](../README.md) / 10장　 ·　 [책 예제](../../examples/10장_그래프/README.md) · [책 실전 문제](../../practice/10장_그래프/README.md)
+
+# 10장 그래프
 
 간선 목록을 인접 리스트로 바꾸고, BFS로 탐색하는 연습을 합니다.
 
@@ -6,7 +8,7 @@ LeetCode 그래프 문제는 대부분 간선 목록으로 주어지고, 격자�
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
 |---|---|---|---|---|
 | 1 | [1971. Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | 간선 목록을 인접 리스트로 바꾸고 BFS를 하는 그래프 문제의 기본 모양입니다. 정점이 많아 인접 행렬을 쓸 수 없는 이유도 확인합니다. | [열기](find_if_path_exists_in_graph/) |
 | 2 | [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | 격자를 그래프로 보고 연결 요소를 셉니다. 방향 배열로 상하좌우를 도는 방법과 방문 표시 시점을 익힙니다. | [열기](number_of_islands/) |

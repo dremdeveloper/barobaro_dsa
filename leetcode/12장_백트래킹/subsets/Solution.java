@@ -1,4 +1,5 @@
 // 78. Subsets
+// 아무것도 고르지 않은 상태도 부분집합입니다. 첫 호출에서 빈 집합을 빠뜨리지 마세요.
 import java.util.ArrayList;
 import java.util.List;
 

@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 09 문자열 - std::string, 글자 바꾸기, substr과 find, 비교, 뒤집기, 숫자와 문자열 변환
+ * 두 문자열을 비교할 때 처음으로 다른 글자는 어디에 있나요?
  */
 #include <algorithm>
 #include <iostream>

@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 22 오류 처리와 assert - throw와 try-catch, 표준 예외 클래스, optional로 값이 없음을 알리기, assert
+ * 스택이 비었다는 신호와 꺼낸 값 0을 어떻게 구별할까요?
  */
 #include <cassert>
 #include <iostream>

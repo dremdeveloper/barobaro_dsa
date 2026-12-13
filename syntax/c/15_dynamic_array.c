@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 15 동적 배열 - realloc으로 크기 늘리기, 1칸씩 늘릴 때와 2배씩 늘릴 때의 비용
+ * 다음 원소를 넣을 빈자리가 없을 때 기존 원소를 몇 번 옮기는지 세어 보세요.
  */
 #include <stdio.h>
 #include <stdlib.h>

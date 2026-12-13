@@ -1,4 +1,5 @@
 // 1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance (플로이드-워셜)
+// 같은 수의 도시를 갈 수 있다면 번호가 더 큰 도시를 남깁니다. 자기 자신은 제외합니다.
 class Solution {
     private static final int INF = 100_000_000;
 

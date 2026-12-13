@@ -1,4 +1,5 @@
 # 1971. Find if Path Exists in Graph
+# 한 간선을 어느 쪽에서도 건널 수 있습니다. 두 정점 모두의 이웃 목록에 기록합니다.
 from collections import deque
 from typing import List
 

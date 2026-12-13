@@ -1,5 +1,6 @@
 # Author : 박경록
 # Topic  : 20 제네릭 - 덕 타이핑, 어떤 자료형이든 담는 스택, 타입 힌트와 TypeVar, 타입 힌트는 검사하지 않는다는 점
+# 정수를 문자열로 바꾸더라도 그대로 쓸 수 있는 부분을 찾아보세요.
 from typing import Generic, List, TypeVar
 
 

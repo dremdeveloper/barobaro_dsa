@@ -1,4 +1,5 @@
 # 198. House Robber
+# 이번 집을 고르면 직전 집은 건너뛰어야 합니다. 이번 집을 건너뛰면 앞의 두 경우를 모두 비교합니다.
 from typing import List
 
 

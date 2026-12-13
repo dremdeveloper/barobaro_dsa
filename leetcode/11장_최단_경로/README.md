@@ -1,4 +1,6 @@
-# 11장_최단_경로
+[전체 목차](../../README.md) / [LeetCode](../README.md) / 11장　 ·　 [책 예제](../../examples/11장_최단_경로/README.md) · [책 실전 문제](../../practice/11장_최단_경로/README.md)
+
+# 11장 최단 경로
 
 최단 경로 알고리즘 세 가지를 문제 하나씩에 맞춰 씁니다.
 
@@ -6,7 +8,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
 |---|---|---|---|---|
 | 1 | [743. Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | 다익스트라를 그대로 쓰는 문제입니다. C는 배열 버전, Java와 Python은 우선순위 큐 버전으로 풀어 두 방식을 비교할 수 있습니다. | [열기](network_delay_time/) |
 | 2 | [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | 경유 횟수 제한 때문에 다익스트라가 아니라 벨만-포드를 써야 합니다. 바퀴마다 지난 값만 쓰는 이유를 확인합니다. | [열기](cheapest_flights_within_k_stops/) |

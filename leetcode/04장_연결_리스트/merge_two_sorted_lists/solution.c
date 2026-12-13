@@ -1,4 +1,6 @@
 /* 21. Merge Two Sorted Lists */
+// 두 리스트 중 앞의 값이 더 작은 쪽에서 한 노드만 옮깁니다. 한쪽이 끝나면 남은 줄을 통째로 잇습니다.
+#include <stddef.h>  // NULL
 
 /*
  * struct ListNode {

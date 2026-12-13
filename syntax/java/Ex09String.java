@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 09 문자열 - 바꿀 수 없는 String, equals와 ==, StringBuilder, substring과 indexOf, 정렬로 애너그램 확인
+ * 두 문자열을 비교할 때 처음으로 다른 글자는 어디에 있나요?
  */
 import java.util.Arrays;
 

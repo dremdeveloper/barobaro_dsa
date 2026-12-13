@@ -1,4 +1,5 @@
 /* 88. Merge Sorted Array */
+// 뒤쪽 빈칸부터 큰 값을 채우면 아직 읽지 않은 앞쪽 숫자를 덮어쓰지 않습니다.
 
 void merge(int* nums1, int nums1Size, int m, int* nums2, int nums2Size, int n) {
     int i = m - 1;          /* nums1에서 아직 옮기지 않은 마지막 값 */

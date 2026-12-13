@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 23 시간 측정과 난수 - srand와 rand, 씨앗 값, clock으로 실행 시간 재기, 무작위 입력으로 두 정렬 결과 비교하기
+ * 같은 입력으로 두 알고리즘을 비교하려면 난수를 언제 만들어 두어야 할까요?
  */
 #include <stdio.h>
 #include <stdlib.h>

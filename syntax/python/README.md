@@ -1,4 +1,6 @@
-# python
+[전체 목차](../../README.md) / [문법 사전](../README.md) / Python
+
+# Python 문법 예제
 
 책의 C 코드와 같은 내용을 파이썬으로 옮긴 문법 예제 24개입니다.
 

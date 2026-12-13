@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 03 조건문 - if와 else if, switch와 break, 삼항 연산자, 0이 아닌 값은 참
+ * 스택에서 값을 꺼내기 전에 어떤 조건부터 확인해야 할까요?
  */
 #include <stdio.h>
 

@@ -1,4 +1,5 @@
 /* 703. Kth Largest Element in a Stream */
+// 상위 k개만 남겨 두면 그중 가장 작은 값이 지금의 k번째로 큰 값입니다.
 #include <stdlib.h>
 
 /* 지금까지 본 값 중 큰 값 k개만 담는 최소 힙입니다. heap[0]이 k번째로 큰 값입니다. */

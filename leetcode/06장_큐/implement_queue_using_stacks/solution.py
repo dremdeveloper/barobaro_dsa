@@ -1,4 +1,5 @@
 # 232. Implement Queue using Stacks
+# 꺼내는 쪽 스택에 값이 남아 있을 때 옮기면 새 값이 먼저 나옵니다. 비었을 때만 옮깁니다.
 
 
 class MyQueue:

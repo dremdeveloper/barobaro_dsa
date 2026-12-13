@@ -1,5 +1,6 @@
 # Author : 박경록
 # Topic  : 04 반복문 - range, enumerate와 zip, while, break와 continue, for-else, 반복 횟수 세기
+# 같은 반복문을 한 번 더 이어 쓸 때와 안에 넣을 때, 실행 횟수는 어떻게 달라질까요?
 
 # range(끝)은 0부터 끝 바로 앞까지, range(시작, 끝, 간격)은 간격만큼 건너뛰며 만듭니다. 끝 값은 포함되지 않습니다.
 print("[1] range")

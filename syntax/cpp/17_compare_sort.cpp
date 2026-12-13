@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 17 비교 함수와 정렬 - std::sort, 비교 함수, 람다, 엄격한 비교 규칙, stable_sort
+ * 점수가 같은 두 사람의 순서를 무엇으로 정할지 먼저 생각해 보세요.
  */
 #include <algorithm>
 #include <climits>

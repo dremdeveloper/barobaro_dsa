@@ -1,4 +1,5 @@
 # 743. Network Delay Time (다익스트라, 우선순위 큐 버전)
+# 각 정점의 가장 빠른 도착 시각을 구한 뒤, 그중 가장 늦은 시각을 찾습니다. 못 간 곳이 있으면 -1입니다.
 import heapq
 from typing import List
 

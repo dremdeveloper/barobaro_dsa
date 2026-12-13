@@ -1,4 +1,5 @@
 # 787. Cheapest Flights Within K Stops (벨만-포드)
+# 경유지가 k개면 비행기는 최대 k + 1번 탑니다. 한 차례에는 직전 차례의 비용만 참조합니다.
 from typing import List
 
 

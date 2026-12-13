@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 15 동적 배열 - 배열을 직접 늘리기, ArrayList, 앞쪽 삭제 비용, ArrayDeque
+ * 다음 원소를 넣을 빈자리가 없을 때 기존 원소를 몇 번 옮기는지 세어 보세요.
  */
 import java.util.ArrayDeque;
 import java.util.ArrayList;
