@@ -4,7 +4,7 @@
 
 ## array_sum
 
-[배열 원소를 반복문으로 더하기](array_sum.c)
+[배열 원소를 반복문으로 더하기](c/array_sum.c)
 
 ```sh
 python3 run.py array_sum
@@ -16,7 +16,7 @@ python3 run.py array_sum
 
 ## pointer_basic
 
-[포인터로 다른 변수의 값을 읽고 바꾸기](pointer_basic.c)
+[포인터로 다른 변수의 값을 읽고 바꾸기](c/pointer_basic.c)
 
 ```sh
 python3 run.py pointer_basic
@@ -29,7 +29,7 @@ python3 run.py pointer_basic
 
 ## call_by_value
 
-[함수에 넘긴 값과 원본 비교하기](call_by_value.c)
+[함수에 넘긴 값과 원본 비교하기](c/call_by_value.c)
 
 ```sh
 python3 run.py call_by_value
@@ -41,7 +41,7 @@ python3 run.py call_by_value
 
 ## array_vs_pointer
 
-[배열 이름과 포인터 변수에 `sizeof`를 썼을 때의 차이](array_vs_pointer.c)
+[배열 이름과 포인터 변수에 `sizeof`를 썼을 때의 차이](c/array_vs_pointer.c)
 
 ```sh
 python3 run.py array_vs_pointer
@@ -56,7 +56,7 @@ python3 run.py array_vs_pointer
 
 ## student_without_struct
 
-[구조체 없이 학생 한 명의 점수와 학점 다루기](student_without_struct.c)
+[구조체 없이 학생 한 명의 점수와 학점 다루기](c/student_without_struct.c)
 
 ```sh
 python3 run.py student_without_struct
@@ -68,7 +68,7 @@ python3 run.py student_without_struct
 
 ## student_without_struct_5
 
-[구조체 없이 학생 두 명의 정보 저장하기](student_without_struct_5.c)
+[구조체 없이 학생 두 명의 정보 저장하기](c/student_without_struct_5.c)
 
 ```sh
 python3 run.py student_without_struct_5
@@ -81,7 +81,7 @@ python3 run.py student_without_struct_5
 
 ## struct_define
 
-[구조체를 정의하고 변수를 선언하는 여섯 가지 방법](struct_define.c)
+[구조체를 정의하고 변수를 선언하는 여섯 가지 방법](c/struct_define.c)
 
 ```sh
 python3 run.py struct_define
@@ -91,7 +91,7 @@ python3 run.py struct_define
 
 ## struct_member
 
-[구조체 멤버를 `.`으로 읽고 바꾸기](struct_member.c)
+[구조체 멤버를 `.`으로 읽고 바꾸기](c/struct_member.c)
 
 ```sh
 python3 run.py struct_member
@@ -104,7 +104,7 @@ python3 run.py struct_member
 
 ## struct_pointer
 
-[구조체 주소를 넘겨 함수 안에서 원본 바꾸기](struct_pointer.c)
+[구조체 주소를 넘겨 함수 안에서 원본 바꾸기](c/struct_pointer.c)
 
 ```sh
 python3 run.py struct_pointer
@@ -116,7 +116,7 @@ python3 run.py struct_pointer
 
 ## fibonacci_recursive
 
-[재귀 함수로 피보나치 수 구하기](fibonacci_recursive.c)
+[재귀 함수로 피보나치 수 구하기](c/fibonacci_recursive.c)
 
 ```sh
 python3 run.py fibonacci_recursive
@@ -128,7 +128,7 @@ python3 run.py fibonacci_recursive
 
 ## sum_recursive
 
-[5부터 0까지 호출하고 돌아오며 더하기](sum_recursive.c)
+[5부터 0까지 호출하고 돌아오며 더하기](c/sum_recursive.c)
 
 ```sh
 python3 run.py sum_recursive
@@ -142,7 +142,7 @@ python3 run.py sum_recursive
 
 ## malloc_free
 
-[`malloc`으로 힙에 공간을 받고 `free`로 돌려주기](malloc_free.c)
+[`malloc`으로 힙에 공간을 받고 `free`로 돌려주기](c/malloc_free.c)
 
 ```sh
 python3 run.py malloc_free

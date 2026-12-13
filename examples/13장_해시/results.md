@@ -4,7 +4,7 @@
 
 ## multiplication_hash
 
-[`key × 0.618034`의 소수 부분에 8을 곱해 버킷을 고르는 곱셈법 해시](multiplication_hash.c)
+[`key × 0.618034`의 소수 부분에 8을 곱해 버킷을 고르는 곱셈법 해시](c/multiplication_hash.c)
 
 ```sh
 python3 run.py multiplication_hash
@@ -16,7 +16,7 @@ python3 run.py multiplication_hash
 
 ## chaining_hash
 
-[나머지 연산(`key % 7`)으로 버킷을 고르고, 충돌한 키를 연결 리스트 앞에 붙이는 체이닝 해시](chaining_hash.c)
+[나머지 연산(`key % 7`)으로 버킷을 고르고, 충돌한 키를 연결 리스트 앞에 붙이는 체이닝 해시](c/chaining_hash.c)
 
 ```sh
 python3 run.py chaining_hash

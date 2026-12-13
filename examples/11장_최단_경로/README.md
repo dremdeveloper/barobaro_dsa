@@ -2,9 +2,9 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 11.2 | [다익스트라](dijkstra.c) | [출력](results.md#dijkstra) |
-| 11.3 | [벨만-포드](bellman_ford.c) | [출력](results.md#bellman_ford) |
-| 11.4 | [플로이드-워셜](floyd_warshall.c) | [출력](results.md#floyd_warshall) |
+| 11.2 | [다익스트라](c/dijkstra.c) | [출력](results.md#dijkstra) |
+| 11.3 | [벨만-포드](c/bellman_ford.c) | [출력](results.md#bellman_ford) |
+| 11.4 | [플로이드-워셜](c/floyd_warshall.c) | [출력](results.md#floyd_warshall) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -13,11 +13,13 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 다익스트라 | [C++](dijkstra.cpp) | [Java](Dijkstra.java) | [Python](dijkstra.py) |
-| 벨만-포드 | [C++](bellman_ford.cpp) | [Java](BellmanFord.java) | [Python](bellman_ford.py) |
-| 플로이드-워셜 | [C++](floyd_warshall.cpp) | [Java](FloydWarshall.java) | [Python](floyd_warshall.py) |
+| 다익스트라 | [C++](cpp/dijkstra.cpp) | [Java](java/Dijkstra.java) | [Python](python/dijkstra.py) |
+| 벨만-포드 | [C++](cpp/bellman_ford.cpp) | [Java](java/BellmanFord.java) | [Python](python/bellman_ford.py) |
+| 플로이드-워셜 | [C++](cpp/floyd_warshall.cpp) | [Java](java/FloydWarshall.java) | [Python](python/floyd_warshall.py) |
 
 </details>
+
+세 예제의 입력 파일(`.in`)은 모두 `11장_최단_경로`에 있습니다. 네 언어가 같은 파일을 읽습니다.
 
 첫 줄에는 정점 수와 간선 수를 쓰고, 이어서 각 간선을 `출발 도착 가중치` 순으로 씁니다. 마지막 줄에는 [다익스트라](dijkstra.in)와 [벨만-포드](bellman_ford.in)는 출발 정점만, [플로이드-워셜](floyd_warshall.in)은 출발 정점과 도착 정점을 씁니다.
 
@@ -25,7 +27,7 @@
 
 0번에서 1번까지 바로 가면 비용이 4입니다. 3번을 거치면 2 + 1 = 3입니다. 다익스트라의 출력에 `prev = 3`이 찍히는 이유입니다.
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`dijkstra.c`](dijkstra.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`dijkstra.c`](c/dijkstra.c)를 실행합니다.
 
 ```sh
 python3 run.py dijkstra

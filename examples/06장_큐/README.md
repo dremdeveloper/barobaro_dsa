@@ -2,10 +2,10 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 06.2 | [선형 큐](array_queue.c) | [출력](results.md#array_queue) |
-| 06.3 | [인덱스를 처음으로 되돌리기](modulo_index.c) | [출력](results.md#modulo_index) |
-| 06.3 | [원형 큐](circular_queue.c) | [출력](results.md#circular_queue) |
-| 06.4 | [연결 리스트로 만든 큐](linked_list_queue.c) | [출력](results.md#linked_list_queue) |
+| 06.2 | [선형 큐](c/array_queue.c) | [출력](results.md#array_queue) |
+| 06.3 | [인덱스를 처음으로 되돌리기](c/modulo_index.c) | [출력](results.md#modulo_index) |
+| 06.3 | [원형 큐](c/circular_queue.c) | [출력](results.md#circular_queue) |
+| 06.4 | [연결 리스트로 만든 큐](c/linked_list_queue.c) | [출력](results.md#linked_list_queue) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -14,10 +14,10 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 선형 큐 | [C++](array_queue.cpp) | [Java](ArrayQueue.java) | [Python](array_queue.py) |
-| 인덱스를 처음으로 되돌리기 | [C++](modulo_index.cpp) | [Java](ModuloIndex.java) | [Python](modulo_index.py) |
-| 원형 큐 | [C++](circular_queue.cpp) | [Java](CircularQueue.java) | [Python](circular_queue.py) |
-| 연결 리스트로 만든 큐 | [C++](linked_list_queue.cpp) | [Java](LinkedListQueue.java) | [Python](linked_list_queue.py) |
+| 선형 큐 | [C++](cpp/array_queue.cpp) | [Java](java/ArrayQueue.java) | [Python](python/array_queue.py) |
+| 인덱스를 처음으로 되돌리기 | [C++](cpp/modulo_index.cpp) | [Java](java/ModuloIndex.java) | [Python](python/modulo_index.py) |
+| 원형 큐 | [C++](cpp/circular_queue.cpp) | [Java](java/CircularQueue.java) | [Python](python/circular_queue.py) |
+| 연결 리스트로 만든 큐 | [C++](cpp/linked_list_queue.cpp) | [Java](java/LinkedListQueue.java) | [Python](python/linked_list_queue.py) |
 
 </details>
 
@@ -25,7 +25,7 @@
 
 선형 큐의 `rear`는 마지막 원소를, 여기서 구현한 원형 큐의 `rear`는 다음에 넣을 자리를 가리킵니다. 두 코드에서 `rear`의 초깃값부터 비교해 보세요.
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`circular_queue.c`](circular_queue.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`circular_queue.c`](c/circular_queue.c)를 실행합니다.
 
 ```sh
 python3 run.py circular_queue

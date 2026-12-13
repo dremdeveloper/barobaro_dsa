@@ -2,10 +2,10 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 15.2 | [동전 거슬러 주기](coin_change.c) | [출력](results.md#coin_change) |
-| 15.3 | [프림](prim.c) | [출력](results.md#prim) |
-| 15.3 | [크루스칼](kruskal.c) | [출력](results.md#kruskal) |
-| 15.4 | [물건을 잘라 담는 배낭 문제](fractional_knapsack.c) | [출력](results.md#fractional_knapsack) |
+| 15.2 | [동전 거슬러 주기](c/coin_change.c) | [출력](results.md#coin_change) |
+| 15.3 | [프림](c/prim.c) | [출력](results.md#prim) |
+| 15.3 | [크루스칼](c/kruskal.c) | [출력](results.md#kruskal) |
+| 15.4 | [물건을 잘라 담는 배낭 문제](c/fractional_knapsack.c) | [출력](results.md#fractional_knapsack) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -14,10 +14,10 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 동전 거슬러 주기 | [C++](coin_change.cpp) | [Java](CoinChange.java) | [Python](coin_change.py) |
-| 프림 | [C++](prim.cpp) | [Java](Prim.java) | [Python](prim.py) |
-| 크루스칼 | [C++](kruskal.cpp) | [Java](Kruskal.java) | [Python](kruskal.py) |
-| 물건을 잘라 담는 배낭 문제 | [C++](fractional_knapsack.cpp) | [Java](FractionalKnapsack.java) | [Python](fractional_knapsack.py) |
+| 동전 거슬러 주기 | [C++](cpp/coin_change.cpp) | [Java](java/CoinChange.java) | [Python](python/coin_change.py) |
+| 프림 | [C++](cpp/prim.cpp) | [Java](java/Prim.java) | [Python](python/prim.py) |
+| 크루스칼 | [C++](cpp/kruskal.cpp) | [Java](java/Kruskal.java) | [Python](python/kruskal.py) |
+| 물건을 잘라 담는 배낭 문제 | [C++](cpp/fractional_knapsack.cpp) | [Java](java/FractionalKnapsack.java) | [Python](python/fractional_knapsack.py) |
 
 </details>
 
@@ -25,7 +25,7 @@
 
 500원짜리부터 차례로 쓰면 1,260원을 동전 여섯 개로 거슬러 줄 수 있습니다. 동전 단위를 바꿔도 큰 동전부터 쓰는 게 좋을까요?
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`coin_change.c`](coin_change.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`coin_change.c`](c/coin_change.c)를 실행합니다.
 
 ```sh
 python3 run.py coin_change

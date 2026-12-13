@@ -2,10 +2,10 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 14.2 | [계단 오르기](climb_stairs.c) | [출력](results.md#climb_stairs) |
-| 14.3 | [조약돌 놓기](pebble.c) | [출력](results.md#pebble) |
-| 14.3 | [두 열만 쓰는 조약돌 풀이](pebble_prev_curr.c) | [출력](results.md#pebble_prev_curr) |
-| 14.4 | [최장 공통 부분 수열](lcs.c) | [출력](results.md#lcs) |
+| 14.2 | [계단 오르기](c/climb_stairs.c) | [출력](results.md#climb_stairs) |
+| 14.3 | [조약돌 놓기](c/pebble.c) | [출력](results.md#pebble) |
+| 14.3 | [두 열만 쓰는 조약돌 풀이](c/pebble_prev_curr.c) | [출력](results.md#pebble_prev_curr) |
+| 14.4 | [최장 공통 부분 수열](c/lcs.c) | [출력](results.md#lcs) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -14,20 +14,20 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 계단 오르기 | [C++](climb_stairs.cpp) | [Java](ClimbStairs.java) | [Python](climb_stairs.py) |
-| 조약돌 놓기 | [C++](pebble.cpp) | [Java](Pebble.java) | [Python](pebble.py) |
-| 두 열만 쓰는 조약돌 풀이 | [C++](pebble_prev_curr.cpp) | [Java](PebblePrevCurr.java) | [Python](pebble_prev_curr.py) |
-| 최장 공통 부분 수열 | [C++](lcs.cpp) | [Java](Lcs.java) | [Python](lcs.py) |
+| 계단 오르기 | [C++](cpp/climb_stairs.cpp) | [Java](java/ClimbStairs.java) | [Python](python/climb_stairs.py) |
+| 조약돌 놓기 | [C++](cpp/pebble.cpp) | [Java](java/Pebble.java) | [Python](python/pebble.py) |
+| 두 열만 쓰는 조약돌 풀이 | [C++](cpp/pebble_prev_curr.cpp) | [Java](java/PebblePrevCurr.java) | [Python](python/pebble_prev_curr.py) |
+| 최장 공통 부분 수열 | [C++](cpp/lcs.cpp) | [Java](java/Lcs.java) | [Python](python/lcs.py) |
 
 </details>
 
-[climb_stairs.in](climb_stairs.in)에 적힌 3은 계단 수입니다. 1부터 50까지의 정수로 바꿀 수 있습니다.
+계단 수를 바꾸려면 `14장_동적_계획법` 폴더의 [climb_stairs.in](climb_stairs.in)을 여세요. 네 언어 모두 이 파일에 적힌 3을 읽습니다. 1부터 50까지의 정수로 바꿔 보세요.
 
 ## 네 칸짜리 계단 오르기
 
 세 칸을 오르는 방법은 1 + 1 + 1, 1 + 2, 2 + 1입니다. 마지막에 한 칸 오른 경우와 두 칸 오른 경우로 나눠 보세요.
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`climb_stairs.c`](climb_stairs.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`climb_stairs.c`](c/climb_stairs.c)를 실행합니다.
 
 ```sh
 python3 run.py climb_stairs

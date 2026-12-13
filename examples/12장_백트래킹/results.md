@@ -4,7 +4,7 @@
 
 ## subset_sum
 
-[1부터 N까지의 수 중에서 합이 목푯값이 되는 부분집합 출력(예제는 N = 4, 목푯값 5)](subset_sum.c)
+[1부터 N까지의 수 중에서 합이 목푯값이 되는 부분집합 출력(예제는 N = 4, 목푯값 5)](c/subset_sum.c)
 
 ```sh
 python3 run.py subset_sum
@@ -17,7 +17,7 @@ python3 run.py subset_sum
 
 ## n_queen
 
-[N×N 판에 서로 공격하지 않게 퀸 N개를 놓는 모든 방법 출력(예제는 N = 4)](n_queen.c)
+[N×N 판에 서로 공격하지 않게 퀸 N개를 놓는 모든 방법 출력(예제는 N = 4)](c/n_queen.c)
 
 ```sh
 python3 run.py n_queen

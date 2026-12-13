@@ -2,18 +2,18 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 02.1 | [배열의 합](array_sum.c) | [출력](results.md#array_sum) |
-| 02.2 | [포인터로 값 바꾸기](pointer_basic.c) | [출력](results.md#pointer_basic) |
-| 02.2 | [함수에 값 전달하기](call_by_value.c) | [출력](results.md#call_by_value) |
-| 02.2 | [배열과 포인터의 크기](array_vs_pointer.c) | [출력](results.md#array_vs_pointer) |
-| 02.3 | [한 학생의 성적](student_without_struct.c) | [출력](results.md#student_without_struct) |
-| 02.3 | [두 학생의 성적](student_without_struct_5.c) | [출력](results.md#student_without_struct_5) |
-| 02.3 | [구조체 선언](struct_define.c) | [출력](results.md#struct_define) |
-| 02.3 | [구조체 멤버](struct_member.c) | [출력](results.md#struct_member) |
-| 02.3 | [구조체 포인터](struct_pointer.c) | [출력](results.md#struct_pointer) |
-| 02.4 | [피보나치 수](fibonacci_recursive.c) | [출력](results.md#fibonacci_recursive) |
-| 02.4 | [재귀로 합 구하기](sum_recursive.c) | [출력](results.md#sum_recursive) |
-| 02.5 | [메모리 할당과 해제](malloc_free.c) | [출력](results.md#malloc_free) |
+| 02.1 | [배열의 합](c/array_sum.c) | [출력](results.md#array_sum) |
+| 02.2 | [포인터로 값 바꾸기](c/pointer_basic.c) | [출력](results.md#pointer_basic) |
+| 02.2 | [함수에 값 전달하기](c/call_by_value.c) | [출력](results.md#call_by_value) |
+| 02.2 | [배열과 포인터의 크기](c/array_vs_pointer.c) | [출력](results.md#array_vs_pointer) |
+| 02.3 | [한 학생의 성적](c/student_without_struct.c) | [출력](results.md#student_without_struct) |
+| 02.3 | [두 학생의 성적](c/student_without_struct_5.c) | [출력](results.md#student_without_struct_5) |
+| 02.3 | [구조체 선언](c/struct_define.c) | [출력](results.md#struct_define) |
+| 02.3 | [구조체 멤버](c/struct_member.c) | [출력](results.md#struct_member) |
+| 02.3 | [구조체 포인터](c/struct_pointer.c) | [출력](results.md#struct_pointer) |
+| 02.4 | [피보나치 수](c/fibonacci_recursive.c) | [출력](results.md#fibonacci_recursive) |
+| 02.4 | [재귀로 합 구하기](c/sum_recursive.c) | [출력](results.md#sum_recursive) |
+| 02.5 | [메모리 할당과 해제](c/malloc_free.c) | [출력](results.md#malloc_free) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -22,18 +22,18 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 배열의 합 | [C++](array_sum.cpp) | [Java](ArraySum.java) | [Python](array_sum.py) |
-| 포인터로 값 바꾸기 | [C++](pointer_basic.cpp) | [Java](PointerBasic.java) | [Python](pointer_basic.py) |
-| 함수에 값 전달하기 | [C++](call_by_value.cpp) | [Java](CallByValue.java) | [Python](call_by_value.py) |
-| 배열과 포인터의 크기 | [C++](array_vs_pointer.cpp) | [Java](ArrayVsPointer.java) | [Python](array_vs_pointer.py) |
-| 한 학생의 성적 | [C++](student_without_struct.cpp) | [Java](StudentWithoutStruct.java) | [Python](student_without_struct.py) |
-| 두 학생의 성적 | [C++](student_without_struct_5.cpp) | [Java](StudentWithoutStruct5.java) | [Python](student_without_struct_5.py) |
-| 구조체 선언 | [C++](struct_define.cpp) | [Java](StructDefine.java) | [Python](struct_define.py) |
-| 구조체 멤버 | [C++](struct_member.cpp) | [Java](StructMember.java) | [Python](struct_member.py) |
-| 구조체 포인터 | [C++](struct_pointer.cpp) | [Java](StructPointer.java) | [Python](struct_pointer.py) |
-| 피보나치 수 | [C++](fibonacci_recursive.cpp) | [Java](FibonacciRecursive.java) | [Python](fibonacci_recursive.py) |
-| 재귀로 합 구하기 | [C++](sum_recursive.cpp) | [Java](SumRecursive.java) | [Python](sum_recursive.py) |
-| 메모리 할당과 해제 | [C++](malloc_free.cpp) | [Java](MallocFree.java) | [Python](malloc_free.py) |
+| 배열의 합 | [C++](cpp/array_sum.cpp) | [Java](java/ArraySum.java) | [Python](python/array_sum.py) |
+| 포인터로 값 바꾸기 | [C++](cpp/pointer_basic.cpp) | [Java](java/PointerBasic.java) | [Python](python/pointer_basic.py) |
+| 함수에 값 전달하기 | [C++](cpp/call_by_value.cpp) | [Java](java/CallByValue.java) | [Python](python/call_by_value.py) |
+| 배열과 포인터의 크기 | [C++](cpp/array_vs_pointer.cpp) | [Java](java/ArrayVsPointer.java) | [Python](python/array_vs_pointer.py) |
+| 한 학생의 성적 | [C++](cpp/student_without_struct.cpp) | [Java](java/StudentWithoutStruct.java) | [Python](python/student_without_struct.py) |
+| 두 학생의 성적 | [C++](cpp/student_without_struct_5.cpp) | [Java](java/StudentWithoutStruct5.java) | [Python](python/student_without_struct_5.py) |
+| 구조체 선언 | [C++](cpp/struct_define.cpp) | [Java](java/StructDefine.java) | [Python](python/struct_define.py) |
+| 구조체 멤버 | [C++](cpp/struct_member.cpp) | [Java](java/StructMember.java) | [Python](python/struct_member.py) |
+| 구조체 포인터 | [C++](cpp/struct_pointer.cpp) | [Java](java/StructPointer.java) | [Python](python/struct_pointer.py) |
+| 피보나치 수 | [C++](cpp/fibonacci_recursive.cpp) | [Java](java/FibonacciRecursive.java) | [Python](python/fibonacci_recursive.py) |
+| 재귀로 합 구하기 | [C++](cpp/sum_recursive.cpp) | [Java](java/SumRecursive.java) | [Python](python/sum_recursive.py) |
+| 메모리 할당과 해제 | [C++](cpp/malloc_free.cpp) | [Java](java/MallocFree.java) | [Python](python/malloc_free.py) |
 
 </details>
 
@@ -41,7 +41,7 @@
 
 1장에서 가장 큰 값을 찾을 때 쓴 세 점수입니다. 이번에는 `sum`에 13, 25, 17을 차례로 더해 합계를 구합니다.
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`array_sum.c`](array_sum.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`array_sum.c`](c/array_sum.c)를 실행합니다.
 
 ```sh
 python3 run.py array_sum

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="286" viewBox="0 0 640 286" role="img" aria-labelledby="title desc">
+  <title id="title">GCC 오류 메시지에서 위치 읽기</title>
+  <desc id="desc">array_sum.c:10:9는 array_sum.c의 10번째 줄 9번째 칸을 가리킵니다. 앞의 공백 여덟 칸 다음에 잘못 쓴 변수 이름 surn이 있습니다.</desc>
+  <style>
+    text { font: 22px "Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif; fill: #1b3538 }
+    .code { font: 26px "DejaVu Sans Mono",Consolas,monospace }
+    .label { font-weight: 700; text-anchor: middle }
+    .mark { fill: none; stroke-linecap: round; stroke-width: 2.5; stroke-linejoin: round }
+  </style>
+  <rect width="640" height="286" rx="15" fill="#f1f6f4"/>
+  <rect x="18" y="18" width="604" height="76" rx="9" fill="#193339"/>
+  <g class="code">
+    <text x="47" y="65" class="code" style="fill:#a0eed8">array_sum.c</text>
+    <text x="219" y="65" class="code" style="fill:white">:</text>
+    <text x="235" y="65" class="code" style="fill:#ffdb9a">10</text>
+    <text x="266" y="65" class="code" style="fill:white">:</text>
+    <text x="282" y="65" class="code" style="fill:#b9d5ff">9</text>
+    <text x="298" y="65" class="code" style="fill:white">:</text>
+    <text x="331" y="65" class="code" style="fill:#ffbab0">error:</text>
+    <text x="442" y="65" class="code" style="fill:white">'surn' …</text>
+  </g>
+  <path d="M133 80v42" stroke="#08745c" class="mark"/>
+  <path d="M251 80v24l31 18" stroke="#c08121" class="mark"/>
+  <path d="M290 80v23h159v19" stroke="#3e6baa" class="mark"/>
+  <text x="133" y="152" class="label" style="fill:#06654e">파일 이름</text>
+  <text x="282" y="152" class="label" style="fill:#8c4703">줄 번호</text>
+  <text x="449" y="152" class="label" style="fill:#245294">줄 안의 위치</text>
+  <rect x="18" y="182" width="604" height="85" rx="9" fill="white" stroke="#c5d7d3" stroke-width="2"/>
+  <path d="M87 190v68" stroke="#c5d7d3" stroke-width="2"/>
+  <text x="39" y="234" class="code" style="fill:#8c4703">10</text>
+  <text x="109" y="234" class="code" style="fill:#6c8781">········</text>
+  <rect x="234" y="204" width="65" height="40" rx="5" fill="#ffe0d7"/>
+  <text x="235" y="234" class="code" style="fill:#a4351d">surn</text>
+  <text x="312" y="234" class="code">+= arr[i];</text>
+</svg>

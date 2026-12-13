@@ -6,7 +6,7 @@
 
 ## array_queue
 
-[배열과 front, rear로 만든 선형 큐](array_queue.c)
+[배열과 front, rear로 만든 선형 큐](c/array_queue.c)
 
 ```sh
 python3 run.py array_queue
@@ -24,7 +24,7 @@ Error : Queue is empty. Cannot dequeue.
 
 ## modulo_index
 
-[나머지 연산(`%`)으로 인덱스를 배열 처음으로 되돌리기](modulo_index.c)
+[나머지 연산(`%`)으로 인덱스를 배열 처음으로 되돌리기](c/modulo_index.c)
 
 ```sh
 python3 run.py modulo_index
@@ -43,7 +43,7 @@ i = 7, idx = 3, val = 40
 
 ## circular_queue
 
-[나머지 연산으로 배열 끝과 처음을 이어 쓰는 원형 큐](circular_queue.c)
+[나머지 연산으로 배열 끝과 처음을 이어 쓰는 원형 큐](c/circular_queue.c)
 
 ```sh
 python3 run.py circular_queue
@@ -62,7 +62,7 @@ Dequeued: -1
 
 ## linked_list_queue
 
-[front에서 꺼내고 rear에 붙이는 연결 리스트 큐](linked_list_queue.c)
+[front에서 꺼내고 rear에 붙이는 연결 리스트 큐](c/linked_list_queue.c)
 
 ```sh
 python3 run.py linked_list_queue

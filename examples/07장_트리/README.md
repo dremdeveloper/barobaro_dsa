@@ -2,11 +2,11 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 07.2 | [배열로 만든 트리](array_tree.c) | [출력](results.md#array_tree) |
-| 07.2 | [포인터로 만든 트리](pointer_tree.c) | [출력](results.md#pointer_tree) |
-| 07.3 | [전위, 중위, 후위 순회](tree_traversal.c) | [출력](results.md#tree_traversal) |
-| 07.4 | [이진 탐색 트리](binary_search_tree.c) | [출력](results.md#binary_search_tree) |
-| 07.5 | [AVL 트리](avl_tree.c) | [출력](results.md#avl_tree) |
+| 07.2 | [배열로 만든 트리](c/array_tree.c) | [출력](results.md#array_tree) |
+| 07.2 | [포인터로 만든 트리](c/pointer_tree.c) | [출력](results.md#pointer_tree) |
+| 07.3 | [전위, 중위, 후위 순회](c/tree_traversal.c) | [출력](results.md#tree_traversal) |
+| 07.4 | [이진 탐색 트리](c/binary_search_tree.c) | [출력](results.md#binary_search_tree) |
+| 07.5 | [AVL 트리](c/avl_tree.c) | [출력](results.md#avl_tree) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -15,11 +15,11 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 배열로 만든 트리 | [C++](array_tree.cpp) | [Java](ArrayTree.java) | [Python](array_tree.py) |
-| 포인터로 만든 트리 | [C++](pointer_tree.cpp) | [Java](PointerTree.java) | [Python](pointer_tree.py) |
-| 전위, 중위, 후위 순회 | [C++](tree_traversal.cpp) | [Java](TreeTraversal.java) | [Python](tree_traversal.py) |
-| 이진 탐색 트리 | [C++](binary_search_tree.cpp) | [Java](BinarySearchTree.java) | [Python](binary_search_tree.py) |
-| AVL 트리 | [C++](avl_tree.cpp) | [Java](AvlTree.java) | [Python](avl_tree.py) |
+| 배열로 만든 트리 | [C++](cpp/array_tree.cpp) | [Java](java/ArrayTree.java) | [Python](python/array_tree.py) |
+| 포인터로 만든 트리 | [C++](cpp/pointer_tree.cpp) | [Java](java/PointerTree.java) | [Python](python/pointer_tree.py) |
+| 전위, 중위, 후위 순회 | [C++](cpp/tree_traversal.cpp) | [Java](java/TreeTraversal.java) | [Python](python/tree_traversal.py) |
+| 이진 탐색 트리 | [C++](cpp/binary_search_tree.cpp) | [Java](java/BinarySearchTree.java) | [Python](python/binary_search_tree.py) |
+| AVL 트리 | [C++](cpp/avl_tree.cpp) | [Java](java/AvlTree.java) | [Python](python/avl_tree.py) |
 
 </details>
 
@@ -27,7 +27,7 @@
 
 같은 트리를 세 가지 순서로 순회합니다. 출력에서 루트인 50을 찾아보면 전위, 중위, 후위 순회의 차이가 보입니다.
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`tree_traversal.c`](tree_traversal.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`tree_traversal.c`](c/tree_traversal.c)를 실행합니다.
 
 ```sh
 python3 run.py tree_traversal

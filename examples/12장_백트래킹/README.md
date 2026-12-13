@@ -2,8 +2,8 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 12.3 | [부분집합의 합](subset_sum.c) | [출력](results.md#subset_sum) |
-| 12.4 | [N-퀸](n_queen.c) | [출력](results.md#n_queen) |
+| 12.3 | [부분집합의 합](c/subset_sum.c) | [출력](results.md#subset_sum) |
+| 12.4 | [N-퀸](c/n_queen.c) | [출력](results.md#n_queen) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -12,8 +12,8 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 부분집합의 합 | [C++](subset_sum.cpp) | [Java](SubsetSum.java) | [Python](subset_sum.py) |
-| N-퀸 | [C++](n_queen.cpp) | [Java](NQueen.java) | [Python](n_queen.py) |
+| 부분집합의 합 | [C++](cpp/subset_sum.cpp) | [Java](java/SubsetSum.java) | [Python](python/subset_sum.py) |
+| N-퀸 | [C++](cpp/n_queen.cpp) | [Java](java/NQueen.java) | [Python](python/n_queen.py) |
 
 </details>
 
@@ -21,7 +21,7 @@
 
 1, 2, 3, 4에서 합이 5가 되는 수를 고르면 {1, 4}와 {2, 3}이 나옵니다. {4, 1}이 따로 출력되지 않는 이유를 생각해 보세요.
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`subset_sum.c`](subset_sum.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`subset_sum.c`](c/subset_sum.c)를 실행합니다.
 
 ```sh
 python3 run.py subset_sum

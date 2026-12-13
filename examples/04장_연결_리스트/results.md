@@ -4,7 +4,7 @@
 
 ## singly_linked_list
 
-[head와 tail을 둔 단일 연결 리스트의 삽입, 삭제, 조회](singly_linked_list.c)
+[head와 tail을 둔 단일 연결 리스트의 삽입, 삭제, 조회](c/singly_linked_list.c)
 
 ```sh
 python3 run.py singly_linked_list
@@ -19,7 +19,7 @@ L: [10->30] (head:10, tail:30)
 
 ## doubly_linked_list
 
-[앞뒤 링크를 모두 가진 이중 연결 리스트의 삽입, 삭제, 조회](doubly_linked_list.c)
+[앞뒤 링크를 모두 가진 이중 연결 리스트의 삽입, 삭제, 조회](c/doubly_linked_list.c)
 
 ```sh
 python3 run.py doubly_linked_list
@@ -34,7 +34,7 @@ L: [10<->20] (head:10, tail:20)
 
 ## circular_linked_list
 
-[tail 하나만 두는 원형 연결 리스트의 삽입, 삭제, 조회](circular_linked_list.c)
+[tail 하나만 두는 원형 연결 리스트의 삽입, 삭제, 조회](c/circular_linked_list.c)
 
 ```sh
 python3 run.py circular_linked_list

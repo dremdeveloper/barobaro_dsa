@@ -2,14 +2,14 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 09.2 | [버블 정렬](bubble_sort.c) | [출력](results.md#bubble_sort) |
-| 09.2 | [선택 정렬](selection_sort.c) | [출력](results.md#selection_sort) |
-| 09.2 | [삽입 정렬](insertion_sort.c) | [출력](results.md#insertion_sort) |
-| 09.3 | [병합 정렬](merge_sort.c) | [출력](results.md#merge_sort) |
-| 09.3 | [퀵 정렬](quick_sort.c) | [출력](results.md#quick_sort) |
-| 09.3 | [힙 정렬](heap_sort.c) | [출력](results.md#heap_sort) |
-| 09.4 | [계수 정렬](counting_sort.c) | [출력](results.md#counting_sort) |
-| 09.4 | [기수 정렬](radix_sort.c) | [출력](results.md#radix_sort) |
+| 09.2 | [버블 정렬](c/bubble_sort.c) | [출력](results.md#bubble_sort) |
+| 09.2 | [선택 정렬](c/selection_sort.c) | [출력](results.md#selection_sort) |
+| 09.2 | [삽입 정렬](c/insertion_sort.c) | [출력](results.md#insertion_sort) |
+| 09.3 | [병합 정렬](c/merge_sort.c) | [출력](results.md#merge_sort) |
+| 09.3 | [퀵 정렬](c/quick_sort.c) | [출력](results.md#quick_sort) |
+| 09.3 | [힙 정렬](c/heap_sort.c) | [출력](results.md#heap_sort) |
+| 09.4 | [계수 정렬](c/counting_sort.c) | [출력](results.md#counting_sort) |
+| 09.4 | [기수 정렬](c/radix_sort.c) | [출력](results.md#radix_sort) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -18,14 +18,14 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 버블 정렬 | [C++](bubble_sort.cpp) | [Java](BubbleSort.java) | [Python](bubble_sort.py) |
-| 선택 정렬 | [C++](selection_sort.cpp) | [Java](SelectionSort.java) | [Python](selection_sort.py) |
-| 삽입 정렬 | [C++](insertion_sort.cpp) | [Java](InsertionSort.java) | [Python](insertion_sort.py) |
-| 병합 정렬 | [C++](merge_sort.cpp) | [Java](MergeSort.java) | [Python](merge_sort.py) |
-| 퀵 정렬 | [C++](quick_sort.cpp) | [Java](QuickSort.java) | [Python](quick_sort.py) |
-| 힙 정렬 | [C++](heap_sort.cpp) | [Java](HeapSort.java) | [Python](heap_sort.py) |
-| 계수 정렬 | [C++](counting_sort.cpp) | [Java](CountingSort.java) | [Python](counting_sort.py) |
-| 기수 정렬 | [C++](radix_sort.cpp) | [Java](RadixSort.java) | [Python](radix_sort.py) |
+| 버블 정렬 | [C++](cpp/bubble_sort.cpp) | [Java](java/BubbleSort.java) | [Python](python/bubble_sort.py) |
+| 선택 정렬 | [C++](cpp/selection_sort.cpp) | [Java](java/SelectionSort.java) | [Python](python/selection_sort.py) |
+| 삽입 정렬 | [C++](cpp/insertion_sort.cpp) | [Java](java/InsertionSort.java) | [Python](python/insertion_sort.py) |
+| 병합 정렬 | [C++](cpp/merge_sort.cpp) | [Java](java/MergeSort.java) | [Python](python/merge_sort.py) |
+| 퀵 정렬 | [C++](cpp/quick_sort.cpp) | [Java](java/QuickSort.java) | [Python](python/quick_sort.py) |
+| 힙 정렬 | [C++](cpp/heap_sort.cpp) | [Java](java/HeapSort.java) | [Python](python/heap_sort.py) |
+| 계수 정렬 | [C++](cpp/counting_sort.cpp) | [Java](java/CountingSort.java) | [Python](python/counting_sort.py) |
+| 기수 정렬 | [C++](cpp/radix_sort.cpp) | [Java](java/RadixSort.java) | [Python](python/radix_sort.py) |
 
 </details>
 
@@ -33,7 +33,7 @@
 
 5, 1, 4, 2, 8을 정렬하는 중입니다. 앞의 두 수를 1, 5로 정렬한 뒤 4를 끼워 넣으려면 5를 한 칸 뒤로 밀어야 합니다.
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`insertion_sort.c`](insertion_sort.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`insertion_sort.c`](c/insertion_sort.c)를 실행합니다.
 
 ```sh
 python3 run.py insertion_sort

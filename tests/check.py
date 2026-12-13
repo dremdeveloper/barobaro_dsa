@@ -43,6 +43,34 @@ def blocks(doc):
     return re.findall(r"```text\n(.*?)```", doc, flags=re.S)
 
 
+def check_catalog(lang):
+    """실행 목록에서 장 전체가 빠져도 검사에 통과하는 일을 막습니다."""
+    folder = "python" if lang == "py" else lang
+    chapters = sorted((ROOT / "examples").glob("*장_*"))
+    if [p.name[:2] for p in chapters] != [f"{n:02}" for n in range(1, 16)]:
+        sys.exit("examples에서 1장부터 15장까지의 폴더를 확인하세요.")
+    for chapter in chapters:
+        number = chapter.name[:2]
+        page = (chapter / "results.md").read_text(encoding="utf-8")
+        names = set(re.findall(r"^## (\w+)$", page, re.M))
+        practice = ROOT / "practice" / chapter.name
+        if lang == "c":
+            names.update(number + "-" + p.stem[-2:] for p in practice.glob("*.in"))
+
+        output = subprocess.check_output(
+            [sys.executable, str(ROOT / "run.py"), number, "--lang", lang],
+            encoding="utf-8", env=dict(os.environ, PYTHONUTF8="1"),
+        )
+        paths = dict(line.split(maxsplit=1) for line in output.splitlines())
+        if not names or names != paths.keys():
+            sys.exit(f"{number}장 ({lang}) 실행 목록과 문서가 다릅니다. {names ^ paths.keys()}")
+        for name, path in paths.items():
+            source = ROOT / path
+            parent = practice if "-" in name else chapter / folder
+            if source.parent != parent or not source.is_file():
+                sys.exit(f"{name} ({lang}) 파일 경로를 확인하세요. {path}")
+
+
 def expected(name, folder):
     page = (folder / "results.md").read_text(encoding="utf-8")
     section = page.split(f"## {name}\n", 1)[1].split("\n## ", 1)[0]
@@ -92,10 +120,11 @@ def main():
         return
     languages = ["c", "cpp", "java", "py"] if args.lang == "all" else [args.lang]
     for lang in languages:
+        check_catalog(lang)
         count = 0
         for name, source, sample in catalog():
             if "-" not in name:
-                check_run(name, lang, expected(name, source.parent))
+                check_run(name, lang, expected(name, sample.parent))
                 count += 1
             elif lang == "c":
                 doc = next(source.parent.glob(sample.stem + "_*.md"))

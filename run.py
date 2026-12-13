@@ -11,9 +11,11 @@ ROOT = Path(__file__).resolve().parent
 
 
 def catalog():
-    for source in sorted((ROOT / "examples").glob("*/*.c")):
+    # 본문 예제 이름은 C 파일을 기준으로 정합니다. 입력 파일은 네 언어가 함께 씁니다.
+    for source in sorted((ROOT / "examples").glob("*/c/*.c")):
         if source.stem != "max_heap_demo":
-            yield source.stem, source, source.with_suffix(".in")
+            chapter = source.parent.parent
+            yield source.stem, source, chapter / (source.stem + ".in")
     for source in sorted((ROOT / "practice").glob("*/*.c")):
         chapter, number, _ = source.stem.split("_", 2)
         yield chapter + "-" + number[-2:], source, source.with_name(
@@ -21,24 +23,35 @@ def catalog():
         )
 
 
-def commands(source, language, build):
-    """컴파일 명령과 실행 명령을 따로 만듭니다. 원래 폴더에는 파일을 남기지 않습니다."""
-    if language == "py":
-        return [], [sys.executable, "-X", "utf8", str(source.with_suffix(".py"))]
+def language_source(source, language):
+    """같은 예제의 다른 언어 파일을 찾습니다. 예를 들어 array_sum.c는 ArraySum.java에 대응합니다."""
+    if language == "c":
+        return source
+    chapter = source.parent.parent
     if language == "java":
         name = "".join(word.capitalize() for word in source.stem.split("_"))
-        java = str(source.with_name(name + ".java"))
+        return chapter / "java" / (name + ".java")
+    if language == "py":
+        return chapter / "python" / (source.stem + ".py")
+    return chapter / "cpp" / (source.stem + ".cpp")
+
+
+def commands(source, language, build):
+    """컴파일 명령과 실행 명령을 따로 만듭니다. 원래 폴더에는 파일을 남기지 않습니다."""
+    source = language_source(source, language)
+    if language == "py":
+        return [], [sys.executable, "-X", "utf8", str(source)]
+    if language == "java":
         return (
-            ["javac", "-encoding", "UTF-8", "-d", build, java],
-            ["java", "-Dfile.encoding=UTF-8", "-Dstdout.encoding=UTF-8", "-cp", build, name],
+            ["javac", "-encoding", "UTF-8", "-d", build, str(source)],
+            ["java", "-Dfile.encoding=UTF-8", "-Dstdout.encoding=UTF-8", "-cp", build, source.stem],
         )
     binary = str(Path(build) / "example.exe")
+    files = [str(source)]
     if language == "cpp":
         compiler = ["g++", "-std=c++17"]
-        files = [str(source.with_suffix(".cpp"))]
     else:
         compiler = ["gcc", "-std=c99"]
-        files = [str(source)]
         if source.stem == "priority_queue":
             files.append(str(source.with_name("max_heap.c")))
         if source.stem == "max_heap":
@@ -91,9 +104,12 @@ def main():
     args = parser.parse_args()
     name = args.name or ""
     if not name or re.fullmatch(r"0?[1-9]|1[0-5]", name):
-        for key, source, _ in catalog():
-            if source.parent.name.startswith(name.zfill(2)) or not name:
-                print(f"{key:32} {source.relative_to(ROOT)}")
+        for key, source, sample in catalog():
+            if "-" in key and args.lang != "c":
+                continue
+            if not name or sample.parent.name.startswith(name.zfill(2)):
+                path = language_source(source, args.lang)
+                print(f"{key:32} {path.relative_to(ROOT)}")
         return 0
     for key, source, sample in catalog():
         if key == name:

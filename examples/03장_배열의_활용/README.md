@@ -2,12 +2,12 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 03.1 | [격자의 여덟 방향](offset_array.c) | [출력](results.md#offset_array) |
-| 03.2 | [희소 행렬과 2차원 배열](sparse_matrix_2d.c) | [출력](results.md#sparse_matrix_2d) |
-| 03.2 | [희소 행렬과 좌표 리스트](sparse_matrix_coo.c) | [출력](results.md#sparse_matrix_coo) |
-| 03.3 | [계수 배열](coefficient_array.c) | [출력](results.md#coefficient_array) |
-| 03.3 | [지수와 계수 배열](exponent_coefficient_array.c) | [출력](results.md#exponent_coefficient_array) |
-| 03.3 | [다항식과 구조체 배열](term_struct_array.c) | [출력](results.md#term_struct_array) |
+| 03.1 | [격자의 여덟 방향](c/offset_array.c) | [출력](results.md#offset_array) |
+| 03.2 | [희소 행렬과 2차원 배열](c/sparse_matrix_2d.c) | [출력](results.md#sparse_matrix_2d) |
+| 03.2 | [희소 행렬과 좌표 리스트](c/sparse_matrix_coo.c) | [출력](results.md#sparse_matrix_coo) |
+| 03.3 | [계수 배열](c/coefficient_array.c) | [출력](results.md#coefficient_array) |
+| 03.3 | [지수와 계수 배열](c/exponent_coefficient_array.c) | [출력](results.md#exponent_coefficient_array) |
+| 03.3 | [다항식과 구조체 배열](c/term_struct_array.c) | [출력](results.md#term_struct_array) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -16,12 +16,12 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 격자의 여덟 방향 | [C++](offset_array.cpp) | [Java](OffsetArray.java) | [Python](offset_array.py) |
-| 희소 행렬과 2차원 배열 | [C++](sparse_matrix_2d.cpp) | [Java](SparseMatrix2d.java) | [Python](sparse_matrix_2d.py) |
-| 희소 행렬과 좌표 리스트 | [C++](sparse_matrix_coo.cpp) | [Java](SparseMatrixCoo.java) | [Python](sparse_matrix_coo.py) |
-| 계수 배열 | [C++](coefficient_array.cpp) | [Java](CoefficientArray.java) | [Python](coefficient_array.py) |
-| 지수와 계수 배열 | [C++](exponent_coefficient_array.cpp) | [Java](ExponentCoefficientArray.java) | [Python](exponent_coefficient_array.py) |
-| 다항식과 구조체 배열 | [C++](term_struct_array.cpp) | [Java](TermStructArray.java) | [Python](term_struct_array.py) |
+| 격자의 여덟 방향 | [C++](cpp/offset_array.cpp) | [Java](java/OffsetArray.java) | [Python](python/offset_array.py) |
+| 희소 행렬과 2차원 배열 | [C++](cpp/sparse_matrix_2d.cpp) | [Java](java/SparseMatrix2d.java) | [Python](python/sparse_matrix_2d.py) |
+| 희소 행렬과 좌표 리스트 | [C++](cpp/sparse_matrix_coo.cpp) | [Java](java/SparseMatrixCoo.java) | [Python](python/sparse_matrix_coo.py) |
+| 계수 배열 | [C++](cpp/coefficient_array.cpp) | [Java](java/CoefficientArray.java) | [Python](python/coefficient_array.py) |
+| 지수와 계수 배열 | [C++](cpp/exponent_coefficient_array.cpp) | [Java](java/ExponentCoefficientArray.java) | [Python](python/exponent_coefficient_array.py) |
+| 다항식과 구조체 배열 | [C++](cpp/term_struct_array.cpp) | [Java](java/TermStructArray.java) | [Python](python/term_struct_array.py) |
 
 </details>
 
@@ -29,7 +29,7 @@
 
 격자 맨 윗줄에서는 북서쪽, 북쪽, 북동쪽으로 갈 수 없습니다. 코드에서 이 세 방향을 거르는 조건을 찾아보세요.
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`offset_array.c`](offset_array.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`offset_array.c`](c/offset_array.c)를 실행합니다.
 
 ```sh
 python3 run.py offset_array

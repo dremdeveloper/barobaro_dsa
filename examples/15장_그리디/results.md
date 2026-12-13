@@ -4,7 +4,7 @@
 
 ## coin_change
 
-[500원, 100원, 50원, 10원 순으로 큰 동전부터 써서 1,260원을 거슬러 주기](coin_change.c)
+[500원, 100원, 50원, 10원 순으로 큰 동전부터 써서 1,260원을 거슬러 주기](c/coin_change.c)
 
 ```sh
 python3 run.py coin_change
@@ -20,7 +20,7 @@ python3 run.py coin_change
 
 ## prim
 
-[0번 정점에서 시작해 트리와 가장 가까운 정점을 하나씩 붙이는 프림 알고리즘](prim.c)
+[0번 정점에서 시작해 트리와 가장 가까운 정점을 하나씩 붙이는 프림 알고리즘](c/prim.c)
 
 ```sh
 python3 run.py prim
@@ -38,7 +38,7 @@ python3 run.py prim
 
 ## kruskal
 
-[가벼운 간선부터 고르되 사이클을 만드는 간선은 건너뛰는 크루스칼 알고리즘](kruskal.c)
+[가벼운 간선부터 고르되 사이클을 만드는 간선은 건너뛰는 크루스칼 알고리즘](c/kruskal.c)
 
 ```sh
 python3 run.py kruskal
@@ -58,7 +58,7 @@ python3 run.py kruskal
 
 ## fractional_knapsack
 
-[무게당 가치가 높은 물건부터 담고, 마지막 물건은 남은 용량만큼 잘라 담는 배낭 문제](fractional_knapsack.c)
+[무게당 가치가 높은 물건부터 담고, 마지막 물건은 남은 용량만큼 잘라 담는 배낭 문제](c/fractional_knapsack.c)
 
 ```sh
 python3 run.py fractional_knapsack

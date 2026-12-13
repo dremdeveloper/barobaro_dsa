@@ -1,26 +1,26 @@
 # 본문 예제
 
-책에서 파일 이름을 붙인 예제 61개에 1장의 최댓값 찾기를 더했습니다. 장 제목을 누르면 C, C++, Java, Python 파일을 절 순서대로 볼 수 있습니다. 두 언어의 코드를 비교할 때는 주석에 붙인 같은 번호를 찾아보세요.
+책에서 파일 이름을 붙인 예제 61개에 1장의 최댓값 찾기를 더했습니다. 장 제목을 누르면 `c`, `cpp`, `java`, `python` 폴더가 보입니다. 그 아래에는 책의 절 순서대로 예제를 정리해 두었습니다.
 
-실행이 처음이라면 [배열에 든 세 수 더하기](../guide/start.md)부터 시작하세요. 장 끝에 있는 [실전 문제 풀이](../practice/README.md)는 별도로 모았습니다.
+실행이 처음이라면 [배열에 든 세 수 더하기](../guide/start.md)부터 시작하세요. 두 언어의 코드를 비교할 때는 같은 번호가 붙은 주석을 찾아보세요. 장 끝에 있는 [실전 문제 풀이](../practice/README.md)는 별도로 모았습니다.
 
 | 장 | 대표 예제(C) | 실행 결과 |
 |---|---|---|
-| [01장 자료구조와 알고리즘](01장_자료구조와_알고리즘/README.md) | [세 점수 중 최댓값 찾기](01장_자료구조와_알고리즘/find_max.c) | [1개](01장_자료구조와_알고리즘/results.md) |
-| [02장 자료구조를 위한 C언어 문법](02장_자료구조를_위한_C언어_문법/README.md) | [세 점수의 합](02장_자료구조를_위한_C언어_문법/array_sum.c) | [12개](02장_자료구조를_위한_C언어_문법/results.md) |
-| [03장 배열의 활용](03장_배열의_활용/README.md) | [격자의 여덟 방향](03장_배열의_활용/offset_array.c) | [6개](03장_배열의_활용/results.md) |
-| [04장 연결 리스트](04장_연결_리스트/README.md) | [단일 연결 리스트](04장_연결_리스트/singly_linked_list.c) | [3개](04장_연결_리스트/results.md) |
-| [05장 스택](05장_스택/README.md) | [배열 스택](05장_스택/array_stack.c) | [2개](05장_스택/results.md) |
-| [06장 큐](06장_큐/README.md) | [원형 큐의 빈칸](06장_큐/circular_queue.c) | [4개](06장_큐/results.md) |
-| [07장 트리](07장_트리/README.md) | [루트가 찍히는 순서](07장_트리/tree_traversal.c) | [5개](07장_트리/results.md) |
-| [08장 우선순위 큐와 힙](08장_우선순위_큐와_힙/README.md) | [가장 큰 값 꺼내기](08장_우선순위_큐와_힙/priority_queue.c) | [2개](08장_우선순위_큐와_힙/results.md) |
-| [09장 정렬](09장_정렬/README.md) | [4를 끼워 넣을 자리](09장_정렬/insertion_sort.c) | [8개](09장_정렬/results.md) |
-| [10장 그래프](10장_그래프/README.md) | [그래프의 방문 순서](10장_그래프/graph_bfs.c) | [4개](10장_그래프/results.md) |
-| [11장 최단 경로](11장_최단_경로/README.md) | [우회하면 더 짧은 길](11장_최단_경로/dijkstra.c) | [3개](11장_최단_경로/results.md) |
-| [12장 백트래킹](12장_백트래킹/README.md) | [합이 5인 부분집합](12장_백트래킹/subset_sum.c) | [2개](12장_백트래킹/results.md) |
-| [13장 해시](13장_해시/README.md) | [한 칸에 모인 세 값](13장_해시/chaining_hash.c) | [2개](13장_해시/results.md) |
-| [14장 동적 계획법](14장_동적_계획법/README.md) | [계단 오르는 방법의 수](14장_동적_계획법/climb_stairs.c) | [4개](14장_동적_계획법/results.md) |
-| [15장 그리디](15장_그리디/README.md) | [큰 동전부터 거슬러 주기](15장_그리디/coin_change.c) | [4개](15장_그리디/results.md) |
+| [01장 자료구조와 알고리즘](01장_자료구조와_알고리즘/) | [세 점수 중 최댓값 찾기](01장_자료구조와_알고리즘/c/find_max.c) | [1개](01장_자료구조와_알고리즘/results.md) |
+| [02장 자료구조를 위한 C언어 문법](02장_자료구조를_위한_C언어_문법/) | [세 점수의 합](02장_자료구조를_위한_C언어_문법/c/array_sum.c) | [12개](02장_자료구조를_위한_C언어_문법/results.md) |
+| [03장 배열의 활용](03장_배열의_활용/) | [격자의 여덟 방향](03장_배열의_활용/c/offset_array.c) | [6개](03장_배열의_활용/results.md) |
+| [04장 연결 리스트](04장_연결_리스트/) | [단일 연결 리스트](04장_연결_리스트/c/singly_linked_list.c) | [3개](04장_연결_리스트/results.md) |
+| [05장 스택](05장_스택/) | [배열 스택](05장_스택/c/array_stack.c) | [2개](05장_스택/results.md) |
+| [06장 큐](06장_큐/) | [원형 큐의 빈칸](06장_큐/c/circular_queue.c) | [4개](06장_큐/results.md) |
+| [07장 트리](07장_트리/) | [루트가 찍히는 순서](07장_트리/c/tree_traversal.c) | [5개](07장_트리/results.md) |
+| [08장 우선순위 큐와 힙](08장_우선순위_큐와_힙/) | [가장 큰 값 꺼내기](08장_우선순위_큐와_힙/c/priority_queue.c) | [2개](08장_우선순위_큐와_힙/results.md) |
+| [09장 정렬](09장_정렬/) | [4를 끼워 넣을 자리](09장_정렬/c/insertion_sort.c) | [8개](09장_정렬/results.md) |
+| [10장 그래프](10장_그래프/) | [그래프의 방문 순서](10장_그래프/c/graph_bfs.c) | [4개](10장_그래프/results.md) |
+| [11장 최단 경로](11장_최단_경로/) | [우회하면 더 짧은 길](11장_최단_경로/c/dijkstra.c) | [3개](11장_최단_경로/results.md) |
+| [12장 백트래킹](12장_백트래킹/) | [합이 5인 부분집합](12장_백트래킹/c/subset_sum.c) | [2개](12장_백트래킹/results.md) |
+| [13장 해시](13장_해시/) | [한 칸에 모인 세 값](13장_해시/c/chaining_hash.c) | [2개](13장_해시/results.md) |
+| [14장 동적 계획법](14장_동적_계획법/) | [계단 오르는 방법의 수](14장_동적_계획법/c/climb_stairs.c) | [4개](14장_동적_계획법/results.md) |
+| [15장 그리디](15장_그리디/) | [큰 동전부터 거슬러 주기](15장_그리디/c/coin_change.c) | [4개](15장_그리디/results.md) |
 
 ## 실행하기
 
@@ -33,22 +33,28 @@
 | Java | `python3 run.py array_sum --lang java` | JDK 11 이상 |
 | Python | `python3 run.py array_sum --lang py` | Python 3.8 이상 |
 
-`python3 run.py 09`는 09장의 이름과 경로를 보여 줍니다. Windows에서는 `python3`을 `py`로 바꾸세요. `run.py`는 실행 파일을 임시 폴더에 만들고 끝나면 정리합니다.
+`python3 run.py 09`로 9장의 C 예제와 실전 문제를 찾을 수 있습니다. Java 예제의 파일 경로가 궁금하면 `python3 run.py 09 --lang java`를 입력하세요. Windows에서는 `python3`을 `py`로 바꾸세요. `run.py`는 실행 파일을 임시 폴더에 만들고 끝나면 정리합니다.
 
 <details>
 <summary>Python 없이 직접 컴파일하기</summary>
 
-[02장 폴더](02장_자료구조를_위한_C언어_문법/README.md)에서 실행하는 명령입니다. `gcc`는 C 코드를 실행 파일로 바꾸고, `-o` 뒤에는 만들 파일의 이름을 적습니다. 각 줄이 한 명령입니다.
+[2장 폴더](02장_자료구조를_위한_C언어_문법/)에서 원하는 언어의 폴더를 열고 아래 명령을 한 줄씩 실행하세요. C와 C++에서는 `-o` 뒤에 만들 실행 파일의 이름을 적습니다.
+
+**C** (`c` 폴더)
 
 ```sh
 gcc -std=c99 -Wall -Wextra -pedantic array_sum.c -o array_sum
 ./array_sum
 ```
 
+**C++** (`cpp` 폴더)
+
 ```sh
 g++ -std=c++17 -Wall -Wextra -pedantic array_sum.cpp -o array_sum
 ./array_sum
 ```
+
+**Java** (`java` 폴더)
 
 ```sh
 javac -encoding UTF-8 ArraySum.java
@@ -63,7 +69,9 @@ PowerShell에서는 `./array_sum` 대신 `.\array_sum.exe`로 실행하세요. J
 
 `run.py`는 [다익스트라](11장_최단_경로/dijkstra.in), [벨만-포드](11장_최단_경로/bellman_ford.in), [플로이드-워셜](11장_최단_경로/floyd_warshall.in), [계단 오르기](14장_동적_계획법/climb_stairs.in)에 같은 이름의 `.in` 파일을 넣어 줍니다. `python3 run.py climb_stairs --stdin`으로 실행하면 직접 계단 수를 넣을 수 있습니다.
 
-이미 컴파일했다면 예제 폴더에서 `./dijkstra < dijkstra.in`을 쓰세요. PowerShell에서는 `Get-Content dijkstra.in | .\dijkstra.exe`입니다.
+네 언어 모두 장 폴더에 있는 입력 파일을 씁니다. 예를 들어 11장의 `c` 폴더에서 다익스트라를 컴파일했다면 `./dijkstra < ../dijkstra.in`으로 실행합니다. `..`은 한 단계 위인 `11장_최단_경로` 폴더를 가리킵니다.
+
+PowerShell에서는 `Get-Content ..\dijkstra.in | .\dijkstra.exe`를 쓰세요.
 
 ## 책과 조금 다른 곳
 

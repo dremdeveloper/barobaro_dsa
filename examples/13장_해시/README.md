@@ -2,8 +2,8 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 13.2 | [곱셈법으로 버킷 고르기](multiplication_hash.c) | [출력](results.md#multiplication_hash) |
-| 13.3 | [체이닝으로 충돌 처리하기](chaining_hash.c) | [출력](results.md#chaining_hash) |
+| 13.2 | [곱셈법으로 버킷 고르기](c/multiplication_hash.c) | [출력](results.md#multiplication_hash) |
+| 13.3 | [체이닝으로 충돌 처리하기](c/chaining_hash.c) | [출력](results.md#chaining_hash) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -12,8 +12,8 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 곱셈법으로 버킷 고르기 | [C++](multiplication_hash.cpp) | [Java](MultiplicationHash.java) | [Python](multiplication_hash.py) |
-| 체이닝으로 충돌 처리하기 | [C++](chaining_hash.cpp) | [Java](ChainingHash.java) | [Python](chaining_hash.py) |
+| 곱셈법으로 버킷 고르기 | [C++](cpp/multiplication_hash.cpp) | [Java](java/MultiplicationHash.java) | [Python](python/multiplication_hash.py) |
+| 체이닝으로 충돌 처리하기 | [C++](cpp/chaining_hash.cpp) | [Java](java/ChainingHash.java) | [Python](python/chaining_hash.py) |
 
 </details>
 
@@ -21,7 +21,7 @@
 
 10, 17, 24를 각각 7로 나눈 나머지는 모두 3입니다. 체이닝 방식에서는 세 값을 3번 버킷의 연결 리스트에 담습니다.
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`chaining_hash.c`](chaining_hash.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`chaining_hash.c`](c/chaining_hash.c)를 실행합니다.
 
 ```sh
 python3 run.py chaining_hash
