@@ -4,7 +4,7 @@
 
 ## adjacency_matrix_graph
 
-[2차원 배열로 간선 가중치를 저장하는 인접 행렬 그래프](adjacency_matrix_graph.c)
+[2차원 배열로 간선 가중치를 저장하는 인접 행렬 그래프](c/adjacency_matrix_graph.c)
 
 ```sh
 python3 run.py adjacency_matrix_graph
@@ -17,7 +17,7 @@ python3 run.py adjacency_matrix_graph
 
 ## adjacency_list_graph
 
-[정점마다 연결 리스트로 이웃을 저장하는 인접 리스트 그래프](adjacency_list_graph.c)
+[정점마다 연결 리스트로 이웃을 저장하는 인접 리스트 그래프](c/adjacency_list_graph.c)
 
 ```sh
 python3 run.py adjacency_list_graph
@@ -30,7 +30,7 @@ python3 run.py adjacency_list_graph
 
 ## graph_dfs
 
-[재귀 호출로 한 방향을 끝까지 따라가는 깊이 우선 탐색](graph_dfs.c)
+[재귀 호출로 한 방향을 끝까지 따라가는 깊이 우선 탐색](c/graph_dfs.c)
 
 ```sh
 python3 run.py graph_dfs
@@ -42,7 +42,7 @@ DFS 방문 순서: 0 1 3 4 2 5
 
 ## graph_bfs
 
-[배열 큐로 가까운 정점부터 방문하는 너비 우선 탐색](graph_bfs.c)
+[배열 큐로 가까운 정점부터 방문하는 너비 우선 탐색](c/graph_bfs.c)
 
 ```sh
 python3 run.py graph_bfs

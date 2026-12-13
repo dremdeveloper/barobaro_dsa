@@ -4,7 +4,7 @@
 
 ## find_max
 
-[첫 번째 값을 기준으로 최댓값 찾기](find_max.c)
+[첫 번째 값을 기준으로 최댓값 찾기](c/find_max.c)
 
 ```sh
 python3 run.py find_max

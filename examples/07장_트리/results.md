@@ -4,7 +4,7 @@
 
 ## array_tree
 
-[트리를 배열에 담고 인덱스 계산으로 부모와 자식 찾기](array_tree.c)
+[트리를 배열에 담고 인덱스 계산으로 부모와 자식 찾기](c/array_tree.c)
 
 ```sh
 python3 run.py array_tree
@@ -20,7 +20,7 @@ python3 run.py array_tree
 
 ## pointer_tree
 
-[노드마다 왼쪽, 오른쪽 자식 포인터를 두어 트리 연결하기](pointer_tree.c)
+[노드마다 왼쪽, 오른쪽 자식 포인터를 두어 트리 연결하기](c/pointer_tree.c)
 
 ```sh
 python3 run.py pointer_tree
@@ -35,7 +35,7 @@ python3 run.py pointer_tree
 
 ## tree_traversal
 
-[배열로 표현한 트리의 전위, 중위, 후위 순회](tree_traversal.c)
+[배열로 표현한 트리의 전위, 중위, 후위 순회](c/tree_traversal.c)
 
 ```sh
 python3 run.py tree_traversal
@@ -49,7 +49,7 @@ python3 run.py tree_traversal
 
 ## binary_search_tree
 
-[이진 탐색 트리의 삽입과 탐색](binary_search_tree.c)
+[이진 탐색 트리의 삽입과 탐색](c/binary_search_tree.c)
 
 ```sh
 python3 run.py binary_search_tree
@@ -62,7 +62,7 @@ python3 run.py binary_search_tree
 
 ## avl_tree
 
-[회전으로 균형을 맞추는 AVL 트리의 삽입](avl_tree.c)
+[회전으로 균형을 맞추는 AVL 트리의 삽입](c/avl_tree.c)
 
 ```sh
 python3 run.py avl_tree

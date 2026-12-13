@@ -4,7 +4,7 @@
 
 ## climb_stairs
 
-[한 번에 1칸 또는 2칸씩 오를 때 n칸 계단을 오르는 방법의 수(메모이제이션)](climb_stairs.c)
+[한 번에 1칸 또는 2칸씩 오를 때 n칸 계단을 오르는 방법의 수(메모이제이션)](c/climb_stairs.c)
 
 입력은 [climb_stairs.in](climb_stairs.in)에서 읽습니다.
 
@@ -20,7 +20,7 @@ python3 run.py climb_stairs
 
 ## pebble
 
-[3×5 점수판에서 가로세로로 붙지 않게 조약돌을 놓아 얻는 최대 점수(열마다 dp 배열에 저장)](pebble.c)
+[3×5 점수판에서 가로세로로 붙지 않게 조약돌을 놓아 얻는 최대 점수(열마다 dp 배열에 저장)](c/pebble.c)
 
 ```sh
 python3 run.py pebble
@@ -32,7 +32,7 @@ python3 run.py pebble
 
 ## pebble_prev_curr
 
-[같은 조약돌 문제를 직전 열(prev)과 현재 열(curr) 배열 두 개만으로 푸는 코드](pebble_prev_curr.c)
+[같은 조약돌 문제를 직전 열(prev)과 현재 열(curr) 배열 두 개만으로 푸는 코드](c/pebble_prev_curr.c)
 
 ```sh
 python3 run.py pebble_prev_curr
@@ -44,7 +44,7 @@ python3 run.py pebble_prev_curr
 
 ## lcs
 
-[두 문자열 `ABCD`와 `AEBD`의 최장 공통 부분 수열 길이(메모이제이션)](lcs.c)
+[두 문자열 `ABCD`와 `AEBD`의 최장 공통 부분 수열 길이(메모이제이션)](c/lcs.c)
 
 ```sh
 python3 run.py lcs

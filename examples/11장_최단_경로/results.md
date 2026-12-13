@@ -4,7 +4,7 @@
 
 ## dijkstra
 
-[아직 확정하지 않은 정점 중 거리가 가장 짧은 정점을 하나씩 확정하는 다익스트라](dijkstra.c)
+[아직 확정하지 않은 정점 중 거리가 가장 짧은 정점을 하나씩 확정하는 다익스트라](c/dijkstra.c)
 
 입력은 [dijkstra.in](dijkstra.in)에서 읽습니다.
 
@@ -23,7 +23,7 @@ python3 run.py dijkstra
 
 ## bellman_ford
 
-[모든 간선을 정점 수보다 하나 적은 횟수만큼 완화하고 음의 순환을 찾는 벨만-포드](bellman_ford.c)
+[모든 간선을 정점 수보다 하나 적은 횟수만큼 완화하고 음의 순환을 찾는 벨만-포드](c/bellman_ford.c)
 
 입력은 [bellman_ford.in](bellman_ford.in)에서 읽습니다.
 
@@ -43,7 +43,7 @@ vertex 5: dist = 14, prev = 2
 
 ## floyd_warshall
 
-[중간 정점을 하나씩 늘려 가며 모든 쌍의 거리를 갱신하고 경로를 복원하는 플로이드-워셜](floyd_warshall.c)
+[중간 정점을 하나씩 늘려 가며 모든 쌍의 거리를 갱신하고 경로를 복원하는 플로이드-워셜](c/floyd_warshall.c)
 
 입력은 [floyd_warshall.in](floyd_warshall.in)에서 읽습니다.
 

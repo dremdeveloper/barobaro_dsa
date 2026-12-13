@@ -4,7 +4,7 @@
 
 ## max_heap
 
-[최대 힙 만들기, 삽입과 최댓값 꺼내기](max_heap.c)
+[최대 힙 만들기, 삽입과 최댓값 꺼내기](c/max_heap.c)
 
 ```sh
 python3 run.py max_heap
@@ -19,7 +19,7 @@ empty extract_max: -2147483648
 
 ## priority_queue
 
-[최대 힙의 삽입과 꺼내기로 만든 우선순위 큐](priority_queue.c)
+[최대 힙의 삽입과 꺼내기로 만든 우선순위 큐](c/priority_queue.c)
 
 ```sh
 python3 run.py priority_queue

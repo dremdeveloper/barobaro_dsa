@@ -6,7 +6,7 @@
 
 ## array_stack
 
-[크기가 정해진 배열과 `top` 인덱스로 만든 스택](array_stack.c)
+[크기가 정해진 배열과 `top` 인덱스로 만든 스택](c/array_stack.c)
 
 ```sh
 python3 run.py array_stack
@@ -22,7 +22,7 @@ Error: Stack underflow
 
 ## linked_list_stack
 
-[노드를 맨 앞에 붙이고 떼는 연결 리스트 스택](linked_list_stack.c)
+[노드를 맨 앞에 붙이고 떼는 연결 리스트 스택](c/linked_list_stack.c)
 
 ```sh
 python3 run.py linked_list_stack

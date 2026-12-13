@@ -4,7 +4,7 @@
 
 ## bubble_sort
 
-[이웃한 두 원소를 비교해 큰 값을 뒤로 보내는 버블 정렬](bubble_sort.c)
+[이웃한 두 원소를 비교해 큰 값을 뒤로 보내는 버블 정렬](c/bubble_sort.c)
 
 ```sh
 python3 run.py bubble_sort
@@ -17,7 +17,7 @@ python3 run.py bubble_sort
 
 ## selection_sort
 
-[남은 구간에서 가장 작은 값을 골라 앞으로 보내는 선택 정렬](selection_sort.c)
+[남은 구간에서 가장 작은 값을 골라 앞으로 보내는 선택 정렬](c/selection_sort.c)
 
 ```sh
 python3 run.py selection_sort
@@ -30,7 +30,7 @@ python3 run.py selection_sort
 
 ## insertion_sort
 
-[앞쪽 정렬된 구간에 원소를 하나씩 끼워 넣는 삽입 정렬](insertion_sort.c)
+[앞쪽 정렬된 구간에 원소를 하나씩 끼워 넣는 삽입 정렬](c/insertion_sort.c)
 
 ```sh
 python3 run.py insertion_sort
@@ -43,7 +43,7 @@ python3 run.py insertion_sort
 
 ## merge_sort
 
-[반으로 나눠 정렬한 뒤 합치는 병합 정렬](merge_sort.c)
+[반으로 나눠 정렬한 뒤 합치는 병합 정렬](c/merge_sort.c)
 
 ```sh
 python3 run.py merge_sort
@@ -56,7 +56,7 @@ python3 run.py merge_sort
 
 ## quick_sort
 
-[맨 오른쪽 원소를 피벗으로 나누는 퀵 정렬](quick_sort.c)
+[맨 오른쪽 원소를 피벗으로 나누는 퀵 정렬](c/quick_sort.c)
 
 ```sh
 python3 run.py quick_sort
@@ -69,7 +69,7 @@ python3 run.py quick_sort
 
 ## heap_sort
 
-[최대 힙을 만든 뒤 최댓값을 하나씩 뒤로 보내는 힙 정렬](heap_sort.c)
+[최대 힙을 만든 뒤 최댓값을 하나씩 뒤로 보내는 힙 정렬](c/heap_sort.c)
 
 ```sh
 python3 run.py heap_sort
@@ -82,7 +82,7 @@ python3 run.py heap_sort
 
 ## counting_sort
 
-[값마다 개수를 센 뒤 누적합으로 자리를 정하는 계수 정렬](counting_sort.c)
+[값마다 개수를 센 뒤 누적합으로 자리를 정하는 계수 정렬](c/counting_sort.c)
 
 ```sh
 python3 run.py counting_sort
@@ -95,7 +95,7 @@ python3 run.py counting_sort
 
 ## radix_sort
 
-[1의 자리부터 자릿수마다 계수 정렬을 반복하는 기수 정렬](radix_sort.c)
+[1의 자리부터 자릿수마다 계수 정렬을 반복하는 기수 정렬](c/radix_sort.c)
 
 ```sh
 python3 run.py radix_sort

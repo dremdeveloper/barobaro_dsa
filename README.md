@@ -10,18 +10,25 @@ C가 처음이라면 [2장의 배열 예제](guide/start.md)부터 같이 해 �
 
 ## 폴더 구조
 
-5장을 읽고 계시다면 `05장_스택` 폴더를 열어 보세요. `examples` 아래에는 [본문 예제](examples/05장_스택/)가, `practice` 아래에는 [실전 문제 풀이](practice/05장_스택/)가 있습니다.
+[5장 스택](examples/05장_스택/)을 열어 볼까요? 책에 실린 [배열 스택 코드](examples/05장_스택/c/array_stack.c)는 `c`에, [같은 예제의 Python 코드](examples/05장_스택/python/array_stack.py)는 `python`에 있습니다. 장 끝의 [실전 문제 풀이](practice/05장_스택/)는 `practice`에서 찾으세요.
 
 ```text
 barobaro_dsa/
-├── examples/   본문 예제와 실행 결과
+├── examples/   본문 예제 (1~15장)
+│   └── 05장_스택/
+│       ├── c/          C
+│       ├── cpp/        C++
+│       ├── java/       Java
+│       ├── python/     Python
+│       ├── README.md   예제 설명
+│       └── results.md  실행 결과
 ├── practice/   실전 문제와 C 풀이
 ├── leetcode/   장별 추가 문제
 ├── syntax/     언어별 문법 예제
 ├── guide/      실행 안내와 진도표
 ├── prompts/    부록의 AI 질문 예시
 ├── tests/      예제와 링크 검사
-├── assets/     책 표지
+├── assets/     책 표지와 실습 그림
 ├── .github/    오류 제보 양식
 └── run.py      예제와 실전 문제 실행
 ```
@@ -35,7 +42,9 @@ barobaro_dsa/
 python3 run.py 05
 ```
 
-5장의 예제와 실전 문제 이름 옆에 파일 경로가 나옵니다. 첫 번째 실전 문제인 ‘2진수 변환하기’를 실행해 봅시다.
+5장의 C 예제와 실전 문제 이름 옆에 파일 경로가 나옵니다. Python 예제만 찾으려면 `python3 run.py 05 --lang py`를 입력하세요.
+
+첫 번째 실전 문제인 ‘2진수 변환하기’를 실행해 봅시다.
 
 ```sh
 python3 run.py 05-01
@@ -49,21 +58,21 @@ python3 run.py 05-01
 
 | 장 | 예제 | 문제 |
 |---:|---|---:|
-| 1 | [자료구조와 알고리즘](examples/01장_자료구조와_알고리즘/README.md) | — |
-| 2 | [자료구조를 위한 C언어 문법](examples/02장_자료구조를_위한_C언어_문법/README.md) | [2문제](practice/02장_자료구조를_위한_C언어_문법/README.md) |
-| 3 | [배열의 활용](examples/03장_배열의_활용/README.md) | [2문제](practice/03장_배열의_활용/README.md) |
-| 4 | [연결 리스트](examples/04장_연결_리스트/README.md) | [1문제](practice/04장_연결_리스트/README.md) |
-| 5 | [스택](examples/05장_스택/README.md) | [3문제](practice/05장_스택/README.md) |
-| 6 | [큐](examples/06장_큐/README.md) | [1문제](practice/06장_큐/README.md) |
-| 7 | [트리](examples/07장_트리/README.md) | [2문제](practice/07장_트리/README.md) |
-| 8 | [우선순위 큐와 힙](examples/08장_우선순위_큐와_힙/README.md) | [2문제](practice/08장_우선순위_큐와_힙/README.md) |
-| 9 | [정렬](examples/09장_정렬/README.md) | [2문제](practice/09장_정렬/README.md) |
-| 10 | [그래프](examples/10장_그래프/README.md) | [3문제](practice/10장_그래프/README.md) |
-| 11 | [최단 경로](examples/11장_최단_경로/README.md) | [2문제](practice/11장_최단_경로/README.md) |
-| 12 | [백트래킹](examples/12장_백트래킹/README.md) | [2문제](practice/12장_백트래킹/README.md) |
-| 13 | [해시](examples/13장_해시/README.md) | [2문제](practice/13장_해시/README.md) |
-| 14 | [동적 계획법](examples/14장_동적_계획법/README.md) | [2문제](practice/14장_동적_계획법/README.md) |
-| 15 | [그리디](examples/15장_그리디/README.md) | [2문제](practice/15장_그리디/README.md) |
+| 1 | [자료구조와 알고리즘](examples/01장_자료구조와_알고리즘/) | — |
+| 2 | [자료구조를 위한 C언어 문법](examples/02장_자료구조를_위한_C언어_문법/) | [2문제](practice/02장_자료구조를_위한_C언어_문법/README.md) |
+| 3 | [배열의 활용](examples/03장_배열의_활용/) | [2문제](practice/03장_배열의_활용/README.md) |
+| 4 | [연결 리스트](examples/04장_연결_리스트/) | [1문제](practice/04장_연결_리스트/README.md) |
+| 5 | [스택](examples/05장_스택/) | [3문제](practice/05장_스택/README.md) |
+| 6 | [큐](examples/06장_큐/) | [1문제](practice/06장_큐/README.md) |
+| 7 | [트리](examples/07장_트리/) | [2문제](practice/07장_트리/README.md) |
+| 8 | [우선순위 큐와 힙](examples/08장_우선순위_큐와_힙/) | [2문제](practice/08장_우선순위_큐와_힙/README.md) |
+| 9 | [정렬](examples/09장_정렬/) | [2문제](practice/09장_정렬/README.md) |
+| 10 | [그래프](examples/10장_그래프/) | [3문제](practice/10장_그래프/README.md) |
+| 11 | [최단 경로](examples/11장_최단_경로/) | [2문제](practice/11장_최단_경로/README.md) |
+| 12 | [백트래킹](examples/12장_백트래킹/) | [2문제](practice/12장_백트래킹/README.md) |
+| 13 | [해시](examples/13장_해시/) | [2문제](practice/13장_해시/README.md) |
+| 14 | [동적 계획법](examples/14장_동적_계획법/) | [2문제](practice/14장_동적_계획법/README.md) |
+| 15 | [그리디](examples/15장_그리디/) | [2문제](practice/15장_그리디/README.md) |
 
 ## 실습 자료
 

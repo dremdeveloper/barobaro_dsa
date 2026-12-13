@@ -2,10 +2,10 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 10.2 | [인접 행렬](adjacency_matrix_graph.c) | [출력](results.md#adjacency_matrix_graph) |
-| 10.2 | [인접 리스트](adjacency_list_graph.c) | [출력](results.md#adjacency_list_graph) |
-| 10.3 | [깊이 우선 탐색(DFS)](graph_dfs.c) | [출력](results.md#graph_dfs) |
-| 10.4 | [너비 우선 탐색(BFS)](graph_bfs.c) | [출력](results.md#graph_bfs) |
+| 10.2 | [인접 행렬](c/adjacency_matrix_graph.c) | [출력](results.md#adjacency_matrix_graph) |
+| 10.2 | [인접 리스트](c/adjacency_list_graph.c) | [출력](results.md#adjacency_list_graph) |
+| 10.3 | [깊이 우선 탐색(DFS)](c/graph_dfs.c) | [출력](results.md#graph_dfs) |
+| 10.4 | [너비 우선 탐색(BFS)](c/graph_bfs.c) | [출력](results.md#graph_bfs) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -14,10 +14,10 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 인접 행렬 | [C++](adjacency_matrix_graph.cpp) | [Java](AdjacencyMatrixGraph.java) | [Python](adjacency_matrix_graph.py) |
-| 인접 리스트 | [C++](adjacency_list_graph.cpp) | [Java](AdjacencyListGraph.java) | [Python](adjacency_list_graph.py) |
-| 깊이 우선 탐색(DFS) | [C++](graph_dfs.cpp) | [Java](GraphDfs.java) | [Python](graph_dfs.py) |
-| 너비 우선 탐색(BFS) | [C++](graph_bfs.cpp) | [Java](GraphBfs.java) | [Python](graph_bfs.py) |
+| 인접 행렬 | [C++](cpp/adjacency_matrix_graph.cpp) | [Java](java/AdjacencyMatrixGraph.java) | [Python](python/adjacency_matrix_graph.py) |
+| 인접 리스트 | [C++](cpp/adjacency_list_graph.cpp) | [Java](java/AdjacencyListGraph.java) | [Python](python/adjacency_list_graph.py) |
+| 깊이 우선 탐색(DFS) | [C++](cpp/graph_dfs.cpp) | [Java](java/GraphDfs.java) | [Python](python/graph_dfs.py) |
+| 너비 우선 탐색(BFS) | [C++](cpp/graph_bfs.cpp) | [Java](java/GraphBfs.java) | [Python](python/graph_bfs.py) |
 
 </details>
 
@@ -25,7 +25,7 @@
 
 0번 정점에서 출발해 1번까지 갔습니다. 다음으로 1의 이웃인 3을 방문할지, 큐에서 기다리던 2를 방문할지는 탐색 방법에 따라 달라집니다.
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`graph_bfs.c`](graph_bfs.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`graph_bfs.c`](c/graph_bfs.c)를 실행합니다.
 
 ```sh
 python3 run.py graph_bfs

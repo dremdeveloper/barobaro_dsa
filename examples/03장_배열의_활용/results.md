@@ -4,7 +4,7 @@
 
 ## offset_array
 
-[8방향 오프셋 배열로 격자의 주변 칸 살피기](offset_array.c)
+[8방향 오프셋 배열로 격자의 주변 칸 살피기](c/offset_array.c)
 
 ```sh
 python3 run.py offset_array
@@ -28,7 +28,7 @@ W    ( 0,-1) -> ( 0, 1) [OK]
 
 ## sparse_matrix_2d
 
-[희소 행렬을 2차원 배열에 그대로 저장하기](sparse_matrix_2d.c)
+[희소 행렬을 2차원 배열에 그대로 저장하기](c/sparse_matrix_2d.c)
 
 ```sh
 python3 run.py sparse_matrix_2d
@@ -44,7 +44,7 @@ python3 run.py sparse_matrix_2d
 
 ## sparse_matrix_coo
 
-[희소 행렬을 행, 열, 값 세 배열(좌표 리스트)로 저장했다가 복원하기](sparse_matrix_coo.c)
+[희소 행렬을 행, 열, 값 세 배열(좌표 리스트)로 저장했다가 복원하기](c/sparse_matrix_coo.c)
 
 ```sh
 python3 run.py sparse_matrix_coo
@@ -60,7 +60,7 @@ python3 run.py sparse_matrix_coo
 
 ## coefficient_array
 
-[인덱스를 지수로 삼아 다항식의 계수를 저장하기](coefficient_array.c)
+[인덱스를 지수로 삼아 다항식의 계수를 저장하기](c/coefficient_array.c)
 
 ```sh
 python3 run.py coefficient_array
@@ -72,7 +72,7 @@ python3 run.py coefficient_array
 
 ## exponent_coefficient_array
 
-[계수 배열과 지수 배열을 나란히 두어 0이 아닌 항만 저장하기](exponent_coefficient_array.c)
+[계수 배열과 지수 배열을 나란히 두어 0이 아닌 항만 저장하기](c/exponent_coefficient_array.c)
 
 ```sh
 python3 run.py exponent_coefficient_array
@@ -84,7 +84,7 @@ python3 run.py exponent_coefficient_array
 
 ## term_struct_array
 
-[계수와 지수를 구조체 하나로 묶어 배열에 저장하기](term_struct_array.c)
+[계수와 지수를 구조체 하나로 묶어 배열에 저장하기](c/term_struct_array.c)
 
 ```sh
 python3 run.py term_struct_array

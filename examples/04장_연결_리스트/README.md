@@ -2,9 +2,9 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 04.2 | [단일 연결 리스트](singly_linked_list.c) | [출력](results.md#singly_linked_list) |
-| 04.3 | [이중 연결 리스트](doubly_linked_list.c) | [출력](results.md#doubly_linked_list) |
-| 04.4 | [원형 연결 리스트](circular_linked_list.c) | [출력](results.md#circular_linked_list) |
+| 04.2 | [단일 연결 리스트](c/singly_linked_list.c) | [출력](results.md#singly_linked_list) |
+| 04.3 | [이중 연결 리스트](c/doubly_linked_list.c) | [출력](results.md#doubly_linked_list) |
+| 04.4 | [원형 연결 리스트](c/circular_linked_list.c) | [출력](results.md#circular_linked_list) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -13,9 +13,9 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 단일 연결 리스트 | [C++](singly_linked_list.cpp) | [Java](SinglyLinkedList.java) | [Python](singly_linked_list.py) |
-| 이중 연결 리스트 | [C++](doubly_linked_list.cpp) | [Java](DoublyLinkedList.java) | [Python](doubly_linked_list.py) |
-| 원형 연결 리스트 | [C++](circular_linked_list.cpp) | [Java](CircularLinkedList.java) | [Python](circular_linked_list.py) |
+| 단일 연결 리스트 | [C++](cpp/singly_linked_list.cpp) | [Java](java/SinglyLinkedList.java) | [Python](python/singly_linked_list.py) |
+| 이중 연결 리스트 | [C++](cpp/doubly_linked_list.cpp) | [Java](java/DoublyLinkedList.java) | [Python](python/doubly_linked_list.py) |
+| 원형 연결 리스트 | [C++](cpp/circular_linked_list.cpp) | [Java](java/CircularLinkedList.java) | [Python](python/circular_linked_list.py) |
 
 </details>
 
@@ -23,7 +23,7 @@
 
 10과 30 사이에 있는 20을 지우려면 10의 `next`를 어디로 바꿔야 할까요? 종이에 세 노드를 그려 두고 코드를 읽어 보세요.
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`singly_linked_list.c`](singly_linked_list.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`singly_linked_list.c`](c/singly_linked_list.c)를 실행합니다.
 
 ```sh
 python3 run.py singly_linked_list

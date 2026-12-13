@@ -2,7 +2,7 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 01.2 | [세 점수 중 최댓값 찾기](find_max.c) | [출력](results.md#find_max) |
+| 01.2 | [세 점수 중 최댓값 찾기](c/find_max.c) | [출력](results.md#find_max) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -11,7 +11,7 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 세 점수 중 최댓값 찾기 | [C++](find_max.cpp) | [Java](FindMax.java) | [Python](find_max.py) |
+| 세 점수 중 최댓값 찾기 | [C++](cpp/find_max.cpp) | [Java](java/FindMax.java) | [Python](python/find_max.py) |
 
 </details>
 
@@ -19,7 +19,7 @@
 
 첫 점수 13을 최댓값으로 두고 25, 17과 차례로 비교합니다. 처음부터 최댓값을 0으로 놓으면 어떤 문제가 생길까요?
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`find_max.c`](find_max.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`find_max.c`](c/find_max.c)를 실행합니다.
 
 ```sh
 python3 run.py find_max

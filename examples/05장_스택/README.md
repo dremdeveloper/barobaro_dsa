@@ -2,8 +2,8 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 05.2 | [배열로 만든 스택](array_stack.c) | [출력](results.md#array_stack) |
-| 05.2 | [연결 리스트로 만든 스택](linked_list_stack.c) | [출력](results.md#linked_list_stack) |
+| 05.2 | [배열로 만든 스택](c/array_stack.c) | [출력](results.md#array_stack) |
+| 05.2 | [연결 리스트로 만든 스택](c/linked_list_stack.c) | [출력](results.md#linked_list_stack) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -12,8 +12,8 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 배열로 만든 스택 | [C++](array_stack.cpp) | [Java](ArrayStack.java) | [Python](array_stack.py) |
-| 연결 리스트로 만든 스택 | [C++](linked_list_stack.cpp) | [Java](LinkedListStack.java) | [Python](linked_list_stack.py) |
+| 배열로 만든 스택 | [C++](cpp/array_stack.cpp) | [Java](java/ArrayStack.java) | [Python](python/array_stack.py) |
+| 연결 리스트로 만든 스택 | [C++](cpp/linked_list_stack.cpp) | [Java](java/LinkedListStack.java) | [Python](python/linked_list_stack.py) |
 
 </details>
 
@@ -21,7 +21,7 @@
 
 1과 3을 넣고 세 번 꺼냅니다. 세 번째에는 스택이 비어 있어 `Error: Stack underflow`가 나옵니다. 두 예제 모두 이때 종료 코드 1로 끝납니다.
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`array_stack.c`](array_stack.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`array_stack.c`](c/array_stack.c)를 실행합니다.
 
 ```sh
 python3 run.py array_stack

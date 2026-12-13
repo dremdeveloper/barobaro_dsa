@@ -2,8 +2,8 @@
 
 | 절 | C 예제 | 결과 |
 |---|---|---|
-| 08.4 | [최대 힙](max_heap.c) | [출력](results.md#max_heap) |
-| 08.4 | [우선순위 큐](priority_queue.c) | [출력](results.md#priority_queue) |
+| 08.4 | [최대 힙](c/max_heap.c) | [출력](results.md#max_heap) |
+| 08.4 | [우선순위 큐](c/priority_queue.c) | [출력](results.md#priority_queue) |
 
 <details>
 <summary>C++, Java, Python 코드</summary>
@@ -12,18 +12,18 @@
 
 | 예제 | C++ | Java | Python |
 |---|---|---|---|
-| 최대 힙 | [C++](max_heap.cpp) | [Java](MaxHeap.java) | [Python](max_heap.py) |
-| 우선순위 큐 | [C++](priority_queue.cpp) | [Java](PriorityQueue.java) | [Python](priority_queue.py) |
+| 최대 힙 | [C++](cpp/max_heap.cpp) | [Java](java/MaxHeap.java) | [Python](python/max_heap.py) |
+| 우선순위 큐 | [C++](cpp/priority_queue.cpp) | [Java](java/PriorityQueue.java) | [Python](python/priority_queue.py) |
 
 </details>
 
-C에서는 [최대 힙을 실행하는 코드](max_heap_demo.c)가 별도 파일에 있습니다. 직접 컴파일할 때는 [두 파일을 함께 지정하세요](#c로-직접-컴파일하기).
+C에서는 [최대 힙을 실행하는 코드](c/max_heap_demo.c)가 별도 파일에 있습니다. 직접 컴파일할 때는 [두 파일을 함께 지정하세요](#c로-직접-컴파일하기).
 
 ## 최댓값을 두 번 조회하면
 
 `pq_extract_max`로 7을 꺼내면 6이 새 최댓값이 됩니다. `pq_maximum`으로 6을 확인한 뒤에도 6은 큐에 남아 있습니다.
 
-[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`priority_queue.c`](priority_queue.c)를 실행합니다.
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`priority_queue.c`](c/priority_queue.c)를 실행합니다.
 
 ```sh
 python3 run.py priority_queue
@@ -42,7 +42,7 @@ python3 run.py priority_queue
 
 ## C로 직접 컴파일하기
 
-[max_heap.h](max_heap.h)는 함수 이름과 인자를 알려 주고, [max_heap.c](max_heap.c)에 실제 함수가 있습니다. 이 폴더에서 실행할 예제에 맞는 명령을 고르세요.
+[max_heap.h](c/max_heap.h)는 함수 이름과 인자를 알려 주고, [max_heap.c](c/max_heap.c)에 실제 함수가 있습니다. `08장_우선순위_큐와_힙` 안의 `c` 폴더에서 터미널을 열고 실행할 예제에 맞는 명령을 고르세요.
 
 ```sh
 gcc -std=c99 -Wall -Wextra max_heap.c max_heap_demo.c -o heap
@@ -54,7 +54,7 @@ gcc -std=c99 -Wall -Wextra max_heap.c priority_queue.c -o queue
 ./queue
 ```
 
-[max_heap_demo.c](max_heap_demo.c)는 최대 힙을 시험하는 `main`입니다. `priority_queue.c`에도 `main`이 있어 둘을 한꺼번에 컴파일하면 안 됩니다. 네 언어 모두 큐에 원소 1,000개가 차면 더 넣지 않습니다.
+[max_heap_demo.c](c/max_heap_demo.c)는 최대 힙을 시험하는 `main`입니다. `priority_queue.c`에도 `main`이 있어 둘을 한꺼번에 컴파일하면 안 됩니다. 네 언어 모두 큐에 원소 1,000개가 차면 더 넣지 않습니다.
 
 ## 언어별 차이
 
