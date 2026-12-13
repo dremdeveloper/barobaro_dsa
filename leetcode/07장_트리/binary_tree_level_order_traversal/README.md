@@ -1,10 +1,6 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/07장_트리/README.md)
+# 102. 이진 트리를 층별로 읽기
 
-# 102. Binary Tree Level Order Traversal
-
-Medium, [LeetCode 문제](https://leetcode.com/problems/binary-tree-level-order-traversal/)
-
-## 문제 요약
+[LeetCode 원문 — Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) (Medium)
 
 이진 트리의 root가 주어집니다.
 
@@ -18,9 +14,17 @@ Medium, [LeetCode 문제](https://leetcode.com/problems/binary-tree-level-order-
       15   7
 ```
 
-## 풀이가 필요할 때
+## 힌트
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+[한 층이 끝나는 지점을 찾는 방법](hint.md)
+
+<details>
+<summary>제출용 코드</summary>
+
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
+
+</details>
+
+[07장 트리의 다른 문제](../README.md)

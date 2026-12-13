@@ -1,10 +1,6 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/09장_정렬/README.md)
+# 56. 겹치는 구간 합치기
 
-# 56. Merge Intervals
-
-Medium, [LeetCode 문제](https://leetcode.com/problems/merge-intervals/)
-
-## 문제 요약
+[LeetCode 원문 — Merge Intervals](https://leetcode.com/problems/merge-intervals/) (Medium)
 
 `[시작, 끝]` 모양의 구간 배열이 주어집니다.
 
@@ -12,9 +8,17 @@ Medium, [LeetCode 문제](https://leetcode.com/problems/merge-intervals/)
 
 `[1, 4]`와 `[4, 5]`처럼 끝점이 맞닿아도 겹친 것으로 봅니다.
 
-## 풀이가 필요할 때
+## 힌트
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+[구간을 시작점 순서로 놓는 이유](hint.md)
+
+<details>
+<summary>제출용 코드</summary>
+
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
+
+</details>
+
+[09장 정렬의 다른 문제](../README.md)

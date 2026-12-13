@@ -1,10 +1,6 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/08장_우선순위_큐와_힙/README.md)
+# 215. 배열에서 k번째 큰 수 찾기
 
-# 215. Kth Largest Element in an Array
-
-Medium, [LeetCode 문제](https://leetcode.com/problems/kth-largest-element-in-an-array/)
-
-## 문제 요약
+[LeetCode 원문 — Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) (Medium)
 
 정수 배열 `nums`와 k가 주어집니다.
 
@@ -12,9 +8,17 @@ Medium, [LeetCode 문제](https://leetcode.com/problems/kth-largest-element-in-a
 
 문제는 정렬하지 않고 풀 수 있는지 묻습니다.
 
-## 풀이가 필요할 때
+## 힌트
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+[k번째로 큰 값이 최소 힙의 루트에 오는 이유](hint.md)
+
+<details>
+<summary>제출용 코드</summary>
+
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
+
+</details>
+
+[08장 우선순위 큐와 힙의 다른 문제](../README.md)

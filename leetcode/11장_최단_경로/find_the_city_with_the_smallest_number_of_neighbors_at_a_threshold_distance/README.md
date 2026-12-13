@@ -1,18 +1,22 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/11장_최단_경로/README.md)
+# 1334. 거리 안에 이웃이 가장 적은 도시 찾기
 
-# 1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance
-
-Medium, [LeetCode 문제](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/)
-
-## 문제 요약
+[LeetCode 원문 — Find the City With the Smallest Number of Neighbors at a Threshold Distance](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) (Medium)
 
 도시가 0부터 n - 1까지 있고, 양방향 도로 목록 `edges`가 주어집니다. `[u, v, w]`는 u와 v 사이 거리가 w인 도로입니다.
 
 도시마다 최단 거리가 `distanceThreshold` 이하인 다른 도시의 수를 셉니다. 그 수가 가장 적은 도시를 돌려주고, 같은 도시가 여럿이면 번호가 가장 큰 도시를 돌려줍니다.
 
-## 풀이가 필요할 때
+## 힌트
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+[모든 도시 쌍의 최단 거리를 구하는 이유](hint.md)
+
+<details>
+<summary>제출용 코드</summary>
+
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
+
+</details>
+
+[11장 최단 경로의 다른 문제](../README.md)

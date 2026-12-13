@@ -1,10 +1,6 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/10장_그래프/README.md)
+# 207. 모든 과목을 수강할 수 있는지 확인하기
 
-# 207. Course Schedule
-
-Medium, [LeetCode 문제](https://leetcode.com/problems/course-schedule/)
-
-## 문제 요약
+[LeetCode 원문 — Course Schedule](https://leetcode.com/problems/course-schedule/) (Medium)
 
 과목이 0부터 numCourses - 1까지 있고, 선수 과목 목록 `prerequisites`가 주어집니다.
 
@@ -12,9 +8,17 @@ Medium, [LeetCode 문제](https://leetcode.com/problems/course-schedule/)
 
 `[[1, 0], [0, 1]]`처럼 0을 들으려면 1이 필요하고 1을 들으려면 0이 필요하면 둘 다 들을 수 없습니다.
 
-## 풀이가 필요할 때
+## 힌트
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+[지금 들을 수 있는 과목부터 고르기](hint.md)
+
+<details>
+<summary>제출용 코드</summary>
+
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
+
+</details>
+
+[10장 그래프의 다른 문제](../README.md)

@@ -1,18 +1,22 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/06장_큐/README.md)
+# 232. 스택 두 개로 큐 만들기
 
-# 232. Implement Queue using Stacks
-
-Easy, [LeetCode 문제](https://leetcode.com/problems/implement-queue-using-stacks/)
-
-## 문제 요약
+[LeetCode 원문 — Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) (Easy)
 
 스택 두 개만으로 큐를 만듭니다.
 
 push(맨 뒤에 넣기), pop(맨 앞을 꺼내기), peek(맨 앞 보기), empty(비었는지)를 지원해야 합니다. 스택 연산은 맨 위에 넣기, 맨 위에서 꺼내기, 맨 위 보기, 크기, 비었는지만 쓸 수 있습니다.
 
-## 풀이가 필요할 때
+## 힌트
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+[두 번째 스택으로 옮기는 시점](hint.md)
+
+<details>
+<summary>제출용 코드</summary>
+
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
+
+</details>
+
+[06장 큐의 다른 문제](../README.md)

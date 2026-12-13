@@ -1,20 +1,22 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/02장_자료구조를_위한_C언어_문법/README.md)
+# 1480. 누적합 구하기
 
-# 1480. Running Sum of 1d Array
+[LeetCode 원문 — Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) (Easy)
 
-Easy, [LeetCode 문제](https://leetcode.com/problems/running-sum-of-1d-array/)
+정수 배열 `nums`의 각 위치까지 더한 값을 새 배열에 담습니다.
 
-## 문제 요약
+`[1, 2, 3, 4]`가 주어지면 첫 칸에는 1, 둘째 칸에는 1 + 2, 셋째 칸에는 1 + 2 + 3을 넣습니다. 마지막 4까지 더하면 결과는 `[1, 3, 6, 10]`입니다.
 
-정수 배열 `nums`가 주어집니다.
+## 힌트
 
-i번째 칸에 `nums[0]`부터 `nums[i]`까지의 합을 담은 배열을 만들어 돌려줍니다.
+[지금까지 구한 합에 다음 값만 더한다면](hint.md)
 
-`[1, 2, 3, 4]`가 들어오면 `[1, 3, 6, 10]`을 돌려줍니다.
+<details>
+<summary>제출용 코드</summary>
 
-## 풀이가 필요할 때
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+</details>
+
+[02장 자료구조를 위한 C언어 문법의 다른 문제](../README.md)
