@@ -1,70 +1,35 @@
-[전체 목차](../../README.md) / [프롬프트](../README.md)
+# C 문법에 관해 질문하는 법
 
-# C 문법을 읽다가 막혔을 때
+코드 전체를 붙여 넣을 때도 어느 줄에서 막혔는지 표시하세요. [연결 리스트에 쓸 메모리를 할당하는 예시](01-explain-line.md)에서는 `malloc`이 들어간 줄을 골랐습니다.
 
-C 문법이 막혔을 때 AI에게 붙여 넣는 프롬프트 16개입니다.
+## 읽다가 막혔을 때
 
-AI가 고친 코드나 정답을 먼저 주지 않고, 힌트와 확인 질문으로 내가 답을 찾게 짰습니다.
+- [01. 막힌 줄 설명받기](01-explain-line.md)
+- [03. 아는 언어와 나란히 놓고 읽기](03-compare-language.md)
+- [06. 복잡한 선언 읽기](06-read-declaration.md)
+- [07. 헷갈리는 두 문법 구별하기](07-confusing-pair.md)
+- [15. 표준 라이브러리 함수 정확히 알기](15-library-function.md)
 
-## 상황별 목록
+## 오류가 났을 때
 
-### 읽다가 막혔을 때
+- [02. 오류 메시지 해석하기](02-read-error.md)
+- [05. 실행 중에 멈춘 원인 찾기](05-runtime-crash.md)
+- [13. 환경마다 결과가 다른 코드 이해하기](13-undefined-behavior.md)
 
-| 파일 | 이럴 때 씁니다 |
-|---|---|
-| [01-explain-line.md](01-explain-line.md) | 예제 코드의 한 줄이 이해되지 않는다 |
-| [03-compare-language.md](03-compare-language.md) | 파이썬이나 자바와 나란히 놓고 C 코드를 읽고 싶다 |
-| [06-read-declaration.md](06-read-declaration.md) | `Node **head`, `int (*cmp)(...)` 같은 선언이 읽히지 않는다 |
-| [07-confusing-pair.md](07-confusing-pair.md) | `char s[]`와 `char *s`처럼 비슷한 문법을 자꾸 바꿔 쓴다 |
-| [15-library-function.md](15-library-function.md) | memset, qsort, realloc을 정확히 알고 쓰고 싶다 |
+## 익혔는지 확인할 때
 
-### 오류가 났을 때
+- [04. 실행 결과 맞히기](04-output-quiz.md)
+- [08. 직접 설명하고 빠진 부분 찾기](08-explain-back.md)
+- [09. 빈칸 채우며 코드 써 보기](09-fill-blank.md)
+- [10. 버그 찾기 문제 풀기](10-find-bug.md)
+- [12. 새 장을 읽기 전에 문법 점검하기](12-chapter-check.md)
 
-| 파일 | 이럴 때 씁니다 |
-|---|---|
-| [02-read-error.md](02-read-error.md) | 컴파일 오류나 경고의 뜻을 모르겠다 |
-| [05-runtime-crash.md](05-runtime-crash.md) | 실행하면 Segmentation fault로 멈춘다 |
-| [13-undefined-behavior.md](13-undefined-behavior.md) | 내 컴퓨터에서는 맞는데 채점 사이트에서 틀린다 |
+## 코드를 쓸 때
 
-### 익혔는지 확인할 때
+- [11. 내가 짠 코드 검토받기](11-review-my-code.md)
+- [14. 입력 형식대로 읽는 코드 만들기](14-input-format.md)
+- [16. AI가 작성한 코드 검토하기](16-own-ai-code.md)
 
-| 파일 | 이럴 때 씁니다 |
-|---|---|
-| [04-output-quiz.md](04-output-quiz.md) | 코드를 보고 실행 결과를 맞힐 수 있는지 보고 싶다 |
-| [08-explain-back.md](08-explain-back.md) | 개념을 내 말로 설명할 수 있는지 보고 싶다 |
-| [09-fill-blank.md](09-fill-blank.md) | 읽을 수는 있는데 직접 쓰려면 손이 안 움직인다 |
-| [10-find-bug.md](10-find-bug.md) | 남의 코드에서 틀린 곳을 찾는 연습을 하고 싶다 |
-| [12-chapter-check.md](12-chapter-check.md) | 새 장을 읽기 전에 필요한 문법을 점검하고 싶다 |
+변수 값이나 화살표가 바뀌는 순서를 보고 싶다면 [자료구조와 알고리즘을 그림으로 확인하기](../ds-simulator/README.md)를 참고하세요.
 
-### 코드를 쓸 때
-
-| 파일 | 이럴 때 씁니다 |
-|---|---|
-| [11-review-my-code.md](11-review-my-code.md) | 직접 구현한 자료구조가 맞는지 확신이 없다 |
-| [14-input-format.md](14-input-format.md) | 알고리즘 문제의 입력을 읽는 코드에서 막힌다 |
-| [16-own-ai-code.md](16-own-ai-code.md) | AI가 짜 준 코드를 쓰기 전에 내가 이해했는지 확인하고 싶다 |
-
-처음이라면 01부터 써 봅니다.
-
-파일 구성이 모두 같아서 하나를 써 보면 나머지도 바로 쓸 수 있습니다.
-
-## 파일 구성
-
-```text
-# 번호. 이름        한두 줄 설명
-## 프롬프트         복사해서 쓰는 부분. { }만 바꿔 넣음
-## 예시             { }를 채운 프롬프트. 그대로 붙여 넣어 볼 수 있음
-## 예상 답변        AI 답의 대략적인 모양
-## (넣어 볼 값)     프롬프트에 넣어 볼 값이나 자주 만나는 경우
-## 확인하기         AI 답이 맞는지 직접 확인하는 방법
-```
-
-`{ }`에 넣을 내용이 짧은 파일은 예시를 따로 두지 않았습니다.
-
-프롬프트에 적힌 기본값이 곧 예시입니다.
-
-## 함께 보면 좋은 곳
-
-- [../ds-simulator](../ds-simulator/README.md): 자료구조가 연산마다 어떻게 바뀌는지 따라가는 프롬프트
-- [../../syntax](../../syntax/README.md): 프롬프트 답을 맞춰 볼 문법 예제
-- [../README.md](../README.md): 프롬프트 쓰는 법과 AI 답이 이상할 때 되묻는 문장
+[질문을 복사하고 답변을 확인하는 방법](../README.md)도 함께 읽어 보세요.
