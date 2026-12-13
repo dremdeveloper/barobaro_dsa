@@ -1,76 +1,78 @@
 # 바로바로 자료구조 알고리즘 C언어 편
 
-<img src="assets/cover.jpg" alt="바로바로 자료구조 알고리즘 C언어 편 표지" width="180" align="right">
+<img src="assets/cover.jpg" alt="바로바로 자료구조 알고리즘 C언어 편 표지" width="144" align="right">
 
-『바로바로 자료구조 알고리즘 C언어 편』(박경록 지음, 골든래빗) 독자용 저장소입니다.
+**박경록 지음 · 골든래빗**
 
-책은 C 문법을 따로 설명하지 않습니다. 그래서 책을 읽다가 막히는 문법을 찾아보는 예제와, AI에게 붙여 넣어 공부하는 프롬프트를 이 저장소에 모았습니다.
+책을 펴 놓고 코드를 따라 치다가 한 줄에서 막혔나요? 아래 목차에서 읽고 있는 장을 누르면 책 순서대로 예제가 나옵니다. 각 예제 옆의 **출력**을 누르면 내 결과와 바로 비교할 수 있습니다.
 
-## 구성
+[처음 실행하기](guide/start.md)　·　[30일 실습표](guide/plan.md)　·　[오류가 났을 때](guide/help.md)
 
-```text
-barobaro_dsa/
-├── syntax/              문법 예제 (주제 24개를 C, Python, C++, Java로 작성)
-│   ├── c/
-│   ├── python/
-│   ├── cpp/
-│   └── java/
-├── prompts/             AI에게 붙여 넣어 쓰는 공부용 프롬프트
-│   ├── syntax-tutor/    C 문법이 막혔을 때 (16개)
-│   └── ds-simulator/    자료구조가 움직이는 과정을 따라갈 때 (16개)
-├── leetcode/            장별 추천 LeetCode 문제와 C, Java, Python 풀이 (14개 장, 42문제)
-├── examples/            책 본문의 완성 코드 예제와 C++, Java, Python 버전 (14개 장, 61개)
-└── assets/              README에 쓰는 이미지
+[본문 예제](examples/README.md)　·　[실전 문제](practice/README.md)　·　[문법 사전](syntax/README.md)　·　[LeetCode](leetcode/README.md)
+
+<br clear="right">
+
+## 처음이라면, 숫자 세 개만 더해 보세요
+
+[02장 배열 예제](examples/02장_자료구조를_위한_C언어_문법/array_sum.c)에서 `13, 25, 17`을 차례로 더합니다. **두 번째 덧셈이 끝났을 때 `sum`에는 얼마가 들어 있을까요?**
+
+<details>
+<summary>종이에 쓴 답과 맞춰 보기</summary>
+
+| 몇 번째 | 이번에 읽은 값 | 더한 뒤의 `sum` |
+|---|---|---|
+| 시작 | — | 0 |
+| 첫 번째 | `arr[0]` = 13 | 13 |
+| 두 번째 | `arr[1]` = 25 | **38** |
+| 세 번째 | `arr[2]` = 17 | **55** |
+
+화면에는 마지막 값 55만 나옵니다. `printf`가 반복문 밖에 있기 때문입니다. [세 값이 모두 나오게 고쳐 보기](guide/start.md#세-줄로-바꿔-보기)
+
+</details>
+
+설치 없이 시작하려면 [웹에서 실행하는 법](guide/start.md#웹에서-먼저-실행하기)을 보세요. 이미 Python과 GCC가 있다면 저장소를 내려받아 `run.py`가 있는 폴더에서 실행합니다.
+
+```sh
+python3 run.py array_sum
 ```
 
-폴더마다 README가 있고, 그 폴더의 파일 목록과 쓰는 방법을 적어 두었습니다.
+Windows에서는 `py run.py array_sum`을 쓰세요. Python만 있다면 뒤에 `--lang py`를 붙이면 됩니다.
 
-## 시작하기
+## 책에서 읽고 있는 장 찾기
 
-```bash
-git clone https://github.com/dremdeveloper/barobaro_dsa.git
-cd barobaro_dsa/syntax/c
-gcc -Wall -Wextra -o 07_array 07_array.c
-./07_array
-```
+**장 제목**은 해당 장의 모든 예제와 실행 결과로, **가운데 칸**은 C 코드 한 편으로 연결됩니다. 책의 실전 문제와 추가로 고른 LeetCode 문제는 따로 풀 수 있습니다.
 
-예제는 C99, Python 3.8, C++17, Java 11 이상에서 실행됩니다.
+| 장별 예제 | 먼저 읽어 볼 코드 | 더 풀어 보기 |
+|---|---|---|
+| [01장 자료구조와 알고리즘](examples/01장_자료구조와_알고리즘/README.md) | [세 점수 중 최댓값 찾기](examples/01장_자료구조와_알고리즘/find_max.c) | [반복 횟수 세기](syntax/c/04_loop.c) |
+| [02장 자료구조를 위한 C언어 문법](examples/02장_자료구조를_위한_C언어_문법/README.md) | [세 점수의 합](examples/02장_자료구조를_위한_C언어_문법/array_sum.c) | [실전](practice/02장_자료구조를_위한_C언어_문법/README.md) · [LeetCode](leetcode/02장_자료구조를_위한_C언어_문법/README.md) |
+| [03장 배열의 활용](examples/03장_배열의_활용/README.md) | [격자의 여덟 방향](examples/03장_배열의_활용/offset_array.c) | [실전](practice/03장_배열의_활용/README.md) · [LeetCode](leetcode/03장_배열의_활용/README.md) |
+| [04장 연결 리스트](examples/04장_연결_리스트/README.md) | [단일 연결 리스트](examples/04장_연결_리스트/singly_linked_list.c) | [실전](practice/04장_연결_리스트/README.md) · [LeetCode](leetcode/04장_연결_리스트/README.md) |
+| [05장 스택](examples/05장_스택/README.md) | [배열 스택](examples/05장_스택/array_stack.c) | [실전](practice/05장_스택/README.md) · [LeetCode](leetcode/05장_스택/README.md) |
+| [06장 큐](examples/06장_큐/README.md) | [원형 큐의 빈칸](examples/06장_큐/circular_queue.c) | [실전](practice/06장_큐/README.md) · [LeetCode](leetcode/06장_큐/README.md) |
+| [07장 트리](examples/07장_트리/README.md) | [루트가 찍히는 순서](examples/07장_트리/tree_traversal.c) | [실전](practice/07장_트리/README.md) · [LeetCode](leetcode/07장_트리/README.md) |
+| [08장 우선순위 큐와 힙](examples/08장_우선순위_큐와_힙/README.md) | [가장 큰 값 꺼내기](examples/08장_우선순위_큐와_힙/priority_queue.c) | [실전](practice/08장_우선순위_큐와_힙/README.md) · [LeetCode](leetcode/08장_우선순위_큐와_힙/README.md) |
+| [09장 정렬](examples/09장_정렬/README.md) | [4를 끼워 넣을 자리](examples/09장_정렬/insertion_sort.c) | [실전](practice/09장_정렬/README.md) · [LeetCode](leetcode/09장_정렬/README.md) |
+| [10장 그래프](examples/10장_그래프/README.md) | [그래프의 방문 순서](examples/10장_그래프/graph_bfs.c) | [실전](practice/10장_그래프/README.md) · [LeetCode](leetcode/10장_그래프/README.md) |
+| [11장 최단 경로](examples/11장_최단_경로/README.md) | [우회하면 더 짧은 길](examples/11장_최단_경로/dijkstra.c) | [실전](practice/11장_최단_경로/README.md) · [LeetCode](leetcode/11장_최단_경로/README.md) |
+| [12장 백트래킹](examples/12장_백트래킹/README.md) | [합이 5인 부분집합](examples/12장_백트래킹/subset_sum.c) | [실전](practice/12장_백트래킹/README.md) · [LeetCode](leetcode/12장_백트래킹/README.md) |
+| [13장 해시](examples/13장_해시/README.md) | [한 칸에 모인 세 값](examples/13장_해시/chaining_hash.c) | [실전](practice/13장_해시/README.md) · [LeetCode](leetcode/13장_해시/README.md) |
+| [14장 동적 계획법](examples/14장_동적_계획법/README.md) | [계단 오르는 방법의 수](examples/14장_동적_계획법/climb_stairs.c) | [실전](practice/14장_동적_계획법/README.md) · [LeetCode](leetcode/14장_동적_계획법/README.md) |
+| [15장 그리디](examples/15장_그리디/README.md) | [큰 동전부터 거슬러 주기](examples/15장_그리디/coin_change.c) | [실전](practice/15장_그리디/README.md) · [LeetCode](leetcode/15장_그리디/README.md) |
 
-언어별 설치와 실행 방법은 [syntax/README.md](syntax/README.md)에 있습니다.
+## 한 줄이 잘 읽히지 않을 때
 
-프롬프트는 파일을 열어 `## 프롬프트` 아래 코드 블록을 복사하고, `{ }` 부분만 내 코드와 값으로 바꿔 씁니다.
-
-ChatGPT, Claude, Gemini 같은 대화형 AI라면 어디에 붙여 넣어도 됩니다.
-
-## 막혔을 때 찾아갈 곳
-
-| 상황 | 볼 곳 |
+| 막힌 곳 | 먼저 볼 자료 |
 |---|---|
-| 책 예제에 모르는 C 문법이 나왔다 | [syntax/c](syntax/c/README.md)에서 같은 주제 파일 |
-| C 코드를 파이썬이나 자바와 비교해 보고 싶다 | [syntax](syntax/README.md)의 주제별 목록 |
-| 책 예제를 C++, Java, Python으로도 보고 싶다 | [examples](examples/README.md)의 장별 폴더 |
-| 코드 한 줄이 이해되지 않는다 | [막힌 줄 설명받기](prompts/syntax-tutor/01-explain-line.md) |
-| 컴파일 오류 메시지를 모르겠다 | [오류 메시지 해석하기](prompts/syntax-tutor/02-read-error.md) |
-| 실행하면 Segmentation fault로 멈춘다 | [실행 중에 멈춘 원인 찾기](prompts/syntax-tutor/05-runtime-crash.md) |
-| `Node **head` 같은 선언이 읽히지 않는다 | [복잡한 선언 읽기](prompts/syntax-tutor/06-read-declaration.md) |
-| 자료구조가 머릿속에 그려지지 않는다 | [연산 순서대로 그려 보기](prompts/ds-simulator/01-operations.md) |
-| 내가 짠 코드가 맞는지 모르겠다 | [내가 짠 코드 검토받기](prompts/syntax-tutor/11-review-my-code.md) |
-| AI가 짜 준 코드를 그대로 써도 될지 모르겠다 | [AI가 짜 준 코드를 내 것으로 만들기](prompts/syntax-tutor/16-own-ai-code.md) |
-| 장을 다 읽고 연습 문제를 더 풀고 싶다 | [leetcode](leetcode/README.md)의 장별 문제 |
-
-나머지 프롬프트는 [syntax-tutor](prompts/syntax-tutor/README.md)와 [ds-simulator](prompts/ds-simulator/README.md)의 목록에서 상황별로 찾습니다.
+| `*p`, `&x`, `Node **head`가 헷갈려요 | [포인터](syntax/c/11_pointer.c) · [함수에 주소 넘기기](syntax/c/12_argument_passing.c) |
+| `malloc`으로 만든 노드는 언제 지우나요? | [노드 세 개 만들고 해제하기](syntax/c/14_dynamic_memory.c) |
+| 재귀 함수가 언제 돌아오는지 모르겠어요 | [호출 횟수 세기](syntax/c/16_recursion.c) |
+| 스택에서 오류가 나거나 실행해도 조용해요 | [정상인 출력과 오류 구별하기](guide/help.md) |
+| Python, C++, Java로도 따라가고 싶어요 | [예제 62개](examples/README.md) · [문법 24개 주제](syntax/README.md) |
+| 부록처럼 AI와 함께 공부하고 싶어요 | [코드 한 줄 질문하기](prompts/syntax-tutor/01-explain-line.md) · [동작을 그림으로 따라가기](prompts/ds-simulator/README.md) · [질문 예시 32개](prompts/README.md) |
 
 ## 질문과 오류 제보
 
-책 내용과 예제에 대한 질문은 [카카오톡 오픈채팅방](https://open.kakao.com/o/gX0WnTCf)에서 받습니다.
+책을 읽다가 생긴 질문은 [카카오톡 오픈채팅방](https://open.kakao.com/o/gX0WnTCf)에 남겨 주세요. 예제 오류나 오탈자는 [GitHub Issues](https://github.com/dremdeveloper/barobaro_dsa/issues)에서 알려 주세요. **장과 파일 이름, 실행한 명령, 처음 나온 오류 한 줄**을 함께 적어 주시면 같은 상황을 확인하기 좋습니다.
 
-예제 코드의 오류나 오탈자는 [Issues](https://github.com/dremdeveloper/barobaro_dsa/issues)에 남겨 주세요.
-
-## 저자
-
-박경록
-
-- 블로그: [친절한 AI개발자](https://kyungrokpark.tistory.com/)
-- 링크드인: [linkedin.com/in/ultrasuperrok](https://www.linkedin.com/in/ultrasuperrok/)
-- 다른 책: [교보문고 저자 페이지](https://store.kyobobook.co.kr/person/detail/1112299903)
-- 메일: ultrasuperrok@gmail.com
+**박경록**　 [블로그](https://kyungrokpark.tistory.com/) · [LinkedIn](https://www.linkedin.com/in/ultrasuperrok/) · [다른 책](https://store.kyobobook.co.kr/person/detail/1112299903) · [이메일](mailto:ultrasuperrok@gmail.com)
