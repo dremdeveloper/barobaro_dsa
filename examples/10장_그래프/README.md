@@ -1,63 +1,72 @@
-[전체 목차](../../README.md) / [예제](../README.md) / 10장
-
 # 10장 그래프
 
-같은 모양의 그래프에서 시작합니다. 0에서 1까지 간 다음, 바로 3으로 내려갈지 줄을 서 있던 2를 먼저 볼지 예상해 보세요.
+| 절 | C 예제 | 결과 |
+|---|---|---|
+| 10.2 | [인접 행렬](adjacency_matrix_graph.c) | [출력](results.md#adjacency_matrix_graph) |
+| 10.2 | [인접 리스트](adjacency_list_graph.c) | [출력](results.md#adjacency_list_graph) |
+| 10.3 | [깊이 우선 탐색(DFS)](graph_dfs.c) | [출력](results.md#graph_dfs) |
+| 10.4 | [너비 우선 탐색(BFS)](graph_bfs.c) | [출력](results.md#graph_bfs) |
 
-**그래프의 방문 순서**　[graph_bfs.c](graph_bfs.c) · [실행 결과](results.md#graph_bfs)
+<details>
+<summary>C++, Java, Python 코드</summary>
+
+[언어별 실행 방법](../README.md#실행하기)
+
+| 예제 | C++ | Java | Python |
+|---|---|---|---|
+| 인접 행렬 | [C++](adjacency_matrix_graph.cpp) | [Java](AdjacencyMatrixGraph.java) | [Python](adjacency_matrix_graph.py) |
+| 인접 리스트 | [C++](adjacency_list_graph.cpp) | [Java](AdjacencyListGraph.java) | [Python](adjacency_list_graph.py) |
+| 깊이 우선 탐색(DFS) | [C++](graph_dfs.cpp) | [Java](GraphDfs.java) | [Python](graph_dfs.py) |
+| 너비 우선 탐색(BFS) | [C++](graph_bfs.cpp) | [Java](GraphBfs.java) | [Python](graph_bfs.py) |
+
+</details>
+
+## 세 번째로 방문하는 정점
+
+0번 정점에서 출발해 1번까지 갔습니다. 다음으로 1의 이웃인 3을 방문할지, 큐에서 기다리던 2를 방문할지는 탐색 방법에 따라 달라집니다.
+
+[`run.py`가 있는 폴더](../../guide/start.md#내-컴퓨터에서-실행하기)에서 [`graph_bfs.c`](graph_bfs.c)를 실행합니다.
 
 ```sh
 python3 run.py graph_bfs
 ```
 
-`run.py`가 있는 폴더에서 실행하세요. [처음 실행하는 법](../../guide/start.md) · [다른 언어로 실행하기](../README.md#실행하기)
-
-## 예제
-
-| 절 | C로 읽기 | 다른 언어 | 결과 |
-|---|---|---|---|
-| 10.2 | [adjacency_matrix_graph.c](adjacency_matrix_graph.c) <br> 2차원 배열로 간선 가중치를 저장하는 인접 행렬 그래프 | [C++](adjacency_matrix_graph.cpp) · [Java](AdjacencyMatrixGraph.java) · [Python](adjacency_matrix_graph.py) | [출력](results.md#adjacency_matrix_graph) |
-| 10.2 | [adjacency_list_graph.c](adjacency_list_graph.c) <br> 정점마다 연결 리스트로 이웃을 저장하는 인접 리스트 그래프 | [C++](adjacency_list_graph.cpp) · [Java](AdjacencyListGraph.java) · [Python](adjacency_list_graph.py) | [출력](results.md#adjacency_list_graph) |
-| 10.3 | [graph_dfs.c](graph_dfs.c) <br> 재귀 호출로 한 방향을 끝까지 따라가는 깊이 우선 탐색 | [C++](graph_dfs.cpp) · [Java](GraphDfs.java) · [Python](graph_dfs.py) | [출력](results.md#graph_dfs) |
-| 10.4 | [graph_bfs.c](graph_bfs.c) <br> 배열 큐로 가까운 정점부터 방문하는 너비 우선 탐색 | [C++](graph_bfs.cpp) · [Java](GraphBfs.java) · [Python](graph_bfs.py) | [출력](results.md#graph_bfs) |
-
-## 한 군데 바꿔 보기
-
 `graph_dfs`와 `graph_bfs`를 차례로 실행하세요. 방문 순서에서 처음으로 다른 숫자를 찾아보세요.
 
 <details>
-<summary>결과와 이유</summary>
+<summary>실행 결과와 비교하기</summary>
 
 세 번째가 각각 3과 2입니다. 깊이 우선 탐색은 1의 이웃으로 내려가고, 너비 우선 탐색은 먼저 큐에 들어온 2를 꺼냅니다.
 
 </details>
 
-[문법 08번](../../syntax/c/08_array_2d.c) · [한 단계씩 따라가기](../../prompts/ds-simulator/11-graph-search.md) · [실전 문제](../../practice/10장_그래프/README.md) · [LeetCode](../../leetcode/10장_그래프/README.md)
-
-## 다른 언어로 옮기면서 달라진 점
-
-- **노드 해제** C 코드의 `freeGraph`는 C++ 버전에서 `delete`로 노드를 지우는 함수로 남겼습니다. Java와 Python은 쓰지 않는 객체를 가비지 컬렉터가 거둬 가므로 `freeGraph`가 없습니다.
-
-- **전역 변수** `graph_bfs.c`는 그래프 `G`와 큐 `Q`를 전역 변수로 둡니다. Java는 클래스의 `static` 필드로, Python은 모듈 맨 위의 객체로 같은 구조를 만들었습니다.
-
-- **인접 행렬 초기화** Python 버전은 `[[INF] * n for _ in range(n)]`로 행마다 새 리스트를 만듭니다. `[[INF] * n] * n`으로 쓰면 모든 행이 같은 리스트 하나를 가리켜서, `adj[0][1]`을 바꾸면 모든 행의 1번 칸이 함께 바뀝니다.
-
-- **인접 행렬 크기** C 코드은 100×100 `int` 행렬(약 40KB)을 `main`의 지역 변수로 둡니다. C++ 버전은 같은 구조체를 `static`으로 선언해 스택 대신 정적 영역에 두었고, 출력은 같습니다.
+인접 행렬의 한 행을 읽을 때는 [2차원 배열 예제](../../syntax/c/08_array_2d.c)를 참고하세요. 방문 순서가 예상과 다르면 [DFS의 스택과 BFS의 큐](../../prompts/ds-simulator/11-graph-search.md)에 남아 있는 정점을 비교해 보세요.
 
 ## 입력을 바꿀 때
 
-네 예제 모두 책의 실행 결과와 출력이 같고, C++ 버전은 주소 검사기와 누수 검사기에서 문제가 나오지 않았습니다. C 코드도 `freeGraph`로 노드를 모두 해제해서 누수가 없습니다.
+- `adjacency_list_graph.c`에서는 정점 수를 1~100으로 정하고, 정점 번호는 0부터 정점 수보다 하나 작은 값까지만 쓰세요. 정점 수가 범위를 벗어나면 `initGraph`가 `adjList`를 초기화하지 않고 끝납니다. `addEdge`와 `isAdjacent`도 정점 번호를 검사하지 않습니다.
+- 인접 행렬에서 `INF`(1,000,000,000)는 간선이 없다는 뜻입니다. 이 값을 가중치로 쓰면 간선을 구별할 수 없습니다.
+- 정점이 일렬로 이어지면 DFS의 재귀 깊이가 정점 수만큼 늘어납니다. Python에서 예제의 정점 수 제한을 크게 늘리면 `RecursionError`가 날 수 있습니다.
 
-`adjacency_list_graph.c`의 `initGraph`는 정점 수가 1에서 100 사이가 아니면 `G->n`만 0으로 두고 돌아옵니다. 이때 `adjList`는 초기화되지 않은 채로 남는데, `addEdge`와 `isAdjacent`는 정점 번호를 확인하지 않으므로 그 뒤에 간선을 추가하면 쓰레기 값을 따라가게 됩니다. 다른 두 탐색 예제는 정점 번호를 먼저 확인합니다.
+## 언어별 차이
 
-`adjacency_matrix_graph.c`는 간선이 없다는 표시로 `INF`(1,000,000,000)를 씁니다. 그래서 가중치가 정확히 1,000,000,000인 간선은 저장해도 없는 간선으로 보입니다. 책 예제의 가중치 범위에서는 문제가 없습니다.
+**노드 해제**
 
-`graph_dfs`는 재귀 호출을 쓰므로 정점이 한 줄로 길게 이어진 그래프에서는 호출 깊이가 정점 수만큼 깊어집니다. Python은 기본 재귀 한도가 1,000이라 정점이 1,000개 가까이 한 줄로 이어지면 `RecursionError`가 납니다. 이 예제의 `MAX`는 100이라 걱정할 필요가 없습니다.
+C++의 `freeGraph`는 `delete`로 노드를 하나씩 해제합니다. Java와 Python은 쓰지 않는 객체를 가비지 컬렉터가 거둬 가므로 `freeGraph`가 없습니다.
 
-## 실행하기
+**전역 변수**
 
-[직접 컴파일하기](../README.md#실행하기) · [이 장의 출력 모아 보기](results.md)
+`graph_bfs.c`는 그래프 `G`와 큐 `Q`를 전역 변수로 둡니다. Java는 클래스의 `static` 필드로, Python은 모듈 맨 위의 객체로 같은 구조를 만들었습니다.
 
----
+**인접 행렬 초기화**
 
-[이전 장 · 정렬](../09장_정렬/README.md)　 /　 [다음 장 · 최단 경로](../11장_최단_경로/README.md)
+Python 버전은 `[[INF] * n for _ in range(n)]`로 행마다 새 리스트를 만듭니다. `[[INF] * n] * n`으로 쓰면 모든 행이 같은 리스트 하나를 가리켜서, `adj[0][1]`을 바꾸면 모든 행의 1번 칸이 함께 바뀝니다.
+
+**인접 행렬 크기**
+
+C 코드는 100×100 `int` 행렬(약 40KB)을 `main`의 지역 변수로 둡니다. C++ 버전은 같은 구조체를 `static`으로 선언해 스택 대신 정적 영역에 두었고, 출력은 같습니다.
+
+## 연습 문제
+
+- [연결 요소 개수 세기 외 2문제](../../practice/10장_그래프/README.md)
+- [LeetCode에서 고른 세 문제](../../leetcode/10장_그래프/README.md)

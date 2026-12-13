@@ -1,11 +1,3 @@
-# assets
+# 책 표지
 
-README에 쓰는 이미지를 둡니다.
-
-| 파일 | 쓰는 곳 |
-|---|---|
-| cover.jpg | 루트 [README.md](../README.md)의 책 표지 |
-
-예제 코드와 프롬프트는 이 폴더의 파일을 쓰지 않습니다.
-
-이미지를 추가할 때는 이 표에 파일 이름과 쓰는 곳을 함께 적어 주세요.
+[첫 화면](../README.md)에 쓰는 표지 이미지입니다. [cover.jpg](cover.jpg)를 교체할 때 파일 이름을 바꾸면 `README.md`의 `<img src="assets/cover.jpg">` 경로도 함께 고쳐 주세요.

@@ -1,12 +1,14 @@
-[이 장으로](README.md) · [실행 준비](../../guide/start.md)
-
 # 07장 트리 실행 결과
 
-C로 실행한 결과입니다. 줄 끝 공백은 생략했습니다. 명령은 `run.py`가 있는 첫 폴더에서 실행하세요.
+[07장 트리 예제](README.md)를 C로 실행한 결과입니다. 줄 끝의 공백은 생략했습니다. [실행 환경을 준비한 뒤](../../guide/start.md) `run.py`가 있는 폴더에서 명령을 입력하세요.
 
 ## array_tree
 
-[array_tree.c](array_tree.c) · `python3 run.py array_tree`
+[트리를 배열에 담고 인덱스 계산으로 부모와 자식 찾기](array_tree.c)
+
+```sh
+python3 run.py array_tree
+```
 
 ```text
 노드 4(인덱스 1) 왼쪽 자식: 13 오른쪽 자식: 7
@@ -18,7 +20,11 @@ C로 실행한 결과입니다. 줄 끝 공백은 생략했습니다. 명령은 
 
 ## pointer_tree
 
-[pointer_tree.c](pointer_tree.c) · `python3 run.py pointer_tree`
+[노드마다 왼쪽, 오른쪽 자식 포인터를 두어 트리 연결하기](pointer_tree.c)
+
+```sh
+python3 run.py pointer_tree
+```
 
 ```text
 노드 4 왼쪽 자식: 2, 오른쪽 자식: 5
@@ -29,7 +35,11 @@ C로 실행한 결과입니다. 줄 끝 공백은 생략했습니다. 명령은 
 
 ## tree_traversal
 
-[tree_traversal.c](tree_traversal.c) · `python3 run.py tree_traversal`
+[배열로 표현한 트리의 전위, 중위, 후위 순회](tree_traversal.c)
+
+```sh
+python3 run.py tree_traversal
+```
 
 ```text
 전위 순회: 50 30 20 40 70 60 80
@@ -39,7 +49,11 @@ C로 실행한 결과입니다. 줄 끝 공백은 생략했습니다. 명령은 
 
 ## binary_search_tree
 
-[binary_search_tree.c](binary_search_tree.c) · `python3 run.py binary_search_tree`
+[이진 탐색 트리의 삽입과 탐색](binary_search_tree.c)
+
+```sh
+python3 run.py binary_search_tree
+```
 
 ```text
 현재 트리 구성 (중위 순회): 20 30 40 50 60 70 80
@@ -48,7 +62,11 @@ C로 실행한 결과입니다. 줄 끝 공백은 생략했습니다. 명령은 
 
 ## avl_tree
 
-[avl_tree.c](avl_tree.c) · `python3 run.py avl_tree`
+[회전으로 균형을 맞추는 AVL 트리의 삽입](avl_tree.c)
+
+```sh
+python3 run.py avl_tree
+```
 
 ```text
 전위 순회 결과 :
