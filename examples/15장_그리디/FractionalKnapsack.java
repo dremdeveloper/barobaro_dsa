@@ -1,3 +1,4 @@
+// 15.4  무게 10을 담은 뒤 남은 30만큼 다음 물건을 자릅니다. 가치 120의 4분의 3을 얻게 됩니다.
 // fractional_knapsack.c를 Java로 옮긴 코드입니다. qsort 대신 Arrays.sort와 비교 람다를 씁니다.
 import java.util.Arrays;
 

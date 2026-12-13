@@ -1,3 +1,4 @@
+// 09.3  양쪽 맨 앞의 값이 같으면 왼쪽부터 꺼냅니다. 그래야 원래 앞에 있던 값이 계속 앞에 남습니다.
 // merge_sort.c를 C++로 옮긴 코드입니다. 임시 배열은 malloc 대신 vector로 만들어서 해제를 따로 하지 않습니다.
 #include <iostream>
 #include <vector>

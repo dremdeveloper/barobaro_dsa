@@ -1,3 +1,4 @@
+// 02.2  함수 안에서 15를 넣어도 호출한 쪽에는 30이 남습니다. 두 변수에 각각 상자를 그려 보세요.
 // call_by_value.c를 Java로 옮긴 코드입니다. Java도 기본형(int 등)은 값을 복사해서 넘깁니다.
 public class CallByValue {
     static void change(int x) {

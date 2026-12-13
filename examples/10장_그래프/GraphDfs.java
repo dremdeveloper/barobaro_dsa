@@ -1,3 +1,4 @@
+// 10.3  0에서 1로 간 뒤 3을 방문합니다. 막다른 곳에서 어느 호출로 돌아가는지 따라가 보세요.
 // graph_dfs.c를 Java로 옮긴 코드입니다. 노드 해제는 가비지 컬렉터가 맡으므로 freeGraph가 없습니다.
 public class GraphDfs {
     static final int MAX = 100;

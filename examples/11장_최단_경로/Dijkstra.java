@@ -1,3 +1,4 @@
+// 11.2  음이 아닌 가중치만 씁니다. 0에서 1로 바로 가면 4, 3번을 거쳐 가면 2 + 1입니다.
 // dijkstra.c를 Java로 옮긴 코드입니다. 입력은 표준 입력에서 공백으로 나눈 정수를 차례로 읽습니다.
 import java.io.BufferedReader;
 import java.io.IOException;

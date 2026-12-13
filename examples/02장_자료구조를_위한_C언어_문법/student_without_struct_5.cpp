@@ -1,3 +1,4 @@
+// 02.3  첫 학생의 점수에 둘째 학생의 학점을 붙여도 실행됩니다. 이런 실수를 어떻게 막을까요?
 // student_without_struct_5.c를 C++로 옮긴 코드입니다.
 #include <iostream>
 

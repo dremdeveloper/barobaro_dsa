@@ -1,3 +1,4 @@
+// 11.3  3에서 1로 가는 비용은 -8입니다. 한 번 훑은 뒤에도 더 짧은 길이 뒤늦게 발견될 수 있습니다.
 // bellman_ford.c를 C++로 옮긴 코드입니다.
 // 전역 배열 이름 prev가 std::prev와 겹치지 않도록 using namespace std를 쓰지 않고 std::를 붙입니다.
 #include <iostream>
@@ -11,7 +12,7 @@ struct Graph {
     int adj[MAX][MAX];
 };
 
-// ❶ 그래프, 최단 거리 배열, 이전 정점 배열은 전역변수로 선언한다.
+// ❶ 그래프, 최단 거리 배열, 이전 정점 배열은 전역 변수로 선언한다.
 Graph g;
 int dist[MAX];
 int prev[MAX];

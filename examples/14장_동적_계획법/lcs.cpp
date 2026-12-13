@@ -1,3 +1,4 @@
+// 14.4  두 문자열에서 A, B, D를 차례로 찾아보세요. 중간의 글자를 건너뛰어도 순서가 맞으면 됩니다.
 // lcs.c를 C++로 옮긴 코드입니다. 문자열은 string으로 받고, 최댓값은 std::max를 씁니다.
 #include <algorithm>
 #include <iostream>

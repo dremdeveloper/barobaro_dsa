@@ -1,3 +1,4 @@
+// 10.2  0에서 1로 가는 간선은 0행 1열에 기록합니다. 반대 방향은 별도의 칸입니다.
 // adjacency_matrix_graph.c를 Java로 옮긴 코드입니다.
 public class AdjacencyMatrixGraph {
     static final int MAX = 100;

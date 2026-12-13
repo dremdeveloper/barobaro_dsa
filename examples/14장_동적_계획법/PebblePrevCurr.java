@@ -1,3 +1,4 @@
+// 14.3  이번 열의 네 점수를 모두 구할 때까지 직전 열을 덮어쓰면 안 됩니다. 어느 줄에서 옮기는지 보세요.
 // pebble_prev_curr.c를 Java로 옮긴 코드입니다.
 public class PebblePrevCurr {
     static final int COLS = 5;

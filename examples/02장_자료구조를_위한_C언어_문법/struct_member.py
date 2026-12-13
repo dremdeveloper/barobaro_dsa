@@ -1,3 +1,4 @@
+# 02.3  학생의 점수를 85.5에서 90으로 바꿉니다. 이름과 학번은 어느 줄에서도 다시 쓰지 않습니다.
 # struct_member.c를 Python으로 옮긴 코드입니다. 파이썬은 구조체 대신 클래스를 씁니다.
 from dataclasses import dataclass
 

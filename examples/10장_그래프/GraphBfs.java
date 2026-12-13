@@ -1,3 +1,4 @@
+// 10.4  0의 이웃 1과 2가 먼저 줄을 섭니다. 1에서 발견한 3과 4는 2 뒤에 섭니다.
 // graph_bfs.c를 Java로 옮긴 코드입니다. C의 전역 변수 G와 Q는 static 필드로 둡니다.
 public class GraphBfs {
     static final int MAX = 100;

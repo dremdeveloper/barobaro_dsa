@@ -1,3 +1,4 @@
+// 09.3  첫 피벗은 맨 오른쪽의 7입니다. 7의 자리가 정해지면 다음 두 호출에서는 그 자리를 뺍니다.
 // quick_sort.c를 Java로 옮긴 코드입니다.
 public class QuickSort {
     static int partition(int[] A, int left, int right) {

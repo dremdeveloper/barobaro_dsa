@@ -1,3 +1,5 @@
+// 02.3  함수가 끝나도 90점이 남습니다. 앞의 값 전달 예제에서 30이 그대로였던 이유와 비교해 보세요.
+
 #include <stdio.h>
 
 struct Student {
@@ -8,7 +10,7 @@ struct Student {
 
 void updateScore(struct Student *ptr)
 {
-    (*ptr).score = 90.0;  // ❶ 기존 구조체의 점수 변경
+    (*ptr).score = 90.0;  // ❶ (*ptr).score는 ptr->score와 같은 표현입니다.
 }
 
 int main(void)

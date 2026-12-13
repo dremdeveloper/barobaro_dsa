@@ -1,3 +1,5 @@
+// 02.4  책에서는 100만 번 더할 때의 스택 한계를 다룹니다. 여기서는 5부터 0까지 내려갔다가 돌아오는 과정을 봅니다.
+
 #include <stdio.h>
 
 long long sum(int n)
@@ -10,6 +12,6 @@ long long sum(int n)
 
 int main(void)
 {
-    printf("%lld\n", sum(1000000));
+    printf("%lld\n", sum(5));
     return 0;
 }

@@ -1,3 +1,4 @@
+// 09.2  4를 끼울 때 앞에는 1과 5가 있습니다. 5만 한 칸 밀면 4의 자리가 생깁니다.
 // insertion_sort.c를 Java로 옮긴 코드입니다.
 public class InsertionSort {
     static void insertionSort(int[] A, int N) {

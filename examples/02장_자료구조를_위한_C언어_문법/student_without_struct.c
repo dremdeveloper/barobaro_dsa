@@ -1,3 +1,5 @@
+// 02.3  맨 앞 점수 90이 무슨 과목인지, 출력하는 쪽과 저장하는 쪽을 함께 읽어 보세요.
+
 #include <stdio.h>
 
 void printStudent(int scores[], char grade)

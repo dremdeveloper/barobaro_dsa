@@ -1,3 +1,4 @@
+// 09.4  0 이상의 작은 정수로 연습하세요. 누적 개수가 3이면 그 값이 들어갈 마지막 자리는 2번입니다.
 // counting_sort.c를 Java로 옮긴 코드입니다. 배열은 new로 만들면 0으로 채워지고, 해제는 가비지 컬렉터가 맡습니다.
 public class CountingSort {
     static void countingSort(int[] A, int N) {

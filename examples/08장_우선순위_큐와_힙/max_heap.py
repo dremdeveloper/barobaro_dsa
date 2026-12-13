@@ -1,3 +1,4 @@
+# 08.4  가장 큰 값은 1번 칸에 있습니다. 맨 뒤의 값을 그 자리로 옮긴 다음 더 큰 자식 쪽으로 내려갑니다.
 # max_heap.c를 Python으로 옮긴 코드입니다.
 # C 원본은 힙 함수만 있고 main이 없습니다. 여기서는 함수를 직접 실행해 볼 수 있도록 맨 아래에 짧은 시험 코드를 붙였습니다.
 # 파이썬에는 int 변수의 주소를 넘기는 방법이 없어서, C의 int *heap_size 대신 바뀐 크기를 돌려받습니다.
@@ -12,6 +13,7 @@ def left(i): return i * 2
 def right(i): return i * 2 + 1
 
 
+# ❷ C의 swap 대신 두 값을 한 줄에서 맞바꿉니다. 실제 교환은 ❻에서 합니다.
 # ❸ 아래로 내려가며(Down-Heap) 최대 힙 성질 복구
 def max_heapify(A, i, heap_size):
     while True:
@@ -29,7 +31,7 @@ def max_heapify(A, i, heap_size):
         if largest == i:
             break
 
-        # ❷❻ 더 큰 자식과 교환한 후, 내려간 위치에서 반복 (파이썬은 a, b = b, a로 바로 교환합니다)
+        # ❻ 더 큰 자식과 교환한 후, 내려간 위치에서 반복 (파이썬은 a, b = b, a로 바로 교환합니다)
         A[i], A[largest] = A[largest], A[i]
         i = largest
 

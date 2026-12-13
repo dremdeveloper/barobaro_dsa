@@ -1,30 +1,32 @@
+// 06.4  마지막 30을 꺼낸 직후 앞과 뒤가 모두 비었는지 보세요. 다음 삽입은 다시 첫 삽입이 됩니다.
+
 #include <stdio.h>
 #include <stdlib.h>
 
-//❶ 노드 구조체 정의
+// ❶ 노드 구조체 정의
 typedef struct Node {
     int data;
     struct Node* next;
 } Node;
 
-//❷ 큐 구조체 정의
+// ❷ 큐 구조체 정의
 typedef struct {
     Node* front;
     Node* rear;
 } Queue;
 
-//❸ 큐 초기화 함수
+// ❸ 큐 초기화 함수
 void initQueue(Queue* q) {
     q->front = NULL;
     q->rear = NULL;
 }
 
-//❹ 큐가 비어 있는지 확인하는 함수
+// ❹ 큐가 비어 있는지 확인하는 함수
 int isEmpty(Queue* q) {
     return q->front == NULL;
 }
 
-//❺ 큐에 원소를 추가하는 함수
+// ❺ 큐에 원소를 추가하는 함수
 void enqueue(Queue* q, int value) {
     Node* newNode = (Node*)malloc(sizeof(Node));
     if (!newNode) {
@@ -44,7 +46,7 @@ void enqueue(Queue* q, int value) {
     printf("Enqueued: %d\n", value);
 }
 
-//❻ 큐에서 원소를 삭제하고 반환하는 함수
+// ❻ 큐에서 원소를 삭제하고 반환하는 함수
 int dequeue(Queue* q) {
     if (isEmpty(q)) {
         printf("Error: Queue is empty. Cannot dequeue.\n");

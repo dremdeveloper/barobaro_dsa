@@ -1,3 +1,5 @@
+// 09.2  4를 끼울 때 앞에는 1과 5가 있습니다. 5만 한 칸 밀면 4의 자리가 생깁니다.
+
 #include <stdio.h>
 
 void insertionSort(int A[], int N) {

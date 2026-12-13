@@ -1,3 +1,4 @@
+// 13.3  10, 17, 24를 7로 나누면 나머지가 모두 3입니다. 같은 칸에서 17까지 몇 노드를 볼까요?
 // chaining_hash.c를 Java로 옮긴 코드입니다. 노드 해제는 가비지 컬렉터가 맡으므로 freeTable이 없습니다.
 public class ChainingHash {
     static final int M = 7;

@@ -1,3 +1,4 @@
+# 03.1  맨 윗줄에서 위로 한 칸 가면 행 번호가 -1입니다. 이웃을 읽기 전에 어느 방향이 밖인지 확인합니다.
 # offset_array.c를 Python으로 옮긴 코드입니다.
 GRID_SIZE = 5
 DIR_COUNT = 8
@@ -22,7 +23,7 @@ print("----------------------------------")
 print("Dir  Offset    Next     Check")
 print("----------------------------------")
 
-# ❹ 현재좌표 기준 주변 8방향을 순회
+# ❹ 현재 좌표 기준 주변 8방향을 순회
 for i in range(DIR_COUNT):
     ny = cur_y + dy[i]
     nx = cur_x + dx[i]

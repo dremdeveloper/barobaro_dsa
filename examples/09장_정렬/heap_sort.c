@@ -1,3 +1,5 @@
+// 09.3  08장과 달리 루트가 0번입니다. 왼쪽 자식이 2i + 1번에서 시작하는 이유입니다.
+
 #include <stdio.h>
 
 void heapify(int A[], int i, int heapSize) {

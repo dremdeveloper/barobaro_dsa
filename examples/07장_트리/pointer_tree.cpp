@@ -1,3 +1,4 @@
+// 07.2  루트 4에서 왼쪽, 다시 오른쪽으로 가면 3입니다. 자식이 없는 쪽은 어디인지 짚어 보세요.
 // pointer_tree.c를 C++로 옮긴 코드입니다. malloc과 free 대신 new와 delete를 씁니다.
 #include <iostream>
 

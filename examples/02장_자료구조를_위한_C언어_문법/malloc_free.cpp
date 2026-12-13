@@ -1,3 +1,4 @@
+// 02.5  두 칸에 넣은 10과 20을 확인하세요. 메모리 주소는 실행할 때마다 달라질 수 있습니다.
 // malloc_free.c를 C++로 옮긴 코드입니다. C++에서는 malloc과 free 대신 new[]와 delete[]를 씁니다.
 #include <iostream>
 #include <new>

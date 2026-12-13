@@ -1,5 +1,6 @@
+// 08.4  3, 7, 6 중 7을 꺼낸 뒤 6을 확인합니다. 두 번째 연산은 값을 지우지 않습니다.
 // priority_queue.c를 Java로 옮긴 코드입니다.
-// C 원본은 max_heap.c의 힙 함수를 이어 붙여 컴파일합니다. 여기서는 따로 붙이지 않아도 되도록 힙 함수를 이 파일 안에 함께 넣었습니다.
+// C에서는 max_heap.c와 함께 컴파일합니다. 여기서는 한 파일에 힙 함수까지 넣었습니다.
 // 실제로 우선순위 큐가 필요할 때는 java.util.PriorityQueue를 쓰지만, 여기서는 C 코드와 비교하기 쉽도록 직접 만듭니다.
 public class PriorityQueue {
     static final int PQ_CAPACITY = 1000;
@@ -33,6 +34,10 @@ public class PriorityQueue {
 
     // ❹ 힙의 insert로 원소 삽입
     void insert(int x) {
+        if (heapSize == PQ_CAPACITY) {
+            System.err.println("큐가 가득 찼습니다. 넣지 못한 값은 " + x + "입니다.");
+            return;
+        }
         heapSize++;
         int i = heapSize;
         A[i] = x;

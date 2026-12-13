@@ -1,3 +1,4 @@
+# 04.3  30을 맨 뒤에서 지운 다음 마지막 노드는 20입니다. 뒤에서 앞으로도 연결을 따라가 보세요.
 # doubly_linked_list.c를 Python으로 옮긴 코드입니다.
 # 변수가 포인터 역할을 하고, free 대신 쓰지 않는 노드는 알아서 정리됩니다.
 
@@ -6,7 +7,7 @@ class Node:
     def __init__(self, data):
         self.data = data
         self.next = None
-        self.prev = None    # ➊ 이전 노드 참조
+        self.prev = None    # ❶ 이전 노드 참조
 
 
 class LinkedList:
@@ -15,14 +16,14 @@ class LinkedList:
         self.tail = None
 
 
-# ➋ 노드 삽입 (위치 p, 값 x)
+# ❷ 노드 삽입 (위치 p, 값 x)
 def insert(x, p, L):
     if p < 0:
         return
 
     new_node = Node(x)
 
-    # ➌ 맨 앞에 노드 삽입
+    # ❸ 맨 앞에 노드 삽입
     if p == 0:
         new_node.next = L.head
 
@@ -36,7 +37,7 @@ def insert(x, p, L):
     else:
         curr = L.head
 
-        # ➍ 직전 노드(p-1) 탐색
+        # ❹ 직전 노드(p-1) 탐색
         for _ in range(p - 1):
             if curr is None:
                 return
@@ -45,7 +46,7 @@ def insert(x, p, L):
         if curr is None:
             return
 
-        # ➎ 링크 4개 연결
+        # ❺ 링크 4개 연결
         new_node.next = curr.next
         new_node.prev = curr
 
@@ -53,12 +54,12 @@ def insert(x, p, L):
             curr.next.prev = new_node
         curr.next = new_node
 
-        # ➏ tail 갱신
+        # ❻ tail 갱신
         if new_node.next is None:
             L.tail = new_node
 
 
-# ➐ 노드 삭제 (위치 p)
+# ❼ 노드 삭제 (위치 p)
 def delete_at(p, L):
     if p < 0 or L.head is None:
         return
@@ -96,7 +97,7 @@ def delete_at(p, L):
             L.tail = curr.prev
 
 
-# ➑ 노드 값 조회
+# ❽ 노드 값 조회
 def get(p, L):
     if p < 0:
         return -1

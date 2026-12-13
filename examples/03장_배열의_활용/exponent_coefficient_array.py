@@ -1,3 +1,4 @@
+# 03.3  첫 계수 3과 첫 지수 5가 한 항입니다. 두 배열의 순서가 어긋나면 다른 다항식이 됩니다.
 # exponent_coefficient_array.c를 Python으로 옮긴 코드입니다.
 
 n_terms = 4

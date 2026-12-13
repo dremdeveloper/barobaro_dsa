@@ -1,3 +1,4 @@
+// 09.2  첫 바퀴에서는 11의 위치만 기억해 두었다가 마지막에 64와 한 번 바꿉니다.
 // selection_sort.c를 Java로 옮긴 코드입니다.
 public class SelectionSort {
     static void selectionSort(int[] A, int N) {

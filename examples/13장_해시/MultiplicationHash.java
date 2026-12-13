@@ -1,3 +1,4 @@
+// 13.2  0 이상의 키를 사용합니다. 서로 다른 키가 같은 칸을 고르면 나중 삽입은 실패합니다.
 // multiplication_hash.c를 Java로 옮긴 코드입니다.
 public class MultiplicationHash {
     static final int M = 8;

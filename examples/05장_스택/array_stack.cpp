@@ -1,3 +1,4 @@
+// 05.2  빈 스택의 top은 -1입니다. 1과 3을 넣고 세 번 꺼내므로 마지막 오류는 의도한 결과입니다.
 // array_stack.c를 C++로 옮긴 코드입니다.
 #include <cstdlib>  // exit
 #include <iostream>

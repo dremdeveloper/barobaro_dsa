@@ -1,3 +1,5 @@
+// 10.4  0의 이웃 1과 2가 먼저 줄을 섭니다. 1에서 발견한 3과 4는 2 뒤에 섭니다.
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdbool.h>

@@ -1,5 +1,6 @@
+// 07.5  10, 20, 30을 차례로 넣으면 오른쪽만 길어집니다. 한 번 회전한 뒤 가운데 값이 루트가 됩니다.
 // avl_tree.c를 C++로 옮긴 코드입니다. malloc 대신 new를 씁니다.
-// C 원본은 프로그램이 끝날 때 트리를 해제하지 않습니다. 여기서는 freeTree를 더해 main 끝에서 해제합니다.
+// C와 마찬가지로 순회를 마치고 freeTree에서 자식부터 해제합니다.
 #include <algorithm>    // max
 #include <iostream>
 
@@ -112,7 +113,7 @@ void preOrder(Node *root) {
     }
 }
 
-// 자식 노드부터 차례로 해제 (C 원본에는 없는 함수)
+// 자식 노드부터 차례로 해제
 void freeTree(Node *node) {
     if (node == nullptr) return;
     freeTree(node->left);

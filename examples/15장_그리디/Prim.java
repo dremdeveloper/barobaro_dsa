@@ -1,3 +1,4 @@
+// 15.3  현재 트리에서 밖으로 나가는 간선 하나의 무게를 비교합니다. 출발점에서 온 거리의 합과 구분하세요.
 // prim.c를 Java로 옮긴 코드입니다. INT_MAX는 Integer.MAX_VALUE로 옮깁니다.
 public class Prim {
     static final int MAX_VERTEX = 6;

@@ -1,3 +1,4 @@
+// 05.2  맨 앞 노드가 스택의 꼭대기입니다. 3을 꺼내면 다음 노드인 1이 새 꼭대기가 됩니다.
 // linked_list_stack.c를 C++로 옮긴 코드입니다. malloc과 free 대신 new와 delete를 씁니다.
 #include <cstdlib>  // exit
 #include <iostream>

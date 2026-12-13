@@ -1,3 +1,4 @@
+// 12.4  이미 놓은 퀸과 같은 열이거나 대각선이 겹치면 그 아래 행은 더 살펴볼 필요가 없습니다.
 // n_queen.c를 Java로 옮긴 코드입니다. 출력은 StringBuilder에 모았다가 한 번에 내보냅니다.
 public class NQueen {
     static final int MAX_N = 20;

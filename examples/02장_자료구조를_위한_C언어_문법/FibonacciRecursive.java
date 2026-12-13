@@ -1,3 +1,4 @@
+// 02.4  다섯 번째 수를 구할 때 세 번째 수를 몇 번 계산하는지 호출 순서를 그려 보세요.
 // fibonacci_recursive.c를 Java로 옮긴 코드입니다.
 public class FibonacciRecursive {
     static int fibonacci(int n) {

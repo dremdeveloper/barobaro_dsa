@@ -1,7 +1,9 @@
+// 07.5  10, 20, 30을 차례로 넣으면 오른쪽만 길어집니다. 한 번 회전한 뒤 가운데 값이 루트가 됩니다.
+
 #include <stdio.h>
 #include <stdlib.h>
 
-//❶ 노드 정의
+// ❶ 노드 정의
 typedef struct Node {
     int key;
     struct Node* left;
@@ -9,7 +11,7 @@ typedef struct Node {
     int height;
 } Node;
 
-//❷ 노드의 높이 반환
+// ❷ 노드의 높이 반환
 int getHeight(Node* n) {
     if (n == NULL) return -1;
     return n->height;
@@ -19,9 +21,13 @@ int maxHeight(int a, int b) {
     return (a > b) ? a : b;
 }
 
-//❸ 새 노드를 생성
+// ❸ 새 노드를 생성
 Node* createNode(int key) {
     Node* node = (Node*)malloc(sizeof(Node));
+    if (node == NULL) {
+        fprintf(stderr, "노드를 만들 메모리가 부족합니다.\n");
+        exit(EXIT_FAILURE);
+    }
     node->key = key;
     node->left = NULL;
     node->right = NULL;
@@ -29,7 +35,7 @@ Node* createNode(int key) {
     return node;
 }
 
-//❹ 오른쪽으로 회전
+// ❹ 오른쪽으로 회전
 Node* rightRotate(Node* parent) {
     Node* child = parent->left;
     Node* childRight = child->right;
@@ -45,7 +51,7 @@ Node* rightRotate(Node* parent) {
     return child;
 }
 
-//❺ 왼쪽으로 회전
+// ❺ 왼쪽으로 회전
 Node* leftRotate(Node* parent) {
     Node* child = parent->right;
     Node* childLeft = child->left;
@@ -63,18 +69,18 @@ Node* leftRotate(Node* parent) {
     return child;
 }
 
-//❻ 노드의 균형 인수 반환
+// ❻ 노드의 균형 인수 반환
 int getBalance(Node* n) {
     if (n == NULL) return 0;
     return getHeight(n->left) - getHeight(n->right);
 }
 
-//❼ 노드 삽입
+// ❼ 노드 삽입
 Node* insert(Node* node, int key) {
     if (node == NULL)
         return createNode(key);
 
-    //❽ 적절한 위치에 노드 삽입
+    // ❽ 적절한 위치에 노드 삽입
     if (key < node->key)
         node->left = insert(node->left, key);
     else if (key > node->key)
@@ -82,14 +88,14 @@ Node* insert(Node* node, int key) {
     else
         return node;
 
-    //❾ 노드의 높이 갱신
+    // ❾ 노드의 높이 갱신
     node->height = 1 + maxHeight(getHeight(node->left),
                            getHeight(node->right));
 
     // 균형 인수 체크
     int balance = getBalance(node);
 
-    //❿ 불균형 처리
+    // ❿ 불균형 처리
     // LL Case
     if (balance > 1 && key < node->left->key)
         return rightRotate(node);
@@ -122,7 +128,15 @@ void preOrder(Node* root) {
     }
 }
 
-int main() {
+// 자식을 먼저 해제해야 부모가 가진 두 주소를 끝까지 쓸 수 있습니다.
+static void freeTree(Node *node) {
+    if (node == NULL) return;
+    freeTree(node->left);
+    freeTree(node->right);
+    free(node);
+}
+
+int main(void) {
     Node* root = NULL;
 
     // 10, 20, 30, 40, 50 순서로 삽입
@@ -135,5 +149,6 @@ int main() {
     printf("전위 순회 결과 : \n");
     preOrder(root);
 
+    freeTree(root);
     return 0;
 }

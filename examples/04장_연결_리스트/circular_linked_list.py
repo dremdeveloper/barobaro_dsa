@@ -1,3 +1,4 @@
+# 04.4  노드가 하나뿐이면 마지막 노드의 다음은 자기 자신입니다. 이때 끝을 어떻게 알아볼까요?
 # circular_linked_list.c를 Python으로 옮긴 코드입니다.
 # 변수가 포인터 역할을 하고, free 대신 쓰지 않는 노드는 알아서 정리됩니다.
 
@@ -10,17 +11,17 @@ class Node:
 
 class CircularList:
     def __init__(self):
-        self.tail = None    # ➊ tail 참조만 유지 (head는 tail.next)
+        self.tail = None    # ❶ tail 참조만 유지 (head는 tail.next)
 
 
-# ➋ 노드 삽입 (위치 p, 값 x)
+# ❷ 노드 삽입 (위치 p, 값 x)
 def insert(x, p, L):
     if p < 0:
         return
 
     new_node = Node(x)
 
-    # ➌ 빈 연결 리스트인 경우: 자기 자신을 가리키도록 설정
+    # ❸ 빈 연결 리스트인 경우: 자기 자신을 가리키도록 설정
     if L.tail is None:
         if p != 0:      # 빈 연결 리스트는 0번 위치에만 삽입할 수 있습니다
             return
@@ -28,31 +29,31 @@ def insert(x, p, L):
         new_node.next = new_node
         return
 
-    # ➍ head(논리적 첫 노드) 접근
+    # ❹ head(논리적 첫 노드) 접근
     head = L.tail.next
 
-    # ➎ 맨 앞(head 위치)에 삽입
+    # ❺ 맨 앞(head 위치)에 삽입
     if p == 0:
         new_node.next = head
         L.tail.next = new_node
     else:
         prev = head
-        # p-1번 이동하여 삽입할 위치의 앞노드 찾기
+        # p-1번 이동하여 삽입할 위치의 앞 노드 찾기
         for _ in range(p - 1):
             prev = prev.next
             if prev is head:    # 한 바퀴 돌아 다시 head로 왔다면 범위 초과
                 return
 
-        # ➏ 링크 연결
+        # ❻ 링크 연결
         new_node.next = prev.next
         prev.next = new_node
 
-        # ➐ 맨 뒤(tail 다음)에 추가된 경우 tail 참조 갱신
+        # ❼ 맨 뒤(tail 다음)에 추가된 경우 tail 참조 갱신
         if prev is L.tail:
             L.tail = new_node
 
 
-# ➑ 노드 삭제 (위치 p)
+# ❽ 노드 삭제 (위치 p)
 def delete_at(p, L):
     if L.tail is None or p < 0:
         return
@@ -61,7 +62,7 @@ def delete_at(p, L):
     if L.tail is head and p > 0:
         return
 
-    # ➒ 맨 앞(head) 삭제
+    # ❾ 맨 앞(head) 삭제
     if p == 0:
         if L.tail is head:      # 노드가 1개뿐인 경우
             L.tail = None
@@ -77,7 +78,7 @@ def delete_at(p, L):
 
         temp = prev.next
 
-        # ➓ 삭제 후 tail 갱신 여부 확인
+        # ❿ 삭제 후 tail 갱신 여부 확인
         if temp is L.tail:
             L.tail = prev
 

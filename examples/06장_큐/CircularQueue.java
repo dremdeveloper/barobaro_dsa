@@ -1,3 +1,4 @@
+// 06.3  rear는 다음에 쓸 칸입니다. 한 칸을 비워 두어 두 위치가 같으면 언제나 빈 큐로 해석합니다.
 // circular_queue.c를 Java로 옮긴 코드입니다.
 public class CircularQueue {
     static final int MAX_SIZE = 100;
@@ -61,7 +62,7 @@ public class CircularQueue {
         System.out.println("Dequeued: " + dequeue(q));
         System.out.println("Dequeued: " + dequeue(q));
 
-        // 큐가 비어있을 때 테스트
+        // 큐가 비어 있을 때 테스트
         System.out.println("Dequeued: " + dequeue(q));
     }
 }

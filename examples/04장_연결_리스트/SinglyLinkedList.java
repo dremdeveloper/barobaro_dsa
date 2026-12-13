@@ -1,3 +1,4 @@
+// 04.2  5를 맨 앞에 넣고 2번 노드를 지울 때, 10 다음에 어떤 값이 와야 할까요?
 // singly_linked_list.c를 Java로 옮긴 코드입니다.
 // Java에는 포인터 대신 참조가 있고, free 대신 가비지 컬렉터가 쓰지 않는 노드를 정리합니다.
 // C 코드와 나란히 비교할 수 있도록 함수 모양(insert(x, p, L) 등)은 그대로 두었습니다.
@@ -18,19 +19,19 @@ public class SinglyLinkedList {
         Node tail;
     }
 
-    // ➊ 연결 리스트 초기화: head와 tail을 null로 설정해 빈 연결 리스트를 생성
+    // ❶ 연결 리스트 초기화: head와 tail을 null로 설정해 빈 연결 리스트를 생성
     static void initList(LinkedList L) {
         L.head = null;
         L.tail = null;
     }
 
-    // ➋ 노드 삽입: 연결 리스트의 p번째 위치에 값 x를 가진 노드 추가
+    // ❷ 노드 삽입: 연결 리스트의 p번째 위치에 값 x를 가진 노드 추가
     static void insert(int x, int p, LinkedList L) {
         if (p < 0) return;
 
         Node newNode = new Node(x);
 
-        // ➌ 맨 앞(head)에 삽입하는 경우: O(1)
+        // ❸ 맨 앞(head)에 삽입하는 경우: O(1)
         if (p == 0) {
             newNode.next = L.head;
             L.head = newNode;
@@ -44,7 +45,7 @@ public class SinglyLinkedList {
         else {
             Node prev = L.head;
 
-            // ➍ 삽입 위치의 바로 앞 노드(p - 1)까지 순차 탐색
+            // ❹ 삽입 위치의 바로 앞 노드(p - 1)까지 순차 탐색
             for (int i = 0; i < p - 1; i++) {
                 if (prev == null) return;   // 범위 초과 시 (새 노드는 가비지 컬렉터가 정리)
                 prev = prev.next;
@@ -56,18 +57,18 @@ public class SinglyLinkedList {
             newNode.next = prev.next;
             prev.next = newNode;
 
-            // ➎ 맨 뒤에 삽입되었다면 tail 참조를 갱신: O(1) 효과
+            // ❺ 맨 뒤라면 tail도 옮깁니다. 위치를 찾는 시간과 별개로 이 갱신은 O(1)입니다.
             if (newNode.next == null) {
                 L.tail = newNode;
             }
         }
     }
 
-    // ➏ 노드 삭제: 연결 리스트의 p번째 노드를 제거
+    // ❻ 노드 삭제: 연결 리스트의 p번째 노드를 제거
     static void deleteAt(int p, LinkedList L) {
         if (p < 0 || L.head == null) return;
 
-        // ➐ 맨 앞(head) 노드를 삭제하는 경우: O(1)
+        // ❼ 맨 앞(head) 노드를 삭제하는 경우: O(1)
         if (p == 0) {
             L.head = L.head.next;
 
@@ -80,7 +81,7 @@ public class SinglyLinkedList {
         else {
             Node prev = L.head;
 
-            // ➑ 삭제할 노드의 바로 앞 노드(p-1) 탐색: O(p)
+            // ❽ 삭제할 노드의 바로 앞 노드(p-1) 탐색: O(p)
             for (int i = 0; i < p - 1; i++) {
                 if (prev == null || prev.next == null) return;
                 prev = prev.next;
@@ -92,7 +93,7 @@ public class SinglyLinkedList {
             Node temp = prev.next;
             prev.next = temp.next;      // 링크 건너뛰기
 
-            // ➒ 삭제된 노드가 tail이었다면 tail 참조를 갱신
+            // ❾ 삭제된 노드가 tail이었다면 tail 참조를 갱신
             if (temp == L.tail) {
                 L.tail = prev;
             }
@@ -100,7 +101,7 @@ public class SinglyLinkedList {
         // free가 없습니다. 아무도 가리키지 않는 노드는 가비지 컬렉터가 정리합니다.
     }
 
-    // ➓ 노드 값 조회: 연결 리스트의 p번째 노드에 저장된 데이터를 반환
+    // ❿ 노드 값 조회: 연결 리스트의 p번째 노드에 저장된 데이터를 반환
     static int get(int p, LinkedList L) {
         if (p < 0) return -1;   // 에러 값
 
