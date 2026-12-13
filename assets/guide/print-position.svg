@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="430" viewBox="0 0 640 430" role="img" aria-labelledby="title desc">
+  <title id="title">printf의 위치에 따라 달라지는 출력</title>
+  <desc id="desc">반복문을 닫는 중괄호 뒤에서 출력하면 55만 나옵니다. 덧셈과 닫는 중괄호 사이에서 출력하면 13, 38, 55가 한 줄씩 나옵니다.</desc>
+  <style>
+    text { font: 22px "Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif; fill: #193339 }
+    .label { font-weight: 700 }
+    .code { font: 21px "DejaVu Sans Mono",Consolas,monospace }
+    .value { font: bold 26px "DejaVu Sans Mono",Consolas,monospace; text-anchor: middle }
+    .old { fill: #924100 }
+    .new { fill: #05634e }
+    .line { fill: none; stroke: #c5d7d3; stroke-width: 2 }
+  </style>
+  <rect width="640" height="430" rx="15" fill="#f1f6f4"/>
+  <rect x="18" y="16" width="604" height="190" rx="10" fill="white" stroke="#c5d7d3" stroke-width="2"/>
+  <rect x="18" y="224" width="604" height="190" rx="10" fill="white" stroke="#c5d7d3" stroke-width="2"/>
+  <path d="M18 61H622M18 269H622M498 16V206M498 224V414" class="line"/>
+  <g class="label">
+    <text x="40" y="47" class="label">반복문 밖에서 한 번 출력</text>
+    <text x="560" y="47" text-anchor="middle" class="label">결과</text>
+    <text x="40" y="255" class="label">반복문 안에서 더할 때마다 출력</text>
+    <text x="560" y="255" text-anchor="middle" class="label">결과</text>
+  </g>
+  <rect x="32" y="159" width="323" height="35" rx="5" fill="#ffedd3"/>
+  <rect x="73" y="337" width="323" height="35" rx="5" fill="#ccf3e4"/>
+  <text x="40" y="93" class="code">for (int i = 0; i &lt; 3; i++) {</text>
+  <text x="81" y="124" class="code">sum += arr[i];</text>
+  <text x="40" y="154" class="code">}</text>
+  <text x="40" y="183" class="code old">printf("%d\n", sum);</text>
+  <text x="560" y="145" class="value old">55</text>
+  <text x="40" y="300" class="code">for (int i = 0; i &lt; 3; i++) {</text>
+  <text x="81" y="331" class="code">sum += arr[i];</text>
+  <text x="81" y="362" class="code new">printf("%d\n", sum);</text>
+  <text x="40" y="394" class="code">}</text>
+  <text x="560" y="310" class="value new">13</text>
+  <rect x="523" y="325" width="74" height="37" rx="6" fill="#ccf3e4"/>
+  <text x="560" y="352" class="value new">38</text>
+  <text x="560" y="393" class="value new">55</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="348" viewBox="0 0 640 348" role="img" aria-labelledby="title desc">
+  <title id="title">웹에서 array_sum.c 실행하기</title>
+  <desc id="desc">GitHub에서 겹친 사각형 모양의 버튼으로 파일 전체를 복사합니다. 온라인 C 컴파일러 편집기에 붙여 넣고 Run을 누르면 출력 창에 55가 나옵니다.</desc>
+  <style>
+    text { font: 22px "Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif; fill: #1b3538 }
+    .num { font: bold 21px Arial,sans-serif; text-anchor: middle; fill: white }
+    .code { font: 21px "DejaVu Sans Mono",Consolas,monospace }
+    .label { font-weight: 700 }
+    .edge { fill: white; stroke: #c5d7d3; stroke-width: 2 }
+    .line { fill: none; stroke: #08745c; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3 }
+  </style>
+  <rect width="640" height="348" rx="15" fill="#f1f6f4"/>
+  <rect x="20" y="18" width="600" height="64" rx="10" class="edge"/>
+  <circle cx="52" cy="50" r="18" fill="#08745c"/>
+  <text x="52" y="57" class="num">1</text>
+  <text x="84" y="57" class="label">GitHub</text>
+  <path d="M176 39l10 11-10 11" stroke="#72918a" fill="none" stroke-width="2"/>
+  <text x="206" y="57" class="code">array_sum.c</text>
+  <text x="538" y="58" text-anchor="end" style="fill:#08745c;font-weight:700">코드 복사</text>
+  <rect x="551" y="28" width="49" height="44" rx="7" fill="#dcf5ea" stroke="#08745c" stroke-width="2"/>
+  <g class="line" style="stroke-width:2.6">
+    <path d="M568 53h-4q-2 0-2-2V39q0-2 2-2h13q2 0 2 2v3"/>
+    <rect x="571" y="46" width="17" height="17" rx="2.5"/>
+  </g>
+  <circle cx="52" cy="122" r="18" fill="#08745c"/>
+  <text x="52" y="129" class="num">2</text>
+  <text x="84" y="130" class="label">온라인 C 컴파일러에 붙여넣기</text>
+  <path d="M575 82v22q0 18-18 18H395m9-9-9 9 9 9" class="line"/>
+  <rect x="20" y="160" width="600" height="168" rx="10" class="edge"/>
+  <path d="M20 218H620M446 160V328" stroke="#c5d7d3" stroke-width="2"/>
+  <text x="42" y="196" class="code">main.c</text>
+  <circle cx="277" cy="189" r="18" fill="#08745c"/>
+  <text x="277" y="196" class="num">3</text>
+  <rect x="309" y="168" width="119" height="42" rx="7" fill="#1654be"/>
+  <path d="M329 180v18l14-9z" fill="white"/>
+  <text x="353" y="197" style="fill:white;font:bold 23px Arial,sans-serif">Run</text>
+  <text x="468" y="196" style="font-weight:700">Output</text>
+  <text x="42" y="252" class="code" style="fill:#2559a3">#include &lt;stdio.h&gt;</text>
+  <text x="42" y="283" class="code">int main(void) {</text>
+  <g stroke="#b3c8c2" stroke-linecap="round" stroke-width="5">
+    <path d="M68 307h87M172 307h135M324 307h44"/>
+  </g>
+  <text x="469" y="273" style="fill:#07634e;font:bold 38px monospace">55</text>
+</svg>
