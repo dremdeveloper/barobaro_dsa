@@ -1,18 +1,22 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/05장_스택/README.md)
+# 155. 최솟값을 알려 주는 스택
 
-# 155. Min Stack
-
-Medium, [LeetCode 문제](https://leetcode.com/problems/min-stack/)
-
-## 문제 요약
+[LeetCode 원문 — Min Stack](https://leetcode.com/problems/min-stack/) (Medium)
 
 push, pop, top에 더해 지금 스택에 든 값 중 최솟값을 돌려주는 getMin을 지원하는 스택을 만듭니다.
 
 네 연산 모두 O(1)이어야 합니다.
 
-## 풀이가 필요할 때
+## 힌트
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+[값을 꺼낸 뒤에도 최솟값을 아는 방법](hint.md)
+
+<details>
+<summary>제출용 코드</summary>
+
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
+
+</details>
+
+[05장 스택의 다른 문제](../README.md)

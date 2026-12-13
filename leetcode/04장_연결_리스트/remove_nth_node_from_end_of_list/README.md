@@ -1,18 +1,22 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/04장_연결_리스트/README.md)
+# 19. 뒤에서 n번째 노드 삭제하기
 
-# 19. Remove Nth Node From End of List
-
-Medium, [LeetCode 문제](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)
-
-## 문제 요약
+[LeetCode 원문 — Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) (Medium)
 
 연결 리스트의 head와 정수 n이 주어집니다.
 
 뒤에서 n번째 노드를 지우고 head를 돌려줍니다. `1 -> 2 -> 3 -> 4 -> 5`에서 n = 2이면 4를 지워 `1 -> 2 -> 3 -> 5`가 됩니다.
 
-## 풀이가 필요할 때
+## 힌트
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+[두 포인터 사이의 간격 정하기](hint.md)
+
+<details>
+<summary>제출용 코드</summary>
+
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
+
+</details>
+
+[04장 연결 리스트의 다른 문제](../README.md)

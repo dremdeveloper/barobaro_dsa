@@ -1,24 +1,13 @@
-[전체 목차](../../README.md) / [LeetCode](../README.md) / 11장　 ·　 [책 예제](../../examples/11장_최단_경로/README.md) · [책 실전 문제](../../practice/11장_최단_경로/README.md)
-
 # 11장 최단 경로
 
-최단 경로 알고리즘 세 가지를 문제 하나씩에 맞춰 씁니다.
+신호는 한 곳에서 출발하고 항공편에는 경유 횟수 제한이 있습니다. 마지막 문제에서는 모든 도시를 출발점으로 삼아 이웃 수를 비교합니다.
 
-시작점 하나에서 모든 정점까지는 다익스트라, 간선 수에 제한이 있으면 벨만-포드, 모든 정점 쌍 사이는 플로이드-워셜입니다. 세 문제를 나란히 풀면 어떤 조건에서 어떤 알고리즘을 고르는지 정리됩니다.
+| 한국어 설명과 풀이 | 난이도 | 원문 |
+|---|---|---|
+| [신호가 모두 도착하는 시간](network_delay_time/README.md) | Medium | [743](https://leetcode.com/problems/network-delay-time/) |
+| [경유 횟수를 제한한 최저 항공료](cheapest_flights_within_k_stops/README.md) | Medium | [787](https://leetcode.com/problems/cheapest-flights-within-k-stops/) |
+| [거리 안에 이웃이 가장 적은 도시 찾기](find_the_city_with_the_smallest_number_of_neighbors_at_a_threshold_distance/README.md) | Medium | [1334](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) |
 
-## 문제
+- [최단 경로 따라가기](../../prompts/ds-simulator/12-shortest-path.md)
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
-|---|---|---|---|---|
-| 1 | [743. Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | 다익스트라를 그대로 쓰는 문제입니다. C는 배열 버전, Java와 Python은 우선순위 큐 버전으로 풀어 두 방식을 비교할 수 있습니다. | [열기](network_delay_time/) |
-| 2 | [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | 경유 횟수 제한 때문에 다익스트라가 아니라 벨만-포드를 써야 합니다. 바퀴마다 지난 값만 쓰는 이유를 확인합니다. | [열기](cheapest_flights_within_k_stops/) |
-| 3 | [1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium | 모든 쌍의 최단 거리가 필요한 플로이드-워셜 문제입니다. 반복문 순서와 무한대 값의 오버플로를 챙겨야 합니다. | [열기](find_the_city_with_the_smallest_number_of_neighbors_at_a_threshold_distance/) |
-
-문제 이름을 누르면 LeetCode 문제로 갑니다.
-
-C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 풀이 방향과 함정, 복잡도는 그 폴더의 hint.md에 따로 두었습니다.
-
-## 함께 보면 좋은 곳
-
-- [최단 경로 따라가기](../../prompts/ds-simulator/12-shortest-path.md): 거리 표가 단계마다 바뀌는 과정을 AI와 따라갈 때
-- [leetcode](../README.md): 다른 장의 문제 목록
+책의 [11장 예제](../../examples/11장_최단_경로/README.md)와 [실전 문제](../../practice/11장_최단_경로/README.md)도 참고하세요.

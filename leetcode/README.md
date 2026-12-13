@@ -1,18 +1,10 @@
-[전체 목차](../README.md) / LeetCode
+# LeetCode 연습 문제
 
-# 한 장을 읽고 더 풀어 보는 세 문제
+2장부터 한 장에 세 문제씩 골랐습니다. 장 제목을 누르면 한국어로 읽을 수 있고, 문제 번호를 누르면 LeetCode 원문이 열립니다.
 
-책에서 읽은 내용을 다른 문제에 써 보고 싶을 때 풀어 보세요. 02~15장에 Easy와 Medium 문제를 세 개씩 골랐습니다. 책 끝에 실린 문제는 [실전 문제 모음](../practice/README.md)에 따로 있습니다.
+처음 풀어 보신다면 [1480번 누적합](02장_자료구조를_위한_C언어_문법/running_sum_of_1d_array/README.md)을 권합니다. [2장의 배열 예제](../examples/02장_자료구조를_위한_C언어_문법/array_sum.c)에서 반복문 안에 `printf`를 넣었을 때 나온 값들을 이번에는 배열에 차례로 담습니다.
 
-**처음이라면** [1480번 문제 요약](02장_자료구조를_위한_C언어_문법/running_sum_of_1d_array/README.md)을 읽고, `[1, 2, 3, 4]`를 왼쪽부터 한 칸씩 더해 보세요. 마지막 합만 구했던 [02장 예제](../examples/02장_자료구조를_위한_C언어_문법/array_sum.c)와 달리 이번에는 중간 합도 남깁니다.
-
-- **장 제목**을 누르면 추천 순서와 문제별 난이도, 한국어 요약으로 이어집니다.
-- **문제 번호**를 누르면 LeetCode가 열립니다. 언어를 C, Java, Python3 중 하나로 선택하세요.
-- 먼저 직접 풀어 보고, 막히면 문제 폴더의 `hint.md`를 펼쳐 보세요. 시간과 공간 복잡도도 거기서 확인할 수 있습니다.
-
-## 장별 문제
-
-| 장 | 문제 |
+| 장 | LeetCode 문제 번호 |
 |---|---|
 | [02장 자료구조를 위한 C언어 문법](02장_자료구조를_위한_C언어_문법/README.md) | [1480](https://leetcode.com/problems/running-sum-of-1d-array/), [344](https://leetcode.com/problems/reverse-string/), [1672](https://leetcode.com/problems/richest-customer-wealth/) |
 | [03장 배열의 활용](03장_배열의_활용/README.md) | [88](https://leetcode.com/problems/merge-sorted-array/), [189](https://leetcode.com/problems/rotate-array/), [238](https://leetcode.com/problems/product-of-array-except-self/) |
@@ -29,17 +21,10 @@
 | [14장 동적 계획법](14장_동적_계획법/README.md) | [70](https://leetcode.com/problems/climbing-stairs/), [198](https://leetcode.com/problems/house-robber/), [322](https://leetcode.com/problems/coin-change/) |
 | [15장 그리디](15장_그리디/README.md) | [455](https://leetcode.com/problems/assign-cookies/), [860](https://leetcode.com/problems/lemonade-change/), [435](https://leetcode.com/problems/non-overlapping-intervals/) |
 
-## 풀이 코드 쓰는 법
+## 풀이를 제출할 때
 
-풀이는 LeetCode 제출 창에 그대로 붙여 넣는 형식입니다.
+문제별로 힌트와 코드를 나눠 두었습니다. 힌트부터 읽거나, [예제 입력을 한 단계씩 따라가며](../prompts/ds-simulator/README.md) 직접 풀어 보세요.
 
-채점기가 함수를 불러 주므로 `main`을 붙이지 않습니다. `ListNode`와 `TreeNode`도 채점기가 준비합니다. 내 컴퓨터에서 실행하려면 호출 코드와 필요한 타입을 직접 준비하세요. `run.py`로 바로 실행하려면 [책의 실전 문제](../practice/README.md)를 이용하세요.
+LeetCode에서 C, Java, Python3 중 하나를 고른 뒤 같은 언어의 풀이를 제출 창에 붙여 넣으세요. 채점기가 함수를 호출하고 `ListNode`와 `TreeNode`도 준비하므로 `main`은 따로 작성하지 않습니다.
 
-
-풀이는 모두 문제의 예제 입력과 경계 입력으로 실행해 확인했습니다. C는 `gcc -std=c99 -Wall -Wextra -fsanitize=address,undefined`, Java는 Java 11, Python은 3.8 이상 기준입니다.
-
-## 푸는 순서
-
-장 README의 표에 적은 순서대로 풀기를 권합니다. 앞 문제에서 쓴 방법을 뒤 문제가 이어받도록 골랐습니다.
-
-막히면 바로 hint.md를 보지 말고 [시뮬레이션 프롬프트](../prompts/ds-simulator/README.md)로 예제 입력을 한 단계씩 따라가 봅니다.
+이 폴더의 코드를 내 컴퓨터에서 실행하려면 함수를 호출할 코드와 필요한 자료형을 직접 준비해야 합니다. `run.py`로 실행할 수 있는 [책의 실전 문제](../practice/README.md)는 따로 모았습니다.

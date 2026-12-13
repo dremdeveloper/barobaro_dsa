@@ -1,18 +1,22 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/04장_연결_리스트/README.md)
+# 21. 정렬된 두 리스트 합치기
 
-# 21. Merge Two Sorted Lists
-
-Easy, [LeetCode 문제](https://leetcode.com/problems/merge-two-sorted-lists/)
-
-## 문제 요약
+[LeetCode 원문 — Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) (Easy)
 
 오름차순으로 정렬된 연결 리스트 두 개가 주어집니다.
 
-두 리스트의 노드를 이어 붙여 정렬된 리스트 하나로 만들고, 그 head를 돌려줍니다. 새 노드를 만들지 않고 기존 노드의 `next`만 바꿉니다.
+두 리스트의 노드를 이어 붙여 정렬된 리스트 하나로 만들고, 첫 노드를 가리키는 `head`를 돌려줍니다. 결과 리스트에는 두 입력 리스트에 있던 노드만 사용합니다.
 
-## 풀이가 필요할 때
+## 힌트
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+[왼쪽과 오른쪽에서 붙일 노드 고르기](hint.md)
+
+<details>
+<summary>제출용 코드</summary>
+
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
+
+</details>
+
+[04장 연결 리스트의 다른 문제](../README.md)

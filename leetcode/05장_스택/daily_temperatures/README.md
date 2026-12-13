@@ -1,10 +1,6 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/05장_스택/README.md)
+# 739. 더 따뜻한 날까지의 일수
 
-# 739. Daily Temperatures
-
-Medium, [LeetCode 문제](https://leetcode.com/problems/daily-temperatures/)
-
-## 문제 요약
+[LeetCode 원문 — Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) (Medium)
 
 날마다의 기온 배열 `temperatures`가 주어집니다.
 
@@ -12,9 +8,17 @@ i번째 날마다 "며칠을 기다려야 더 따뜻한 날이 오는지"를 구
 
 `[73, 74, 75, 71, 69, 72, 76, 73]`이면 `[1, 1, 4, 2, 1, 1, 0, 0]`입니다.
 
-## 풀이가 필요할 때
+## 힌트
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+[아직 답을 모르는 날짜만 남겨 두기](hint.md)
+
+<details>
+<summary>제출용 코드</summary>
+
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
+
+</details>
+
+[05장 스택의 다른 문제](../README.md)

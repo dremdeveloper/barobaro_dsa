@@ -1,22 +1,10 @@
-[전체 목차](../../README.md) / [문법 사전](../README.md) / Java
-
 # Java 문법 예제
 
-책의 C 코드와 같은 내용을 자바로 옮긴 문법 예제 24개입니다.
-
-자바를 먼저 배웠다면 C 코드 옆에 띄워 두고 비교하거나, 책의 자료구조를 자바로 다시 짜 보며 복습할 때 씁니다.
-
-자바에는 포인터가 없지만 객체를 담는 변수는 모두 참조입니다.
-
-C의 `Node *next`가 자바에서는 `Node next`로 적힐 뿐 하는 일은 같습니다.
-
-11번부터 13번까지가 이 대응을 다룹니다.
+C의 `Node *next`에 해당하는 필드를 Java에서는 `Node next`로 선언합니다. 11~13번에서 객체를 가리키는 참조가 어떻게 전달되는지 살펴보세요. [예제 목록](#파일-목록)의 번호는 [다른 언어](../README.md)와 같습니다.
 
 ## 실행 환경 준비
 
-자바 11 이상의 JDK(자바 개발 도구)가 필요합니다.
-
-무료 배포판으로 [Adoptium의 Temurin](https://adoptium.net/)이 있습니다.
+Java 11 이상의 JDK(자바 개발 도구)가 필요합니다. 무료 배포판으로 [Adoptium의 Temurin](https://adoptium.net/)이 있습니다.
 
 설치한 뒤 `java -version`으로 버전을 확인합니다.
 
@@ -47,38 +35,34 @@ java Ex07Array
 
 파일 이름과 public 클래스 이름이 같아야 하므로, 파일 이름을 바꾸면 클래스 이름도 바꿔야 합니다.
 
-24개 파일 모두 `javac --release 11 -Xlint:all`로 경고 없이 컴파일됩니다.
-
-자바 21에서 하나씩 실행해 맨 아래 주석의 Output과 같은 것을 확인했습니다.
-
 ## 파일 목록
 
-| 번호 | 파일 | 다루는 내용 |
-|---|---|---|
-| 01 | [Ex01Variable.java](Ex01Variable.java) | 기본형의 크기, 정수 오버플로, long, 실수 오차, 형변환, var |
-| 02 | [Ex02Operator.java](Ex02Operator.java) | 나눗셈과 나머지, floorMod, 증감 연산자, 단락 평가, 가운데 위치 계산의 오버플로 |
-| 03 | [Ex03Condition.java](Ex03Condition.java) | if와 else if, 문자열 switch, 삼항 연산자, 조건은 반드시 boolean |
-| 04 | [Ex04Loop.java](Ex04Loop.java) | for와 향상된 for, while, do-while, break와 continue, 레이블 break, 반복 횟수 세기 |
-| 05 | [Ex05InputOutput.java](Ex05InputOutput.java) | BufferedReader와 StringTokenizer, 문자열을 숫자로, StringBuilder로 모아서 출력, 서식 |
-| 06 | [Ex06Function.java](Ex06Function.java) | static 메서드, 반환값, 오버로딩, 기본값 대신 오버로딩, 가변 인자, static 필드 |
-| 07 | [Ex07Array.java](Ex07Array.java) | 선언과 기본값, length, 범위 검사, 중간에 끼워 넣는 비용 |
-| 08 | [Ex08Array2D.java](Ex08Array2D.java) | 배열의 배열, 행마다 길이가 다른 배열, 상하좌우 이웃과 범위 검사 |
-| 09 | [Ex09String.java](Ex09String.java) | 바꿀 수 없는 String, equals와 ==, StringBuilder, substring과 indexOf, 정렬로 애너그램 확인 |
-| 10 | [Ex10CharAscii.java](Ex10CharAscii.java) | char는 2바이트 정수, 문자로 계산하기, 알파벳 빈도 세기, Character 메서드, 카이사르 암호 |
-| 11 | [Ex11Pointer.java](Ex11Pointer.java) | 기본형과 참조형, 같은 객체를 가리키는 두 변수, null, ==와 equals |
-| 12 | [Ex12ArgumentPassing.java](Ex12ArgumentPassing.java) | 자바는 항상 값 전달, 참조가 복사되어 넘어가는 방식 |
-| 13 | [Ex13Struct.java](Ex13Struct.java) | 클래스로 값 묶기, 생성자, 노드 클래스, 대입과 복사의 차이 |
-| 14 | [Ex14DynamicMemory.java](Ex14DynamicMemory.java) | new로 만든 객체, 필드 기본값, 가비지 컬렉션, 자바에서도 생기는 메모리 누수 |
-| 15 | [Ex15DynamicArray.java](Ex15DynamicArray.java) | 배열을 직접 늘리기, ArrayList, 앞쪽 삭제 비용, ArrayDeque |
-| 16 | [Ex16Recursion.java](Ex16Recursion.java) | 기저 조건, 호출 스택, 메모이제이션, StackOverflowError, 스택이 큰 스레드 |
-| 17 | [Ex17CompareSort.java](Ex17CompareSort.java) | Comparator, 람다, 기본형 배열 정렬, 뺄셈 비교의 함정, 안정 정렬 |
-| 18 | [Ex18BitOperation.java](Ex18BitOperation.java) | &, \|, ^, ~, 시프트, >>와 >>>의 차이, bitCount, 비트 기술, 부분 집합 나열 |
-| 19 | [Ex19ConstantEnum.java](Ex19ConstantEnum.java) | static final 상수, 필드와 메서드를 가진 enum, values와 ordinal, 방향 회전 시뮬레이션 |
-| 20 | [Ex20Generic.java](Ex20Generic.java) | 제네릭 클래스로 만든 스택, 제네릭 메서드와 Comparable, 기본형 대신 래퍼 클래스 |
-| 21 | [Ex21Iterator.java](Ex21Iterator.java) | Iterator의 hasNext와 next, 순회 중 삭제와 ConcurrentModificationException, removeIf, Iterable 구현 |
-| 22 | [Ex22ErrorHandling.java](Ex22ErrorHandling.java) | throw와 try-catch-finally, 예외를 던지는 메서드와 null을 돌려주는 메서드, 숫자 변환 예외, assert |
-| 23 | [Ex23TimeRandom.java](Ex23TimeRandom.java) | Random과 씨앗 값, System.nanoTime으로 실행 시간 재기, 무작위 입력으로 두 정렬 결과 비교하기 |
-| 24 | [Ex24StandardLibrary.java](Ex24StandardLibrary.java) | ArrayDeque 스택과 큐, PriorityQueue, HashMap과 TreeMap, HashSet, 인접 리스트, 이진 탐색 |
+| 예제 | 주요 내용 |
+|---|---|
+| [01 변수와 자료형](Ex01Variable.java) | 기본형의 크기, 정수 오버플로, long, 실수 오차, 형변환, var |
+| [02 연산자](Ex02Operator.java) | 나눗셈과 나머지, floorMod, 증감 연산자, 단락 평가, 가운데 위치 계산의 오버플로 |
+| [03 조건문](Ex03Condition.java) | if와 else if, 문자열 switch, 삼항 연산자, 조건은 반드시 boolean |
+| [04 반복문](Ex04Loop.java) | for와 향상된 for, while, do-while, break와 continue, 레이블 break, 반복 횟수 세기 |
+| [05 입력과 출력](Ex05InputOutput.java) | BufferedReader와 StringTokenizer, 문자열을 숫자로, StringBuilder로 모아서 출력, 서식 |
+| [06 함수 기초](Ex06Function.java) | static 메서드, 반환값, 오버로딩, 기본값 대신 오버로딩, 가변 인자, static 필드 |
+| [07 배열](Ex07Array.java) | 선언과 기본값, length, 범위 검사, 중간에 끼워 넣는 비용 |
+| [08 2차원 배열과 격자](Ex08Array2D.java) | 배열의 배열, 행마다 길이가 다른 배열, 상하좌우 이웃과 범위 검사 |
+| [09 문자열](Ex09String.java) | 바꿀 수 없는 String, equals와 ==, StringBuilder, substring과 indexOf, 정렬로 애너그램 확인 |
+| [10 문자와 아스키 코드](Ex10CharAscii.java) | char는 2바이트 정수, 문자로 계산하기, 알파벳 빈도 세기, Character 메서드, 카이사르 암호 |
+| [11 포인터와 참조](Ex11Pointer.java) | 기본형과 참조형, 같은 객체를 가리키는 두 변수, null, ==와 equals |
+| [12 함수와 인자 전달](Ex12ArgumentPassing.java) | 자바는 항상 값 전달, 참조가 복사되어 넘어가는 방식 |
+| [13 구조체와 클래스](Ex13Struct.java) | 클래스로 값 묶기, 생성자, 노드 클래스, 대입과 복사의 차이 |
+| [14 동적 메모리 할당](Ex14DynamicMemory.java) | new로 만든 객체, 필드 기본값, 가비지 컬렉션, 자바에서도 생기는 메모리 누수 |
+| [15 동적 배열](Ex15DynamicArray.java) | 배열을 직접 늘리기, ArrayList, 앞쪽 삭제 비용, ArrayDeque |
+| [16 재귀 호출](Ex16Recursion.java) | 기저 조건, 호출 스택, 메모이제이션, StackOverflowError, 스택이 큰 스레드 |
+| [17 비교 함수와 정렬](Ex17CompareSort.java) | Comparator, 람다, 기본형 배열 정렬, 뺄셈 비교의 함정, 안정 정렬 |
+| [18 비트 연산](Ex18BitOperation.java) | &, \|, ^, ~, 시프트, >>와 >>>의 차이, bitCount, 비트 기술, 부분 집합 나열 |
+| [19 상수와 열거형](Ex19ConstantEnum.java) | static final 상수, 필드와 메서드를 가진 enum, values와 ordinal, 방향 회전 시뮬레이션 |
+| [20 제네릭](Ex20Generic.java) | 제네릭 클래스로 만든 스택, 제네릭 메서드와 Comparable, 기본형 대신 래퍼 클래스 |
+| [21 반복자와 순회](Ex21Iterator.java) | Iterator의 hasNext와 next, 순회 중 삭제와 예외 처리, removeIf, Iterable 구현 |
+| [22 오류 처리와 assert](Ex22ErrorHandling.java) | throw와 try-catch-finally, 예외를 던지는 메서드와 null을 돌려주는 메서드, 숫자 변환 예외, assert |
+| [23 시간 측정과 난수](Ex23TimeRandom.java) | Random과 씨앗 값, System.nanoTime으로 실행 시간 재기, 무작위 입력으로 두 정렬 결과 비교하기 |
+| [24 표준 라이브러리 자료구조](Ex24StandardLibrary.java) | ArrayDeque 스택과 큐, PriorityQueue, HashMap과 TreeMap, HashSet, 인접 리스트, 이진 탐색 |
 
 05번만 키보드 입력을 받습니다.
 
@@ -88,44 +72,64 @@ java Ex07Array
 
 켜서 실행하려면 `java -ea Ex22ErrorHandling.java`처럼 `-ea`를 붙입니다.
 
-## 자주 막히는 곳
+## 자주 하는 실수
 
-| 막히는 곳 | 무슨 일이 생기는가 | 볼 파일 |
-|---|---|---|
-| 문자열을 `==`로 비교하기 | `==`는 같은 객체인지를 봅니다. 내용이 같아도 따로 만든 문자열이면 false가 나오므로 `equals`를 씁니다 | 09, 11 |
-| `Integer`를 `==`로 비교하기 | -128부터 127까지는 미리 만든 객체를 같이 써서 `==`가 true입니다. 기본 설정에서 128부터는 false입니다. 값 비교는 `equals`로 합니다 | 11 |
-| int 오버플로 | 범위를 넘으면 오류 없이 반대쪽 끝으로 돌아간 값이 됩니다. 합계가 커질 수 있으면 long을 씁니다 | 01 |
-| 음수의 `%` | `-7 % 2`는 -1입니다. 원형 큐 인덱스처럼 늘 0 이상이 필요하면 `Math.floorMod`를 씁니다 | 02 |
-| `Scanner`로 많은 입력 읽기 | 입력이 많으면 느립니다. `BufferedReader`와 `StringTokenizer`로 읽고, 출력은 `StringBuilder`에 모아 한 번에 합니다 | 05 |
-| 깊은 재귀 | 호출이 깊으면 StackOverflowError가 납니다. 스택 크기를 정한 스레드에서 실행하거나 반복문으로 바꿉니다 | 16 |
-| 비교 함수의 뺄셈 | `(a, b) -> a - b`는 값이 크면 오버플로로 순서가 틀립니다. `Integer.compare(a, b)`를 씁니다 | 17 |
-| 순회 중에 컬렉션 수정 | 향상된 for 문 안에서 `list.remove`를 하면 ConcurrentModificationException이 납니다. `Iterator.remove`나 `removeIf`를 씁니다 | 21 |
-| 제네릭에 기본형 쓰기 | `ArrayList<int>`는 쓸 수 없어서 `ArrayList<Integer>`로 씁니다. 값이 객체로 바뀌어(박싱) 저장되므로 int 배열보다 메모리를 더 씁니다 | 20 |
-| 자바에서도 생기는 메모리 누수 | 다 쓴 객체를 리스트나 static 필드에 계속 두면 가비지 컬렉터가 회수하지 못합니다. 배열 스택에서 pop한 칸을 null로 비우지 않을 때도 그렇습니다 | 14 |
+**문자열을 `==`로 비교하기** ([09번](Ex09String.java), [11번](Ex11Pointer.java))
+
+`==`는 같은 객체인지를 봅니다. 내용이 같아도 따로 만든 문자열이면 false가 나오므로 `equals`를 씁니다.
+
+**`Integer`를 `==`로 비교하기** ([11번](Ex11Pointer.java))
+
+-128부터 127까지는 미리 만든 객체를 같이 써서 `==`가 true입니다. 기본 설정에서 128부터는 false입니다. 값 비교는 `equals`로 합니다.
+
+**int 오버플로** ([01번](Ex01Variable.java))
+
+범위를 넘으면 오류 없이 반대쪽 끝으로 돌아간 값이 됩니다. 합계가 커질 수 있으면 long을 씁니다.
+
+**음수의 `%`** ([02번](Ex02Operator.java))
+
+`-7 % 2`는 -1입니다. 원형 큐 인덱스처럼 늘 0 이상이 필요하면 `Math.floorMod`를 씁니다.
+
+**`Scanner`로 많은 입력 읽기** ([05번](Ex05InputOutput.java))
+
+입력이 많으면 느립니다. `BufferedReader`와 `StringTokenizer`로 읽고, 출력은 `StringBuilder`에 모아 한 번에 합니다.
+
+**깊은 재귀** ([16번](Ex16Recursion.java))
+
+호출이 깊으면 StackOverflowError가 납니다. 스택 크기를 정한 스레드에서 실행하거나 반복문으로 바꿉니다.
+
+**비교 함수의 뺄셈** ([17번](Ex17CompareSort.java))
+
+`(a, b) -> a - b`는 값이 크면 오버플로로 순서가 틀립니다. `Integer.compare(a, b)`를 씁니다.
+
+**순회 중에 컬렉션 수정** ([21번](Ex21Iterator.java))
+
+향상된 for 문 안에서 `list.remove`를 하면 `ConcurrentModificationException`이 발생할 수 있습니다. `Iterator.remove`나 `removeIf`를 씁니다.
+
+**제네릭에 기본형 쓰기** ([20번](Ex20Generic.java))
+
+`ArrayList<int>`는 쓸 수 없어서 `ArrayList<Integer>`로 씁니다. 값이 객체로 바뀌어(박싱) 저장되므로 int 배열보다 메모리를 더 씁니다.
+
+**자바에서도 생기는 메모리 누수** ([14번](Ex14DynamicMemory.java))
+
+다 쓴 객체를 리스트나 static 필드에 계속 두면 가비지 컬렉터가 회수하지 못합니다. 배열 스택에서 pop한 칸을 null로 비우지 않을 때도 그렇습니다.
 
 ## 표준 라이브러리 대응표
 
-| 책에서 만드는 것 | 자바에서 바로 쓰는 것 | 연산 비용 | 볼 파일 |
-|---|---|---|---|
-| 동적 배열 | `ArrayList` | 맨 뒤 넣기 O(1)(평균), 중간 넣기 O(n) | 15 |
-| 스택 | `ArrayDeque`의 `push`, `pop` | O(1) | 24 |
-| 큐, 덱 | `ArrayDeque`의 `offer`, `poll` | 양쪽 끝 넣기와 빼기 O(1) | 15, 24 |
-| 연결 리스트 | `LinkedList` | 양쪽 끝 넣기와 빼기 O(1) | 13 (노드 클래스로 직접 만들기) |
-| 우선순위 큐 (힙) | `PriorityQueue` (최소 힙) | 넣기와 빼기 O(log n) | 24 |
-| 해시 테이블 | `HashMap`, `HashSet` | 평균 O(1) | 24 |
-| 이진 탐색 트리 | `TreeMap`, `TreeSet` (레드-블랙 트리로 구현) | O(log n), 키 순서대로 순회 | 24 |
-| 정렬 | `Arrays.sort`, `Collections.sort` | O(n log n). 객체 정렬은 안정 정렬 | 17 |
-| 이진 탐색 | `Arrays.binarySearch`, `Collections.binarySearch` | O(log n) | 24 |
+| 주제 | 사용법과 예제 |
+|---|---|
+| 동적 배열 | `ArrayList` (맨 뒤 넣기 O(1)(평균), 중간 넣기 O(n))<br>[15번](Ex15DynamicArray.java) |
+| 스택 | `ArrayDeque`의 `push`, `pop` (O(1))<br>[24번](Ex24StandardLibrary.java) |
+| 큐, 덱 | `ArrayDeque`의 `offer`, `poll` (양쪽 끝 넣기와 빼기 O(1))<br>[15번](Ex15DynamicArray.java), [24번](Ex24StandardLibrary.java) |
+| 연결 리스트 | `LinkedList` (양쪽 끝 넣기와 빼기 O(1))<br>[13번](Ex13Struct.java) (노드 클래스로 직접 만들기) |
+| 우선순위 큐 (힙) | `PriorityQueue` (최소 힙) (넣기와 빼기 O(log n))<br>[24번](Ex24StandardLibrary.java) |
+| 해시 테이블 | `HashMap`, `HashSet` (평균 O(1))<br>[24번](Ex24StandardLibrary.java) |
+| 이진 탐색 트리 | `TreeMap`, `TreeSet` (레드-블랙 트리로 구현) (O(log n), 키 순서대로 순회)<br>[24번](Ex24StandardLibrary.java) |
+| 정렬 | `Arrays.sort`, `Collections.sort` (O(n log n). 객체 정렬은 안정 정렬)<br>[17번](Ex17CompareSort.java) |
+| 이진 탐색 | `Arrays.binarySearch`, `Collections.binarySearch` (O(log n))<br>[24번](Ex24StandardLibrary.java) |
 
 자바에는 `Stack` 클래스도 있지만 공식 문서는 Deque 구현체를 쓰라고 권합니다.
 
 자세한 내용은 24번 파일에 있습니다.
 
-## 막혔을 때
-
-| 상황 | 볼 곳 |
-|---|---|
-| C 코드를 자바와 나란히 놓고 읽고 싶다 | [syntax-tutor/03](../../prompts/syntax-tutor/03-compare-language.md) |
-| C의 포인터와 자바의 참조 차이를 내 말로 정리하고 싶다 | [syntax-tutor/08](../../prompts/syntax-tutor/08-explain-back.md) |
-
-상위 폴더의 [syntax/README.md](../README.md)에 네 언어를 주제별로 비교한 표가 있습니다.
+C와 Java에서 같은 노드를 어떻게 다루는지 [두 코드를 비교](../../prompts/syntax-tutor/03-compare-language.md)하고, 포인터와 참조의 차이를 [직접 설명해 보세요](../../prompts/syntax-tutor/08-explain-back.md).

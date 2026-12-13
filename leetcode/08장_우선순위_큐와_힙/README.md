@@ -1,24 +1,13 @@
-[전체 목차](../../README.md) / [LeetCode](../README.md) / 08장　 ·　 [책 예제](../../examples/08장_우선순위_큐와_힙/README.md) · [책 실전 문제](../../practice/08장_우선순위_큐와_힙/README.md)
-
 # 08장 우선순위 큐와 힙
 
-"지금 가장 큰 값" 또는 "지금 가장 작은 값"을 계속 꺼내야 하는 문제를 힙으로 풉니다.
+가장 무거운 돌을 꺼내는 일과 큰 수 k개만 남기는 일에 어떤 힙을 쓸지 생각해 보세요.
 
-C 풀이는 표준 라이브러리에 힙이 없어서 배열로 힙을 직접 만들었습니다. 같은 일을 Java는 `PriorityQueue`, Python은 `heapq`로 합니다. 세 언어를 나란히 보면 라이브러리가 대신해 주는 일이 무엇인지 알 수 있습니다.
+| 한국어 설명과 풀이 | 난이도 | 원문 |
+|---|---|---|
+| [마지막 돌의 무게](last_stone_weight/README.md) | Easy | [1046](https://leetcode.com/problems/last-stone-weight/) |
+| [새 값이 올 때마다 k번째 큰 수 찾기](kth_largest_element_in_a_stream/README.md) | Easy | [703](https://leetcode.com/problems/kth-largest-element-in-a-stream/) |
+| [배열에서 k번째 큰 수 찾기](kth_largest_element_in_an_array/README.md) | Medium | [215](https://leetcode.com/problems/kth-largest-element-in-an-array/) |
 
-## 문제
+- [힙 따라가기](../../prompts/ds-simulator/09-heap.md)
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
-|---|---|---|---|---|
-| 1 | [1046. Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Easy | 최대 힙에서 꺼내고 다시 넣기를 반복합니다. C로 넣기와 꺼내기를 직접 구현해 볼 수 있는 크기입니다. | [열기](last_stone_weight/) |
-| 2 | [703. Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | k번째로 큰 값을 구할 때 최대 힙이 아니라 크기 k인 최소 힙을 쓰는 이유를 익힙니다. | [열기](kth_largest_element_in_a_stream/) |
-| 3 | [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | 703번의 방법을 배열에 그대로 씁니다. 정렬 O(n log n)과 힙 O(n log k)의 차이를 비교해 봅니다. | [열기](kth_largest_element_in_an_array/) |
-
-문제 이름을 누르면 LeetCode 문제로 갑니다.
-
-C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 풀이 방향과 함정, 복잡도는 그 폴더의 hint.md에 따로 두었습니다.
-
-## 함께 보면 좋은 곳
-
-- [힙 따라가기](../../prompts/ds-simulator/09-heap.md): 넣고 꺼낼 때 값이 올라가고 내려가는 과정을 AI와 따라갈 때
-- [leetcode](../README.md): 다른 장의 문제 목록
+책의 [8장 예제](../../examples/08장_우선순위_큐와_힙/README.md)와 [실전 문제](../../practice/08장_우선순위_큐와_힙/README.md)도 참고하세요.

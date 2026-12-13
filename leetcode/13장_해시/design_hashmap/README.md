@@ -1,10 +1,6 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/13장_해시/README.md)
+# 706. 해시 맵 구현하기
 
-# 706. Design HashMap
-
-Easy, [LeetCode 문제](https://leetcode.com/problems/design-hashmap/)
-
-## 문제 요약
+[LeetCode 원문 — Design HashMap](https://leetcode.com/problems/design-hashmap/) (Easy)
 
 언어에 들어 있는 해시 테이블 라이브러리를 쓰지 않고 해시 맵을 직접 만듭니다.
 
@@ -14,9 +10,17 @@ Easy, [LeetCode 문제](https://leetcode.com/problems/design-hashmap/)
 
 키와 값은 0 이상 10^6 이하입니다.
 
-## 풀이가 필요할 때
+## 힌트
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+[같은 버킷에 여러 키를 넣는 방법](hint.md)
+
+<details>
+<summary>제출용 코드</summary>
+
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
+
+</details>
+
+[13장 해시의 다른 문제](../README.md)

@@ -1,18 +1,22 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/09장_정렬/README.md)
+# 912. 배열 정렬하기
 
-# 912. Sort an Array
-
-Medium, [LeetCode 문제](https://leetcode.com/problems/sort-an-array/)
-
-## 문제 요약
+[LeetCode 원문 — Sort an Array](https://leetcode.com/problems/sort-an-array/) (Medium)
 
 정수 배열 `nums`를 오름차순으로 정렬해 돌려줍니다.
 
 언어가 제공하는 정렬 함수(`qsort`, `Arrays.sort`, `sorted`)는 쓰지 않고, O(n log n) 시간에 가능한 한 적은 공간으로 풀어야 합니다.
 
-## 풀이가 필요할 때
+## 힌트
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+[정렬한 두 구간을 하나로 합치기](hint.md)
+
+<details>
+<summary>제출용 코드</summary>
+
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
+
+</details>
+
+[09장 정렬의 다른 문제](../README.md)

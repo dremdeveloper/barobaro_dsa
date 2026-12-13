@@ -1,10 +1,6 @@
-[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/08장_우선순위_큐와_힙/README.md)
+# 1046. 마지막 돌의 무게
 
-# 1046. Last Stone Weight
-
-Easy, [LeetCode 문제](https://leetcode.com/problems/last-stone-weight/)
-
-## 문제 요약
+[LeetCode 원문 — Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) (Easy)
 
 돌의 무게 배열 `stones`가 주어집니다.
 
@@ -12,9 +8,17 @@ Easy, [LeetCode 문제](https://leetcode.com/problems/last-stone-weight/)
 
 `[2, 7, 4, 1, 8, 1]`이면 8과 7이 부딪쳐 1이 남고, 이런 식으로 계속해 마지막에 1이 남습니다.
 
-## 풀이가 필요할 때
+## 힌트
 
-- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
-- [solution.c](solution.c): C 풀이
-- [Solution.java](Solution.java): Java 풀이
-- [solution.py](solution.py): Python 풀이
+[가장 무거운 두 돌을 계속 찾는 방법](hint.md)
+
+<details>
+<summary>제출용 코드</summary>
+
+- [C](solution.c)
+- [Java](Solution.java)
+- [Python](solution.py)
+
+</details>
+
+[08장 우선순위 큐와 힙의 다른 문제](../README.md)
