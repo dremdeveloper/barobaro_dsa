@@ -1,3 +1,4 @@
+// 11.2  음이 아닌 가중치만 씁니다. 0에서 1로 바로 가면 4, 3번을 거쳐 가면 2 + 1입니다.
 // dijkstra.c를 C++로 옮긴 코드입니다.
 // 전역 배열 이름 prev가 std::prev와 겹치지 않도록 using namespace std를 쓰지 않고 std::를 붙입니다.
 #include <iostream>

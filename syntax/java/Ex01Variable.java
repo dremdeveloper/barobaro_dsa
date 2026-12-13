@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 01 변수와 자료형 - 기본형의 크기, 정수 오버플로, long, 실수 오차, 형변환, var
+ * 점수를 나눌 때 나눗셈 전과 후 중 언제 실수로 바꿔야 소수 부분이 남을까요?
  */
 import java.util.ArrayList;
 

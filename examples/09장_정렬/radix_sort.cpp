@@ -1,3 +1,4 @@
+// 09.4  0 이상의 정수만 넣으세요. 십의 자리가 같으면 일의 자리에서 정한 순서가 유지되어야 합니다.
 // radix_sort.c를 C++로 옮긴 코드입니다. 결과 배열은 malloc 대신 vector로 만듭니다.
 #include <iostream>
 #include <vector>

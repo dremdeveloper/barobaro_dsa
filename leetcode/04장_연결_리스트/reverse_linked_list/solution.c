@@ -1,4 +1,6 @@
 /* 206. Reverse Linked List */
+// 다음 노드의 위치를 먼저 기억하세요. 연결 방향을 바꾼 뒤에는 원래 다음 노드로 갈 길이 사라집니다.
+#include <stddef.h>  // NULL
 
 /*
  * LeetCode가 미리 정의해 두는 구조체입니다.

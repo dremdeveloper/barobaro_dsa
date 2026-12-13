@@ -1,3 +1,4 @@
+// 04.4  노드가 하나뿐이면 마지막 노드의 다음은 자기 자신입니다. 이때 끝을 어떻게 알아볼까요?
 // circular_linked_list.c를 Java로 옮긴 코드입니다.
 // 포인터 대신 참조를 쓰고, free 대신 가비지 컬렉터가 쓰지 않는 노드를 정리합니다.
 public class CircularLinkedList {
@@ -11,20 +12,20 @@ public class CircularLinkedList {
     }
 
     static class CircularList {
-        Node tail;      // ➊ tail 참조만 유지 (head는 tail.next)
+        Node tail;      // ❶ tail 참조만 유지 (head는 tail.next)
     }
 
     static void initList(CircularList L) {
         L.tail = null;
     }
 
-    // ➋ 노드 삽입 (위치 p, 값 x)
+    // ❷ 노드 삽입 (위치 p, 값 x)
     static void insert(int x, int p, CircularList L) {
         if (p < 0) return;
 
         Node newNode = new Node(x);
 
-        // ➌ 빈 연결 리스트인 경우: 자기 자신을 가리키도록 설정
+        // ❸ 빈 연결 리스트인 경우: 자기 자신을 가리키도록 설정
         if (L.tail == null) {
             if (p != 0) return;     // 빈 연결 리스트는 0번 위치에만 삽입할 수 있습니다
             L.tail = newNode;
@@ -32,41 +33,41 @@ public class CircularLinkedList {
             return;
         }
 
-        // ➍ head(논리적 첫 노드) 접근
+        // ❹ head(논리적 첫 노드) 접근
         Node head = L.tail.next;
 
-        // ➎ 맨 앞(head 위치)에 삽입
+        // ❺ 맨 앞(head 위치)에 삽입
         if (p == 0) {
             newNode.next = head;
             L.tail.next = newNode;
         }
         else {
             Node prev = head;
-            // p-1번 이동하여 삽입할 위치의 앞노드 찾기
+            // p-1번 이동하여 삽입할 위치의 앞 노드 찾기
             for (int i = 0; i < p - 1; i++) {
                 prev = prev.next;
                 if (prev == head) return;   // 한 바퀴 돌아 다시 head로 왔다면 범위 초과
             }
 
-            // ➏ 링크 연결
+            // ❻ 링크 연결
             newNode.next = prev.next;
             prev.next = newNode;
 
-            // ➐ 맨 뒤(tail 다음)에 추가된 경우 tail 참조 갱신
+            // ❼ 맨 뒤(tail 다음)에 추가된 경우 tail 참조 갱신
             if (prev == L.tail) {
                 L.tail = newNode;
             }
         }
     }
 
-    // ➑ 노드 삭제 (위치 p)
+    // ❽ 노드 삭제 (위치 p)
     static void deleteAt(int p, CircularList L) {
         if (L.tail == null || p < 0) return;
 
         Node head = L.tail.next;
         if (L.tail == head && p > 0) return;
 
-        // ➒ 맨 앞(head) 삭제
+        // ❾ 맨 앞(head) 삭제
         if (p == 0) {
             // 노드가 1개뿐인 경우
             if (L.tail == head) {
@@ -85,7 +86,7 @@ public class CircularLinkedList {
 
             Node temp = prev.next;
 
-            // ➓ 삭제 후 tail 갱신 여부 확인
+            // ❿ 삭제 후 tail 갱신 여부 확인
             if (temp == L.tail) {
                 L.tail = prev;
             }

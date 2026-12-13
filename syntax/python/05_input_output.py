@@ -1,5 +1,6 @@
 # Author : 박경록
 # Topic  : 05 입력과 출력 - input과 sys.stdin.readline, split과 map, print의 sep와 end, f-string 서식
+# 입력 예의 첫 줄은 숫자의 개수입니다. 두 번째 줄의 숫자 수와 맞춰 보세요.
 import sys
 
 # input()은 한 줄을 읽어 줄바꿈을 뺀 문자열로 돌려줍니다. 입력이 수십만 줄이면 input()이 느려서

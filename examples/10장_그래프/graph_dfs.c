@@ -1,3 +1,5 @@
+// 10.3  0에서 1로 간 뒤 3을 방문합니다. 막다른 곳에서 어느 호출로 돌아가는지 따라가 보세요.
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdbool.h>

@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 12 함수와 인자 전달 - 값 전달, 포인터 전달, 참조 전달, const 참조, 포인터의 참조
+ * 함수에서 값을 바꾼 다음 호출한 쪽에도 변화가 남는 경우를 찾아보세요.
  */
 #include <iostream>
 #include <vector>

@@ -1,4 +1,5 @@
 // 207. Course Schedule (위상 정렬)
+// [a, b]는 b를 먼저 들어야 a를 들을 수 있다는 뜻입니다. 화살표는 b에서 a로 그립니다.
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.List;

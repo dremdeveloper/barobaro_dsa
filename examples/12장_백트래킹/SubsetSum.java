@@ -1,3 +1,4 @@
+// 12.3  1을 골랐다면 다음 후보는 2부터입니다. 같은 조합을 순서만 바꿔 두 번 세지 않습니다.
 // subset_sum.c를 Java로 옮긴 코드입니다. 출력은 StringBuilder에 모았다가 한 번에 내보냅니다.
 public class SubsetSum {
     static final int MAX = 100;

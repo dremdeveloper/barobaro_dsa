@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 19 상수와 열거형 - const와 constexpr, enum class, static_cast, 방향 회전 시뮬레이션
+ * 동서남북을 숫자로 바꿀 때 순서까지 정해 두면 방향 전환을 계산할 수 있습니다.
  */
 #include <array>
 #include <iostream>

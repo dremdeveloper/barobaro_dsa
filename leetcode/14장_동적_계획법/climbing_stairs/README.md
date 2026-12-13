@@ -1,3 +1,5 @@
+[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/14장_동적_계획법/README.md)
+
 # 70. Climbing Stairs
 
 Easy, [LeetCode 문제](https://leetcode.com/problems/climbing-stairs/)
@@ -8,7 +10,7 @@ Easy, [LeetCode 문제](https://leetcode.com/problems/climbing-stairs/)
 
 꼭대기까지 가는 서로 다른 방법의 수를 돌려줍니다. n = 3이면 1+1+1, 1+2, 2+1 세 가지입니다.
 
-## 파일
+## 풀이가 필요할 때
 
 - [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
 - [solution.c](solution.c): C 풀이

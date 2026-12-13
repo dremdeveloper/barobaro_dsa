@@ -1,3 +1,5 @@
+[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/10장_그래프/README.md)
+
 # 207. Course Schedule
 
 Medium, [LeetCode 문제](https://leetcode.com/problems/course-schedule/)
@@ -10,7 +12,7 @@ Medium, [LeetCode 문제](https://leetcode.com/problems/course-schedule/)
 
 `[[1, 0], [0, 1]]`처럼 0을 들으려면 1이 필요하고 1을 들으려면 0이 필요하면 둘 다 들을 수 없습니다.
 
-## 파일
+## 풀이가 필요할 때
 
 - [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
 - [solution.c](solution.c): C 풀이

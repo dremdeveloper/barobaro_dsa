@@ -1,3 +1,5 @@
+// 05.2  맨 앞 노드가 스택의 꼭대기입니다. 3을 꺼내면 다음 노드인 1이 새 꼭대기가 됩니다.
+
 #include <stdio.h>
 #include <stdlib.h> // malloc, free, exit
 

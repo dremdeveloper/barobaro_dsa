@@ -1,3 +1,4 @@
+// 05.2  빈 스택의 top은 -1입니다. 1과 3을 넣고 세 번 꺼내므로 마지막 오류는 의도한 결과입니다.
 // array_stack.c를 Java로 옮긴 코드입니다.
 public class ArrayStack {
     static final int MAX_SIZE = 5;  // 스택의 최대 크기 정의

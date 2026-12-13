@@ -1,3 +1,5 @@
+// 04.4  노드가 하나뿐이면 마지막 노드의 다음은 자기 자신입니다. 이때 끝을 어떻게 알아볼까요?
+
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -7,14 +9,14 @@ typedef struct Node {
 } Node;
 
 typedef struct {
-    Node* tail; // ➊ tail 포인터만 유지 (head는 tail->next)
+    Node* tail; // ❶ tail 포인터만 유지 (head는 tail->next)
 } CircularList;
 
 void initList(CircularList* L) {
     L->tail = NULL;
 }
 
-// ➋ 노드 삽입 (위치 p, 값 x)
+// ❷ 노드 삽입 (위치 p, 값 x)
 void insert(int x, int p, CircularList* L) {
     if (p < 0) return;
 
@@ -23,7 +25,7 @@ void insert(int x, int p, CircularList* L) {
     newNode->data = x;
     newNode->next = NULL;
 
-    // ➌ 빈 연결 리스트인 경우: 자기 자신을 가리키도록 설정
+    // ❸ 빈 연결 리스트인 경우: 자기 자신을 가리키도록 설정
     if (L->tail == NULL) {
         if (p != 0) { // 빈 연결 리스트는 0번 위치에만 삽입할 수 있습니다
             free(newNode);
@@ -34,17 +36,17 @@ void insert(int x, int p, CircularList* L) {
         return;
     }
 
-    // ➍ head(논리적 첫 노드) 접근
+    // ❹ head(논리적 첫 노드) 접근
     Node* head = L->tail->next;
 
-    // ➎ 맨 앞(head 위치)에 삽입
+    // ❺ 맨 앞(head 위치)에 삽입
     if (p == 0) {
         newNode->next = head;
         L->tail->next = newNode;
     }
     else {
         Node* prev = head;
-        // p-1번 이동하여 삽입할 위치의 앞노드 찾기
+        // p-1번 이동하여 삽입할 위치의 앞 노드 찾기
         for (int i = 0; i < p - 1; i++) {
             prev = prev->next;
             // 한 바퀴 돌아 다시 head로 왔다면 범위 초과 (단, 1개일 때 예외 처리)
@@ -54,18 +56,18 @@ void insert(int x, int p, CircularList* L) {
             }
         }
 
-        // ➏ 링크 연결
+        // ❻ 링크 연결
         newNode->next = prev->next;
         prev->next = newNode;
 
-        // ➐ 맨 뒤(tail 다음)에 추가된 경우 tail 포인터 갱신
+        // ❼ 맨 뒤(tail 다음)에 추가된 경우 tail 포인터 갱신
         if (prev == L->tail) {
             L->tail = newNode;
         }
     }
 }
 
-// ➑ 노드 삭제 (위치 p)
+// ❽ 노드 삭제 (위치 p)
 void deleteAt(int p, CircularList* L) {
     if (L->tail == NULL || p < 0) return;
 
@@ -73,7 +75,7 @@ void deleteAt(int p, CircularList* L) {
     if (L->tail == head && p > 0) return;
     Node* temp;
 
-    // ➒ 맨 앞(head) 삭제
+    // ❾ 맨 앞(head) 삭제
     if (p == 0) {
         temp = head;
         // 노드가 1개뿐인 경우
@@ -93,7 +95,7 @@ void deleteAt(int p, CircularList* L) {
 
         temp = prev->next;
 
-        // ➓ 삭제 후 tail 갱신 여부 확인
+        // ❿ 삭제 후 tail 갱신 여부 확인
         if (temp == L->tail) {
             L->tail = prev;
         }

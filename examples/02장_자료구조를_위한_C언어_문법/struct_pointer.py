@@ -1,3 +1,4 @@
+# 02.3  함수가 끝나도 90점이 남습니다. 앞의 값 전달 예제에서 30이 그대로였던 이유와 비교해 보세요.
 # struct_pointer.c를 Python으로 옮긴 코드입니다.
 # 파이썬은 객체를 가리키는 참조를 넘기므로, 함수 안에서 속성을 바꾸면 원래 객체가 바뀝니다.
 from dataclasses import dataclass

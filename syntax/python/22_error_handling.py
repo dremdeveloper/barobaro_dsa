@@ -1,5 +1,6 @@
 # Author : 박경록
 # Topic  : 22 오류 처리와 assert - raise와 try, 직접 만든 예외, else와 finally, KeyError와 get, assert
+# 스택이 비었다는 신호와 꺼낸 값 0을 어떻게 구별할까요?
 
 
 # 파이썬은 실패를 예외로 알립니다. raise로 예외를 던지면 함수는 그 자리에서 멈추고, 호출한 쪽의 try가 받아서 처리합니다.

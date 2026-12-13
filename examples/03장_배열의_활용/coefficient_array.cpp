@@ -1,3 +1,4 @@
+// 03.3  상수항 7은 0번 칸에 있습니다. 지수를 인덱스로 쓰면 빠진 항의 자리에도 0을 채워야 합니다.
 // coefficient_array.c를 C++로 옮긴 코드입니다.
 #include <iostream>
 #include <vector>

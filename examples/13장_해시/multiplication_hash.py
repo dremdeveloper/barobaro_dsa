@@ -1,3 +1,4 @@
+# 13.2  0 이상의 키를 사용합니다. 서로 다른 키가 같은 칸을 고르면 나중 삽입은 실패합니다.
 # multiplication_hash.c를 Python으로 옮긴 코드입니다.
 # Python에는 내장 함수 hash가 있어서, 해시 함수 이름을 hash_function으로 바꿨습니다.
 

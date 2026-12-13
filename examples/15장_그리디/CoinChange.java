@@ -1,3 +1,4 @@
+// 15.2  1,260원에서 500원 두 개를 먼저 씁니다. 400원짜리도 있다면 800원에는 어떤 선택이 나을까요?
 // coin_change.c를 Java로 옮긴 코드입니다.
 public class CoinChange {
     static final int COIN_COUNT = 4;

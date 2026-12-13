@@ -1,3 +1,4 @@
+// 04.3  30을 맨 뒤에서 지운 다음 마지막 노드는 20입니다. 뒤에서 앞으로도 연결을 따라가 보세요.
 // doubly_linked_list.c를 C++로 옮긴 코드입니다. malloc과 free 대신 new와 delete를 씁니다.
 #include <iostream>
 
@@ -6,7 +7,7 @@ using namespace std;
 struct Node {
     int data;
     Node *next;
-    Node *prev;     // ➊ 이전 노드 포인터
+    Node *prev;     // ❶ 이전 노드 포인터
 };
 
 struct LinkedList {
@@ -19,13 +20,13 @@ void initList(LinkedList *L) {
     L->tail = nullptr;
 }
 
-// ➋ 노드 삽입 (위치 p, 값 x)
+// ❷ 노드 삽입 (위치 p, 값 x)
 void insert(int x, int p, LinkedList *L) {
     if (p < 0) return;
 
     Node *newNode = new Node{x, nullptr, nullptr};
 
-    // ➌ 맨 앞에 노드 삽입
+    // ❸ 맨 앞에 노드 삽입
     if (p == 0) {
         newNode->next = L->head;
 
@@ -42,7 +43,7 @@ void insert(int x, int p, LinkedList *L) {
     else {
         Node *curr = L->head;
 
-        // ➍ 직전 노드(p-1) 탐색
+        // ❹ 직전 노드(p-1) 탐색
         for (int i = 0; i < p - 1; i++) {
             if (curr == nullptr) {
                 delete newNode;
@@ -56,7 +57,7 @@ void insert(int x, int p, LinkedList *L) {
             return;
         }
 
-        // ➎ 링크 4개 연결
+        // ❺ 링크 4개 연결
         newNode->next = curr->next;
         newNode->prev = curr;
 
@@ -65,14 +66,14 @@ void insert(int x, int p, LinkedList *L) {
         }
         curr->next = newNode;
 
-        // ➏ tail 갱신
+        // ❻ tail 갱신
         if (newNode->next == nullptr) {
             L->tail = newNode;
         }
     }
 }
 
-// ➐ 노드 삭제 (위치 p)
+// ❼ 노드 삭제 (위치 p)
 void deleteAt(int p, LinkedList *L) {
     if (p < 0 || L->head == nullptr) return;
 
@@ -121,7 +122,7 @@ void deleteAt(int p, LinkedList *L) {
     delete temp;
 }
 
-// ➑ 노드 값 조회
+// ❽ 노드 값 조회
 int get(int p, LinkedList *L) {
     if (p < 0) return -1;
 

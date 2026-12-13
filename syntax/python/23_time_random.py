@@ -1,5 +1,6 @@
 # Author : 박경록
 # Topic  : 23 시간 측정과 난수 - random.seed, randint와 shuffle과 sample, perf_counter로 시간 재기, 무작위 비교 테스트
+# 같은 입력으로 두 알고리즘을 비교하려면 난수를 언제 만들어 두어야 할까요?
 import random
 import time
 

@@ -1,112 +1,88 @@
-# 책 예제 코드
+[전체 목차](../README.md) / 본문 예제
 
-책 본문에 나오는 완성 코드 예제를 장별로 모았습니다. 본문 중간에 설명용으로 나오는 코드 조각은 빼고, `main` 함수까지 있어서 그대로 컴파일하고 실행할 수 있는 코드만 골랐습니다.
+# 책의 예제를 네 언어로 읽기
 
-예제 하나는 네 가지 언어 파일로 되어 있습니다.
+책에 파일 이름이 붙은 예제 61개와 01장의 최댓값 찾기를 모았습니다. 각 장의 표는 책에 나오는 순서입니다. C와 다른 언어를 나란히 볼 때는 같은 번호의 주석을 찾아보세요.
 
-- **`.c`:** 원고 코드를 그대로 옮긴 파일입니다. 책에 실린 코드와 같습니다.
-- **`.cpp`, `.java`, `.py`:** 같은 일을 하는 C++, Java, Python 코드입니다. C 코드와 줄 단위로 맞춰 볼 수 있도록 함수 이름과 ❶ 같은 번호 주석을 그대로 두었습니다.
-
-Java 파일 이름은 클래스 이름 규칙을 따라 단어 첫 글자를 대문자로 씁니다. 예를 들어 `array_sum.c`의 Java 버전은 `ArraySum.java`입니다.
-
-C로 자료구조를 공부하다가 같은 코드가 다른 언어에서는 어떻게 생기는지 궁금할 때 봅니다. 포인터나 `free`처럼 다른 언어에 없는 문법은 그 언어에서 쓰는 방법으로 바꾸고, 무엇을 바꿨는지 파일 맨 위 주석과 각 장 README에 적어 두었습니다.
+[첫 실행 안내](../guide/start.md) · [실전 문제 28개](../practice/README.md) · [오류 해결](../guide/help.md)
 
 ## 장별 목록
 
-| 장 | 주제 | C 파일 수 | 폴더 |
-|---|---|---|---|
-| 02장 | 자료구조를 위한 C언어 문법 | 12 | [02장_자료구조를_위한_C언어_문법](02장_자료구조를_위한_C언어_문법/) |
-| 03장 | 배열의 활용 | 6 | [03장_배열의_활용](03장_배열의_활용/) |
-| 04장 | 연결 리스트 | 3 | [04장_연결_리스트](04장_연결_리스트/) |
-| 05장 | 스택 | 2 | [05장_스택](05장_스택/) |
-| 06장 | 큐 | 4 | [06장_큐](06장_큐/) |
-| 07장 | 트리 | 5 | [07장_트리](07장_트리/) |
-| 08장 | 우선순위 큐와 힙 | 2 | [08장_우선순위_큐와_힙](08장_우선순위_큐와_힙/) |
-| 09장 | 정렬 | 8 | [09장_정렬](09장_정렬/) |
-| 10장 | 그래프 | 4 | [10장_그래프](10장_그래프/) |
-| 11장 | 최단 경로 | 3 | [11장_최단_경로](11장_최단_경로/) |
-| 12장 | 백트래킹 | 2 | [12장_백트래킹](12장_백트래킹/) |
-| 13장 | 해시 | 2 | [13장_해시](13장_해시/) |
-| 14장 | 동적 계획법 | 4 | [14장_동적_계획법](14장_동적_계획법/) |
-| 15장 | 그리디 | 4 | [15장_그리디](15장_그리디/) |
-
-각 장 폴더의 README에 예제마다 무엇을 보여 주는지, 다른 언어로 옮기면서 달라진 점, 원고 코드를 실행해 보며 확인한 내용을 적었습니다.
+| 장 | 추천 C 예제 | 출력 모음 |
+|---|---|---|
+| [01장 자료구조와 알고리즘](01장_자료구조와_알고리즘/README.md) | [세 점수 중 최댓값 찾기](01장_자료구조와_알고리즘/find_max.c) | [1개](01장_자료구조와_알고리즘/results.md) |
+| [02장 자료구조를 위한 C언어 문법](02장_자료구조를_위한_C언어_문법/README.md) | [세 점수의 합](02장_자료구조를_위한_C언어_문법/array_sum.c) | [12개](02장_자료구조를_위한_C언어_문법/results.md) |
+| [03장 배열의 활용](03장_배열의_활용/README.md) | [격자의 여덟 방향](03장_배열의_활용/offset_array.c) | [6개](03장_배열의_활용/results.md) |
+| [04장 연결 리스트](04장_연결_리스트/README.md) | [단일 연결 리스트](04장_연결_리스트/singly_linked_list.c) | [3개](04장_연결_리스트/results.md) |
+| [05장 스택](05장_스택/README.md) | [배열 스택](05장_스택/array_stack.c) | [2개](05장_스택/results.md) |
+| [06장 큐](06장_큐/README.md) | [원형 큐의 빈칸](06장_큐/circular_queue.c) | [4개](06장_큐/results.md) |
+| [07장 트리](07장_트리/README.md) | [루트가 찍히는 순서](07장_트리/tree_traversal.c) | [5개](07장_트리/results.md) |
+| [08장 우선순위 큐와 힙](08장_우선순위_큐와_힙/README.md) | [가장 큰 값 꺼내기](08장_우선순위_큐와_힙/priority_queue.c) | [2개](08장_우선순위_큐와_힙/results.md) |
+| [09장 정렬](09장_정렬/README.md) | [4를 끼워 넣을 자리](09장_정렬/insertion_sort.c) | [8개](09장_정렬/results.md) |
+| [10장 그래프](10장_그래프/README.md) | [그래프의 방문 순서](10장_그래프/graph_bfs.c) | [4개](10장_그래프/results.md) |
+| [11장 최단 경로](11장_최단_경로/README.md) | [우회하면 더 짧은 길](11장_최단_경로/dijkstra.c) | [3개](11장_최단_경로/results.md) |
+| [12장 백트래킹](12장_백트래킹/README.md) | [합이 5인 부분집합](12장_백트래킹/subset_sum.c) | [2개](12장_백트래킹/results.md) |
+| [13장 해시](13장_해시/README.md) | [한 칸에 모인 세 값](13장_해시/chaining_hash.c) | [2개](13장_해시/results.md) |
+| [14장 동적 계획법](14장_동적_계획법/README.md) | [계단 오르는 방법의 수](14장_동적_계획법/climb_stairs.c) | [4개](14장_동적_계획법/results.md) |
+| [15장 그리디](15장_그리디/README.md) | [큰 동전부터 거슬러 주기](15장_그리디/coin_change.c) | [4개](15장_그리디/results.md) |
 
 ## 실행하기
 
-예제는 C99, C++17, Java 11, Python 3.8 이상에서 실행됩니다. 아래 명령은 `array_sum` 예제를 예로 든 것이니, 파일 이름만 바꿔서 씁니다.
+`run.py`가 있는 폴더에서 파일 이름의 확장자를 떼고 아래 명령 중 하나를 고르세요. 실행 도구에는 Python 3.8 이상과 **고른 언어의 도구만** 필요합니다. 별도 패키지는 없습니다.
 
-```bash
-# C
-gcc -std=c99 -Wall -Wextra -o array_sum array_sum.c
+| 언어 | 실행 명령 | 필요한 도구 |
+|---|---|---|
+| C | `python3 run.py array_sum` | GCC 또는 macOS의 `gcc`, C99 |
+| C++ | `python3 run.py array_sum --lang cpp` | `g++`, C++17 |
+| Java | `python3 run.py array_sum --lang java` | JDK 11 이상 |
+| Python | `python3 run.py array_sum --lang py` | Python 3.8 이상 |
+
+`python3 run.py 09`는 09장의 이름과 경로를 보여 줍니다. Windows에서는 `python3`을 `py`로 바꾸세요. `run.py`는 실행 파일을 임시 폴더에 만들고 끝나면 정리합니다.
+
+<details>
+<summary>Python 없이 직접 컴파일하기</summary>
+
+[02장 폴더](02장_자료구조를_위한_C언어_문법/README.md)에서 실행하는 명령입니다. `gcc`는 C 코드를 실행 파일로 바꾸고, `-o` 뒤에는 만들 파일의 이름을 적습니다. 각 줄이 한 명령입니다.
+
+```sh
+gcc -std=c99 -Wall -Wextra -pedantic array_sum.c -o array_sum
 ./array_sum
+```
 
-# C++
-g++ -std=c++17 -Wall -Wextra -o array_sum array_sum.cpp
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic array_sum.cpp -o array_sum
 ./array_sum
+```
 
-# Java
+```sh
 javac -encoding UTF-8 ArraySum.java
 java ArraySum
-
-# Python
-python3 array_sum.py
 ```
 
-`javac`의 `-encoding UTF-8`은 소스 파일의 한글 주석을 UTF-8로 읽으라는 옵션입니다. Windows에서 Java 17 이하를 쓰면 이 옵션이 없을 때 한글 주석 때문에 컴파일 오류가 납니다. 실행 결과의 한글이 `?`로 깨져 보이면 `java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 ArraySum`처럼 출력 인코딩을 지정합니다.
+PowerShell에서는 `./array_sum` 대신 `.\array_sum.exe`로 실행하세요. Java의 파일명과 클래스 이름은 대소문자까지 일치해야 합니다.
 
-Windows에서는 `./array_sum` 대신 `array_sum.exe`를, `python3` 대신 `python`이나 `py`를 씁니다.
+</details>
 
-### 입력을 받는 예제
+## 입력을 받는 예제
 
-11장의 `bellman_ford`, `dijkstra`, `floyd_warshall`과 14장의 `climb_stairs`는 실행하면 키보드 입력을 기다립니다. 원고 실행 결과에 쓰인 입력을 같은 이름의 `.in` 파일로 넣어 두었으니, 직접 치는 대신 파일을 넘기면 됩니다.
+`run.py`는 [다익스트라](11장_최단_경로/dijkstra.in), [벨만-포드](11장_최단_경로/bellman_ford.in), [플로이드-워셜](11장_최단_경로/floyd_warshall.in), [계단 오르기](14장_동적_계획법/climb_stairs.in)에 같은 이름의 `.in` 파일을 넣어 줍니다. `python3 run.py climb_stairs --stdin`으로 실행하면 직접 계단 수를 넣을 수 있습니다.
 
-```bash
-./dijkstra < dijkstra.in
-java Dijkstra < dijkstra.in
-python3 dijkstra.py < dijkstra.in
-```
+이미 컴파일했다면 예제 폴더에서 `./dijkstra < dijkstra.in`을 쓰세요. PowerShell에서는 `Get-Content dijkstra.in | .\dijkstra.exe`입니다.
 
-Windows PowerShell에서는 `<`를 쓸 수 없어서 `Get-Content dijkstra.in | .\dijkstra.exe`처럼 씁니다.
+## 책과 조금 다른 곳
+
+| 장 | 실습할 때 알아둘 점 |
+|---|---|
+| [01장](01장_자료구조와_알고리즘/README.md) | 책의 함수에 점수 세 개와 실행 코드를 붙였습니다. |
+| [02장](02장_자료구조를_위한_C언어_문법/README.md) | `sum_recursive`의 기본값은 5입니다. 책의 100만은 호출 스택 한계를 설명하는 값입니다. `call_by_value.c`에는 복사본을 쓰지 않는다는 표시를 넣었습니다. |
+| [05장](05장_스택/README.md) · [06장](06장_큐/README.md) | 빈 스택이나 큐에서 꺼내는 예제에서는 오류 문구가 나옵니다. 05장은 직접 실행하면 종료 코드가 1입니다. 실행 도구는 마지막 오류 문구를 확인한 뒤 안내를 덧붙입니다. |
+| [07장](07장_트리/README.md) | C에서 노드 할당이 실패했는지 검사하고 순회를 마친 뒤 메모리를 해제합니다. |
+| [08장](08장_우선순위_큐와_힙/README.md) | 공통 헤더와 최대 힙용 `main`을 추가했습니다. 네 언어의 우선순위 큐에 용량 검사도 넣었습니다. |
+| [11장](11장_최단_경로/README.md) | C에서 입력 개수를 확인합니다. 다익스트라는 정점 번호와 음의 가중치도 검사합니다. |
+| [15장](15장_그리디/README.md) | 크루스칼에서 무게가 같은 간선의 출력 순서는 달라질 수 있습니다. |
 
 ### 08장 priority_queue.c
 
-`priority_queue.c`는 혼자서는 컴파일되지 않습니다. `max_heap.c`에 있는 힙 함수를 그대로 쓰기 때문에, 두 파일을 이어 붙인 한 파일로 컴파일합니다.
+`python3 run.py priority_queue` 또는 `python3 run.py max_heap`을 실행하세요. [직접 컴파일하는 두 가지 조합](08장_우선순위_큐와_힙/README.md#c로-직접-컴파일하기)도 있습니다.
 
-```bash
-cat max_heap.c priority_queue.c > priority_queue_all.c
-gcc -std=c99 -Wall -Wextra -o priority_queue priority_queue_all.c
-./priority_queue
-```
-
-Windows 명령 프롬프트에서는 `cat` 대신 `type max_heap.c priority_queue.c > priority_queue_all.c`를 씁니다. C++, Java, Python 버전은 힙 함수까지 한 파일에 들어 있어서 따로 붙일 필요가 없습니다.
-
-## 확인한 방법
-
-원고 코드는 `gcc -std=c99 -Wall -Wextra -pedantic`으로 컴파일하고, 메모리를 잘못 쓰면 알려 주는 AddressSanitizer와 UndefinedBehaviorSanitizer를 켠 채 실행했습니다. 그 출력을 원고의 실행 결과와 비교했습니다.
-
-C++ 코드는 `g++ -std=c++17 -Wall -Wextra -pedantic -Werror`에 같은 검사 도구를 켜서, Java 코드는 `javac --release 11 -Xlint:all -Werror`로, Python 코드는 `python3`로 실행했습니다. 세 언어의 출력은 C 원본의 출력과 한 줄씩 비교했습니다.
-
-출력이 C와 일부러 다른 예제는 세 가지입니다. 02장 `array_vs_pointer`와 `malloc_free`는 `sizeof`나 메모리 주소처럼 Java와 Python에 없는 것을 출력하는 줄이 다르고, 02장 `sum_recursive`는 C가 스택 넘침으로 멈추는 것을 Java와 Python에서 오류 메시지로 먼저 보여 준 뒤 스택을 키워 다시 계산합니다. 자세한 내용은 [02장 README](02장_자료구조를_위한_C언어_문법/README.md#다른-언어로-옮기면서-달라진-점)에 있습니다. 그 밖에 08장 `max_heap`은 C 원본에 `main`이 없어서 세 언어 버전에 시험 코드를 붙였습니다.
-
-## 코드를 확인하며 본 것
-
-원고 코드는 모두 경고 없이 컴파일되고 원고의 실행 결과대로 동작했습니다. 아래는 책의 예제 입력에서는 드러나지 않지만, 입력을 바꾸거나 다른 환경에서 실행할 때 알아 두면 좋은 점입니다. 자세한 설명과 확인 방법은 각 장 README의 "코드를 확인하며 본 것"에 있습니다.
-
-| 장 | 예제 | 알아 둘 점 |
-|---|---|---|
-| 02장 | `sum_recursive` | 1부터 1,000,000까지 재귀로 더하면, 최적화 없이 컴파일했을 때 리눅스 기본 스택(8MB)을 넘어 프로그램이 멈춥니다. `-O2`로 컴파일하면 500000500000이 나옵니다. |
-| 07장 | `binary_search_tree`, `avl_tree` | 만든 노드를 해제하지 않아 누수 검사기가 누수를 보고합니다. 프로그램이 바로 끝나므로 결과에는 영향이 없습니다. |
-| 08장 | `priority_queue` | `max_heap.c`와 이어 붙여야 컴파일됩니다. `pq_insert`는 배열이 가득 찼는지 확인하지 않습니다. |
-| 09장 | `counting_sort`, `radix_sort` | 0 이상의 정수만 정렬할 수 있습니다. 음수가 있으면 배열 밖을 건드립니다. |
-| 09장 | `quick_sort` | 이미 정렬된 배열을 넣으면 비교 횟수가 N(배열 길이)의 제곱에 비례하고 재귀도 N만큼 깊어집니다. |
-| 10장 | `adjacency_list_graph` | `initGraph`에 잘못된 정점 수를 주면 리스트가 초기화되지 않은 채로 남고, `addEdge`는 정점 번호를 확인하지 않습니다. |
-| 11장 | 세 예제 모두 | 같은 두 정점 사이의 간선이 두 번 들어오면 나중 간선만 남고, 자기 자신으로 가는 간선은 거리 0을 덮어씁니다. `dijkstra`는 입력 범위를 확인하지 않습니다. |
-| 13장 | 두 예제 모두 | 키가 음수이면 버킷 번호가 음수가 되어 배열 밖을 건드립니다. `multiplication_hash`는 충돌을 처리하지 않습니다. |
-| 14장 | `lcs` | 문자열이 100자보다 긴지 확인하지 않습니다. |
-| 14장 | `pebble`, `pebble_prev_curr` | 빈 열을 패턴에 넣지 않으므로 점수가 0 이상이라고 가정합니다. |
-| 15장 | `kruskal` | `qsort`가 같은 가중치의 간선 순서를 정하지 않아서, 리눅스에서는 간선 출력 순서가 원고와 다릅니다. 고른 간선과 총가중치 11은 같습니다. |
-| 15장 | `coin_change` | 큰 동전이 작은 동전의 배수가 아닌 단위(예: 500, 400, 100원)에서는 최소 개수를 보장하지 않습니다. |
-
-여러 입력으로 확인한 예제는 정렬 8개, 최단 경로 3개, N-퀸, 부분집합의 합, 계단 오르기, LCS, 조약돌 2개, 크루스칼, 프림입니다. 무작위 입력이나 모든 경우를 나열한 답과 비교했고, 다른 결과가 나온 것은 위 표에 적은 가정을 벗어난 입력뿐이었습니다.
-
+[출력과 링크를 다시 검사하는 방법](../tests/README.md)

@@ -1,4 +1,5 @@
 // 1046. Last Stone Weight
+// 두 돌의 무게가 같으면 둘 다 사라집니다. 무게 0인 돌을 다시 넣을 필요가 없습니다.
 import java.util.Collections;
 import java.util.PriorityQueue;
 

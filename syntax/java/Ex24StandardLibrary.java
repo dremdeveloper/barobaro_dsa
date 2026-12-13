@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 24 표준 라이브러리 자료구조 - ArrayDeque 스택과 큐, PriorityQueue, HashMap과 TreeMap, HashSet, 인접 리스트, 이진 탐색
+ * 1, 3, 2를 넣은 뒤 스택과 큐에서 각각 어떤 값이 먼저 나올지 생각해 보세요.
  */
 import java.util.ArrayDeque;
 import java.util.ArrayList;

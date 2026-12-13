@@ -1,3 +1,5 @@
+[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/03장_배열의_활용/README.md)
+
 # 88. Merge Sorted Array
 
 Easy, [LeetCode 문제](https://leetcode.com/problems/merge-sorted-array/)
@@ -10,7 +12,7 @@ Easy, [LeetCode 문제](https://leetcode.com/problems/merge-sorted-array/)
 
 `nums1 = [1, 2, 3, 0, 0, 0]`, `nums2 = [2, 5, 6]`이면 `nums1`은 `[1, 2, 2, 3, 5, 6]`이 됩니다.
 
-## 파일
+## 풀이가 필요할 때
 
 - [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
 - [solution.c](solution.c): C 풀이

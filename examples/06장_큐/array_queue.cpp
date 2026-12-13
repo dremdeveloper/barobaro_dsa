@@ -1,3 +1,4 @@
+// 06.2  앞에서 값을 꺼내도 뒤쪽 위치는 그대로입니다. 배열 끝에 닿으면 앞에 빈칸이 있어도 넣지 못합니다.
 // array_queue.c를 C++로 옮긴 코드입니다.
 #include <iostream>
 
@@ -52,7 +53,7 @@ int dequeue(Queue *q) {
 
 int main() {
     Queue q;
-    // ❶ 큐를 초기화 하는 부분
+    // ❶ 큐를 초기화합니다
     initQueue(&q);
 
     // ❷ enqueue 동작 확인

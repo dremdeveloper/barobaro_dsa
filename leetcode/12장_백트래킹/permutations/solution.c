@@ -1,4 +1,5 @@
 /* 46. Permutations */
+// 한 자리를 정할 때마다 사용 표시를 합니다. 다른 순서를 시도하려면 돌아올 때 그 표시를 지워야 합니다.
 #include <stdbool.h>
 #include <stdlib.h>
 #include <string.h>

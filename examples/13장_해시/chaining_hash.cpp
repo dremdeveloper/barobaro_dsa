@@ -1,3 +1,4 @@
+// 13.3  10, 17, 24를 7로 나누면 나머지가 모두 3입니다. 같은 칸에서 17까지 몇 노드를 볼까요?
 // chaining_hash.c를 C++로 옮긴 코드입니다. 노드는 malloc 대신 new로 만들고 delete로 해제합니다.
 #include <iostream>
 

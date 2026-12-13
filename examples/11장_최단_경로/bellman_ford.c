@@ -1,3 +1,5 @@
+// 11.3  3에서 1로 가는 비용은 -8입니다. 한 번 훑은 뒤에도 더 짧은 길이 뒤늦게 발견될 수 있습니다.
+
 #include <stdio.h>
 #include <stdbool.h>
 
@@ -11,7 +13,7 @@ typedef struct
     int adj[MAX][MAX];
 } Graph;
 
-// ❶ 그래프, 최단 거리 배열, 이전 정점 배열은 전역변수로 선언한다.
+// ❶ 그래프, 최단 거리 배열, 이전 정점 배열은 전역 변수로 선언한다.
 Graph g;
 int dist[MAX];
 int prev[MAX];
@@ -27,7 +29,10 @@ int main(void)
     int n, e;
     int start;
 
-    scanf("%d %d", &n, &e);
+    if (scanf("%d %d", &n, &e) != 2) {
+        fprintf(stderr, "입력이 부족하거나 형식이 다릅니다. 같은 이름의 .in 파일을 확인하세요.\n");
+        return 1;
+    }
 
     if (n <= 0 || n > MAX)
     {
@@ -42,7 +47,10 @@ int main(void)
     {
         int u, v, w;
 
-        scanf("%d %d %d", &u, &v, &w);
+        if (scanf("%d %d %d", &u, &v, &w) != 3) {
+            fprintf(stderr, "입력이 부족하거나 형식이 다릅니다. 같은 이름의 .in 파일을 확인하세요.\n");
+            return 1;
+        }
 
         if (u < 0 || u >= n || v < 0 || v >= n)
         {
@@ -53,7 +61,10 @@ int main(void)
         addEdge(u, v, w);
     }
 
-    scanf("%d", &start);
+    if (scanf("%d", &start) != 1) {
+        fprintf(stderr, "입력이 부족하거나 형식이 다릅니다. 같은 이름의 .in 파일을 확인하세요.\n");
+        return 1;
+    }
 
     if (start < 0 || start >= n)
     {

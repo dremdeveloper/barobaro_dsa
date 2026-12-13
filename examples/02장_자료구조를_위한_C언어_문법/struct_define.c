@@ -1,3 +1,5 @@
+// 02.3  화면에 아무것도 나오지 않아도 괜찮습니다. 학생 한 명을 담는 자료형을 선언하는 예제입니다.
+
 // ❶ 구조체 정의와 변수 선언을 분리
 struct Student1 { int id; double score; };
 struct Student1 s1;

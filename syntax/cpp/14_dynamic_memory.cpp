@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 14 동적 메모리 할당 - new와 delete, new[]와 delete[], 값 초기화, unique_ptr
+ * 노드 하나를 더 만들었다고 생각해 보세요. 마지막으로 그 노드를 가리키는 곳은 어디인가요?
  */
 #include <iostream>
 #include <memory>

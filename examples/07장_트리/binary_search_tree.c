@@ -1,3 +1,5 @@
+// 07.4  40을 찾을 때 50에서는 왼쪽으로, 30에서는 오른쪽으로 갑니다. 70 쪽은 보지 않아도 됩니다.
+
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -11,6 +13,10 @@ typedef struct Node {
 // ❷ 새 노드 생성
 Node* createNode(int key) {
     Node* node = (Node*)malloc(sizeof(Node));
+    if (node == NULL) {
+        fprintf(stderr, "노드를 만들 메모리가 부족합니다.\n");
+        exit(EXIT_FAILURE);
+    }
     node->key = key;
     node->left = NULL;
     node->right = NULL;
@@ -54,7 +60,15 @@ void inOrder(Node* root) {
     }
 }
 
-int main() {
+// 자식을 먼저 해제해야 부모가 가진 두 주소를 끝까지 쓸 수 있습니다.
+static void freeTree(Node *node) {
+    if (node == NULL) return;
+    freeTree(node->left);
+    freeTree(node->right);
+    free(node);
+}
+
+int main(void) {
     Node* root = NULL;
 
     // 데이터 삽입
@@ -78,5 +92,6 @@ int main() {
     else
         printf("탐색 결과 : %d가 트리에 없습니다.\n", target);
 
+    freeTree(root);
     return 0;
 }

@@ -1,3 +1,5 @@
+// 11.2  음이 아닌 가중치만 씁니다. 0에서 1로 바로 가면 4, 3번을 거쳐 가면 2 + 1입니다.
+
 #include <stdio.h>
 #include <stdbool.h>
 
@@ -31,18 +33,39 @@ int main(void)
     int u, v, w;
     int start;
 
-    scanf("%d %d", &n, &m);
+    if (scanf("%d %d", &n, &m) != 2) {
+        fprintf(stderr, "입력이 부족하거나 형식이 다릅니다. 같은 이름의 .in 파일을 확인하세요.\n");
+        return 1;
+    }
 
+    if (n < 1 || n > MAX || m < 0) {
+        fprintf(stderr, "정점 수는 1~%d, 간선 수는 0 이상이어야 합니다.\n", MAX);
+        return 1;
+    }
     initGraph(n);
 
     for (int i = 0; i < m; i++)
     {
-        scanf("%d %d %d", &u, &v, &w);
+        if (scanf("%d %d %d", &u, &v, &w) != 3) {
+            fprintf(stderr, "입력이 부족하거나 형식이 다릅니다. 같은 이름의 .in 파일을 확인하세요.\n");
+            return 1;
+        }
+        if (u < 0 || u >= n || v < 0 || v >= n || w < 0 || w >= INF) {
+            fprintf(stderr, "정점 번호 또는 가중치를 확인하세요. 다익스트라에서는 음의 가중치를 쓸 수 없습니다.\n");
+            return 1;
+        }
         addEdge(u, v, w);
     }
 
-    scanf("%d", &start);
+    if (scanf("%d", &start) != 1) {
+        fprintf(stderr, "입력이 부족하거나 형식이 다릅니다. 같은 이름의 .in 파일을 확인하세요.\n");
+        return 1;
+    }
 
+    if (start < 0 || start >= n) {
+        fprintf(stderr, "시작 정점은 0부터 %d까지입니다.\n", n - 1);
+        return 1;
+    }
     dijkstra(start);
     printResult(start);
 

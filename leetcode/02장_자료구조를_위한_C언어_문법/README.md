@@ -1,4 +1,6 @@
-# 02장_자료구조를_위한_C언어_문법
+[전체 목차](../../README.md) / [LeetCode](../README.md) / 02장　 ·　 [책 예제](../../examples/02장_자료구조를_위한_C언어_문법/README.md) · [책 실전 문제](../../practice/02장_자료구조를_위한_C언어_문법/README.md)
+
+# 02장 자료구조를 위한 C언어 문법
 
 자료구조 코드에 자주 나오는 C 문법을 LeetCode 문제로 연습합니다.
 
@@ -6,7 +8,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
 |---|---|---|---|---|
 | 1 | [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | LeetCode C에서 배열을 돌려줄 때 쓰는 `malloc`과 `returnSize` 모양을 익힙니다. 이후 장의 문제 대부분이 이 모양입니다. | [열기](running_sum_of_1d_array/) |
 | 2 | [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | 포인터 두 개를 양 끝에 두고 값을 바꿉니다. 포인터 연산과 두 값 바꾸기를 한 번에 연습합니다. | [열기](reverse_string/) |

@@ -1,3 +1,4 @@
+// 03.3  계수와 지수를 한 쌍으로 묶었습니다. 항을 한 칸 옮겨도 둘이 함께 따라갑니다.
 // term_struct_array.c를 Java로 옮긴 코드입니다. 구조체 대신 클래스를 씁니다.
 public class TermStructArray {
     // ❶ 항 하나를 나타내는 클래스

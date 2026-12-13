@@ -1,3 +1,4 @@
+# 14.2  마지막에 한 칸 왔다면 출발은 바로 아래 계단, 두 칸 왔다면 그 아래 계단입니다.
 # climb_stairs.c를 Python으로 옮긴 코드입니다. Python의 정수는 크기 제한이 없어서 long long 걱정이 없습니다.
 import sys
 

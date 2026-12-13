@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 05 입력과 출력 - BufferedReader와 StringTokenizer, 문자열을 숫자로, StringBuilder로 모아서 출력, 서식
+ * 입력 예의 첫 줄은 숫자의 개수입니다. 두 번째 줄의 숫자 수와 맞춰 보세요.
  */
 import java.io.BufferedReader;
 import java.io.IOException;

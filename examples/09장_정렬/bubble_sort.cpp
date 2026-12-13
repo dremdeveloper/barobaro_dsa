@@ -1,3 +1,4 @@
+// 09.2  한 바퀴 동안 한 번도 바꾸지 않았다면 모든 이웃이 이미 순서대로 놓여 있습니다.
 // bubble_sort.c를 C++로 옮긴 코드입니다.
 #include <iostream>
 #include <utility>  // swap

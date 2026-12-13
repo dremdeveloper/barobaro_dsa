@@ -1,3 +1,4 @@
+// 05.2  맨 앞 노드가 스택의 꼭대기입니다. 3을 꺼내면 다음 노드인 1이 새 꼭대기가 됩니다.
 // linked_list_stack.c를 Java로 옮긴 코드입니다. free 대신 가비지 컬렉터가 꺼낸 노드를 정리합니다.
 public class LinkedListStack {
     // ❶ 노드 클래스 정의

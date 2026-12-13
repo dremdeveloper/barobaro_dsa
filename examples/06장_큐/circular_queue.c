@@ -1,3 +1,5 @@
+// 06.3  rear는 다음에 쓸 칸입니다. 한 칸을 비워 두어 두 위치가 같으면 언제나 빈 큐로 해석합니다.
+
 #include <stdio.h>
 #include <stdlib.h>
 #define MAX_SIZE 100
@@ -60,7 +62,7 @@ int main() {
     printf("Dequeued: %d\n", dequeue(&q));
     printf("Dequeued: %d\n", dequeue(&q));
 
-    // 큐가 비어있을 때 테스트
+    // 큐가 비어 있을 때 테스트
     printf("Dequeued: %d\n", dequeue(&q));
 
     return 0;

@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 20 제네릭 - 제네릭 클래스로 만든 스택, 제네릭 메서드와 Comparable, 기본형 대신 래퍼 클래스
+ * 정수를 문자열로 바꾸더라도 그대로 쓸 수 있는 부분을 찾아보세요.
  */
 import java.util.ArrayList;
 import java.util.List;

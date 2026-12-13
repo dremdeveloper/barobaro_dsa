@@ -1,3 +1,5 @@
+// 10.2  0의 이웃으로 1을 먼저 넣었는데 2가 먼저 나옵니다. 새 노드를 붙이는 위치를 찾아보세요.
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdbool.h>

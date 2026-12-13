@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 06 함수 기초 - 정의와 반환값, 함수 원형, 오버로딩, 기본 인자, static 지역 변수
+ * 함수가 돌려준 값과 함수 안에서만 쓰는 변수의 값을 구별해 보세요.
  */
 #include <iostream>
 #include <string>

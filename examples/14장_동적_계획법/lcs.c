@@ -1,3 +1,5 @@
+// 14.4  두 문자열에서 A, B, D를 차례로 찾아보세요. 중간의 글자를 건너뛰어도 순서가 맞으면 됩니다.
+
 #include <stdio.h>
 #include <string.h>
 

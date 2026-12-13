@@ -1,5 +1,6 @@
 # Author : 박경록
 # Topic  : 17 비교 함수와 정렬 - 함수도 값, key 함수, 여러 기준으로 정렬, cmp_to_key
+# 점수가 같은 두 사람의 순서를 무엇으로 정할지 먼저 생각해 보세요.
 
 from functools import cmp_to_key
 

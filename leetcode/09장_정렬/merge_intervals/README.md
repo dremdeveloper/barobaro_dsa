@@ -1,3 +1,5 @@
+[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/09장_정렬/README.md)
+
 # 56. Merge Intervals
 
 Medium, [LeetCode 문제](https://leetcode.com/problems/merge-intervals/)
@@ -10,7 +12,7 @@ Medium, [LeetCode 문제](https://leetcode.com/problems/merge-intervals/)
 
 `[1, 4]`와 `[4, 5]`처럼 끝점이 맞닿아도 겹친 것으로 봅니다.
 
-## 파일
+## 풀이가 필요할 때
 
 - [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
 - [solution.c](solution.c): C 풀이

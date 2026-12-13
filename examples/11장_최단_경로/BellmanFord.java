@@ -1,3 +1,4 @@
+// 11.3  3에서 1로 가는 비용은 -8입니다. 한 번 훑은 뒤에도 더 짧은 길이 뒤늦게 발견될 수 있습니다.
 // bellman_ford.c를 Java로 옮긴 코드입니다. 입력은 표준 입력에서 공백으로 나눈 정수를 차례로 읽습니다.
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -14,7 +15,7 @@ public class BellmanFord {
         int[][] adj = new int[MAX][MAX];
     }
 
-    // ❶ 그래프, 최단 거리 배열, 이전 정점 배열은 전역변수처럼 static 필드로 선언한다.
+    // ❶ 그래프, 최단 거리 배열, 이전 정점 배열은 전역 변수처럼 static 필드로 선언한다.
     static Graph g = new Graph();
     static int[] dist = new int[MAX];
     static int[] prev = new int[MAX];

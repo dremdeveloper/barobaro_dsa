@@ -1,4 +1,5 @@
 /* 322. Coin Change */
+// 0원을 만드는 데 필요한 동전은 0개입니다. 만들 수 없는 금액은 0과 구별합니다.
 #include <stdlib.h>
 
 int coinChange(int* coins, int coinsSize, int amount) {

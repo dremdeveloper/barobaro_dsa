@@ -1,3 +1,5 @@
+// 03.3  계수와 지수를 한 쌍으로 묶었습니다. 항을 한 칸 옮겨도 둘이 함께 따라갑니다.
+
 #include <stdio.h>
 
 #define MAX_TERMS 10

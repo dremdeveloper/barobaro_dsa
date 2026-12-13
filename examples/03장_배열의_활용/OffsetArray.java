@@ -1,3 +1,4 @@
+// 03.1  맨 윗줄에서 위로 한 칸 가면 행 번호가 -1입니다. 이웃을 읽기 전에 어느 방향이 밖인지 확인합니다.
 // offset_array.c를 Java로 옮긴 코드입니다.
 public class OffsetArray {
     static final int GRID_SIZE = 5;
@@ -33,7 +34,7 @@ public class OffsetArray {
         System.out.println("Dir  Offset    Next     Check");
         System.out.println("----------------------------------");
 
-        // ❹ 현재좌표 기준 주변 8방향을 순회
+        // ❹ 현재 좌표 기준 주변 8방향을 순회
         for (int i = 0; i < DIR_COUNT; i++) {
             int ny = cur.y + dy[i];
             int nx = cur.x + dx[i];

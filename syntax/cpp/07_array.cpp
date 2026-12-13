@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 07 배열 - C 배열, std::array, at()으로 범위 검사, vector 중간에 끼워 넣는 비용
+ * 다섯 칸 중 두 번째 자리에 새 수를 끼우려면 몇 개를 밀어야 할까요?
  */
 #include <array>
 #include <iostream>

@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 21 반복자와 순회 - begin과 end, find가 돌려주는 end, 거꾸로 순회, 순회하며 지우기, vector와 list의 같은 순회
+ * 순회 중에 지금 보는 원소를 지운다면 다음에는 어느 원소를 볼까요?
  */
 #include <algorithm>
 #include <iostream>

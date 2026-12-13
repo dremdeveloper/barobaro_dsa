@@ -1,3 +1,4 @@
+// 13.2  0 이상의 키를 사용합니다. 서로 다른 키가 같은 칸을 고르면 나중 삽입은 실패합니다.
 // multiplication_hash.c를 C++로 옮긴 코드입니다.
 // 함수 이름 hash가 std::hash와 겹치지 않도록 using namespace std를 쓰지 않고 std::를 붙입니다.
 #include <iostream>

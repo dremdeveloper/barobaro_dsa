@@ -1,4 +1,6 @@
-# 12장_백트래킹
+[전체 목차](../../README.md) / [LeetCode](../README.md) / 12장　 ·　 [책 예제](../../examples/12장_백트래킹/README.md) · [책 실전 문제](../../practice/12장_백트래킹/README.md)
+
+# 12장 백트래킹
 
 백트래킹은 하나를 고르고, 나머지를 재귀로 정한 뒤, 고른 것을 되돌리는 과정을 반복해 가능한 경우를 모두 만드는 방법입니다.
 
@@ -6,7 +8,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
 |---|---|---|---|---|
 | 1 | [78. Subsets](https://leetcode.com/problems/subsets/) | Medium | 백트래킹의 기본 틀만으로 풀립니다. 결과에 복사본을 넣어야 하는 이유를 여기서 확인합니다. | [열기](subsets/) |
 | 2 | [46. Permutations](https://leetcode.com/problems/permutations/) | Medium | 순서가 다르면 다른 답이 되는 경우입니다. `used` 배열로 쓴 값을 표시하고 되돌리는 연습을 합니다. | [열기](permutations/) |

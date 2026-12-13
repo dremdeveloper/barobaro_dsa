@@ -1,5 +1,6 @@
+// 07.4  40을 찾을 때 50에서는 왼쪽으로, 30에서는 오른쪽으로 갑니다. 70 쪽은 보지 않아도 됩니다.
 // binary_search_tree.c를 C++로 옮긴 코드입니다. malloc 대신 new를 씁니다.
-// C 원본은 프로그램이 끝날 때 트리를 해제하지 않습니다. 여기서는 freeTree를 더해 main 끝에서 해제합니다.
+// C와 마찬가지로 순회를 마치고 freeTree에서 자식부터 해제합니다.
 #include <iostream>
 
 using namespace std;
@@ -53,7 +54,7 @@ void inOrder(Node *root) {
     }
 }
 
-// 자식 노드부터 차례로 해제 (C 원본에는 없는 함수)
+// 자식 노드부터 차례로 해제
 void freeTree(Node *node) {
     if (node == nullptr) return;
     freeTree(node->left);

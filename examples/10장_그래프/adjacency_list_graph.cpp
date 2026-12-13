@@ -1,3 +1,4 @@
+// 10.2  0의 이웃으로 1을 먼저 넣었는데 2가 먼저 나옵니다. 새 노드를 붙이는 위치를 찾아보세요.
 // adjacency_list_graph.c를 C++로 옮긴 코드입니다. 노드는 malloc 대신 new로 만들고 delete로 해제합니다.
 #include <iostream>
 

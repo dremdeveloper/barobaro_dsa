@@ -1,4 +1,6 @@
-# 13장_해시
+[전체 목차](../../README.md) / [LeetCode](../README.md) / 13장　 ·　 [책 예제](../../examples/13장_해시/README.md) · [책 실전 문제](../../practice/13장_해시/README.md)
+
+# 13장 해시
 
 해시는 "이 값을 본 적이 있는가", "이 키에 붙은 값은 무엇인가"를 평균 O(1)로 답하게 해 주는 자료구조입니다.
 
@@ -6,7 +8,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
 |---|---|---|---|---|
 | 1 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | 해시로 짝을 찾는 가장 유명한 문제입니다. 짝을 먼저 찾고 나서 자기를 넣는 순서가 왜 중요한지 확인합니다. | [열기](two_sum/) |
 | 2 | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | 해시 집합 하나로 끝나는 문제입니다. 정렬 풀이와 시간, 공간을 비교해 보기 좋습니다. | [열기](contains_duplicate/) |

@@ -1,4 +1,6 @@
-# 03장_배열의_활용
+[전체 목차](../../README.md) / [LeetCode](../README.md) / 03장　 ·　 [책 예제](../../examples/03장_배열의_활용/README.md) · [책 실전 문제](../../practice/03장_배열의_활용/README.md)
+
+# 03장 배열의 활용
 
 배열 안에서 값을 옮기고 바꾸는 문제를 풉니다.
 
@@ -6,7 +8,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
 |---|---|---|---|---|
 | 1 | [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | 정렬된 두 배열을 합치는 병합을 배열 뒤쪽부터 채웁니다. 앞에서부터 채우면 값을 덮어쓰는 이유를 직접 확인할 수 있습니다. | [열기](merge_sorted_array/) |
 | 2 | [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | 배열 회전을 뒤집기 세 번으로 바꿔 생각합니다. k가 길이보다 큰 경우처럼 인덱스 범위를 따지는 연습이 됩니다. | [열기](rotate_array/) |

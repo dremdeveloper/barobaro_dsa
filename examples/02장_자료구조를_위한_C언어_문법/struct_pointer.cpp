@@ -1,3 +1,4 @@
+// 02.3  함수가 끝나도 90점이 남습니다. 앞의 값 전달 예제에서 30이 그대로였던 이유와 비교해 보세요.
 // struct_pointer.c를 C++로 옮긴 코드입니다.
 #include <cstdio>
 #include <string>

@@ -1,4 +1,6 @@
-# 05장_스택
+[전체 목차](../../README.md) / [LeetCode](../README.md) / 05장　 ·　 [책 예제](../../examples/05장_스택/README.md) · [책 실전 문제](../../practice/05장_스택/README.md)
+
+# 05장 스택
 
 "가장 최근에 넣은 것을 먼저 꺼낸다"는 성질이 풀이의 핵심이 되는 문제를 풉니다.
 
@@ -6,7 +8,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
 |---|---|---|---|---|
 | 1 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | 스택 활용의 첫 문제입니다. false가 되는 세 가지 경우를 모두 챙기는 연습이 됩니다. | [열기](valid_parentheses/) |
 | 2 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | 스택 칸마다 최솟값을 같이 저장해 모든 연산을 O(1)로 만듭니다. C로 스택 구조체를 직접 설계해 봅니다. | [열기](min_stack/) |

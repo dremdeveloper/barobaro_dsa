@@ -1,4 +1,5 @@
 // 912. Sort an Array (병합 정렬)
+// 둘로 나누던 배열의 길이가 1이 되면 이미 정렬된 상태입니다. 이제 두 묶음을 합칩니다.
 class Solution {
     public int[] sortArray(int[] nums) {
         mergeSort(nums, new int[nums.length], 0, nums.length - 1);

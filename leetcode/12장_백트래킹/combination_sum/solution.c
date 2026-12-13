@@ -1,4 +1,5 @@
 /* 39. Combination Sum */
+// 같은 수를 또 골라도 됩니다. 다음 후보를 방금 고른 위치부터 보면 순서만 다른 답도 막을 수 있습니다.
 #include <stdlib.h>
 #include <string.h>
 

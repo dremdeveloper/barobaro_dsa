@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 22 오류 처리와 assert - throw와 try-catch-finally, 예외를 던지는 메서드와 null을 돌려주는 메서드, 숫자 변환 예외, assert
+ * 스택이 비었다는 신호와 꺼낸 값 0을 어떻게 구별할까요?
  */
 import java.util.ArrayDeque;
 import java.util.Deque;

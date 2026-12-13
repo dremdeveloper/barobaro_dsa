@@ -1,4 +1,5 @@
 /* 1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance (플로이드-워셜) */
+// 같은 수의 도시를 갈 수 있다면 번호가 더 큰 도시를 남깁니다. 자기 자신은 제외합니다.
 
 #define MAX_N 100
 #define INF 100000000   /* 가장 긴 경로(99 × 10^4)보다 크고, 두 번 더해도 int 범위 안입니다. */

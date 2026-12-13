@@ -1,3 +1,5 @@
+[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/06장_큐/README.md)
+
 # 933. Number of Recent Calls
 
 Easy, [LeetCode 문제](https://leetcode.com/problems/number-of-recent-calls/)
@@ -10,7 +12,7 @@ Easy, [LeetCode 문제](https://leetcode.com/problems/number-of-recent-calls/)
 
 `ping(1)`, `ping(100)`, `ping(3001)`, `ping(3002)`를 차례로 부르면 1, 2, 3, 3이 나옵니다. 마지막 호출에서는 구간이 `[2, 3002]`라서 1에 들어온 요청이 빠집니다.
 
-## 파일
+## 풀이가 필요할 때
 
 - [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
 - [solution.c](solution.c): C 풀이

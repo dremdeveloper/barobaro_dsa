@@ -1,3 +1,4 @@
+# 15.4  무게 10을 담은 뒤 남은 30만큼 다음 물건을 자릅니다. 가치 120의 4분의 3을 얻게 됩니다.
 # fractional_knapsack.c를 Python으로 옮긴 코드입니다. qsort 대신 리스트의 sort와 key 함수를 씁니다.
 from dataclasses import dataclass
 

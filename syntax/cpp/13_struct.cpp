@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 13 구조체와 클래스 - 생성자, 멤버 함수, struct와 class의 차이, 노드 구조체
+ * 연결 리스트의 노드에서 값과 다음 노드로 가는 연결을 각각 찾아보세요.
  */
 #include <iostream>
 #include <string>

@@ -1,3 +1,5 @@
+// 11.4  2에서 1까지의 경로를 따라가 보세요. 3과 0을 지나면 비용은 1 + 2 + 5입니다.
+
 #include <stdio.h>
 #include <stdbool.h>
 
@@ -29,7 +31,10 @@ int main(void)
     int u, v, w;
     int start, end;
 
-    scanf("%d %d", &n, &e);
+    if (scanf("%d %d", &n, &e) != 2) {
+        fprintf(stderr, "입력이 부족하거나 형식이 다릅니다. 같은 이름의 .in 파일을 확인하세요.\n");
+        return 1;
+    }
 
     if (n <= 0 || n > MAX)
     {
@@ -41,7 +46,10 @@ int main(void)
 
     for (int i = 0; i < e; i++)
     {
-        scanf("%d %d %d", &u, &v, &w);
+        if (scanf("%d %d %d", &u, &v, &w) != 3) {
+            fprintf(stderr, "입력이 부족하거나 형식이 다릅니다. 같은 이름의 .in 파일을 확인하세요.\n");
+            return 1;
+        }
 
         if (u < 0 || u >= n || v < 0 || v >= n)
         {
@@ -61,7 +69,10 @@ int main(void)
 
     printDist();
 
-    scanf("%d %d", &start, &end);
+    if (scanf("%d %d", &start, &end) != 2) {
+        fprintf(stderr, "입력이 부족하거나 형식이 다릅니다. 같은 이름의 .in 파일을 확인하세요.\n");
+        return 1;
+    }
 
     if (start < 0 || start >= n || end < 0 || end >= n)
     {

@@ -1,4 +1,6 @@
-# 08장_우선순위_큐와_힙
+[전체 목차](../../README.md) / [LeetCode](../README.md) / 08장　 ·　 [책 예제](../../examples/08장_우선순위_큐와_힙/README.md) · [책 실전 문제](../../practice/08장_우선순위_큐와_힙/README.md)
+
+# 08장 우선순위 큐와 힙
 
 "지금 가장 큰 값" 또는 "지금 가장 작은 값"을 계속 꺼내야 하는 문제를 힙으로 풉니다.
 
@@ -6,7 +8,7 @@ C 풀이는 표준 라이브러리에 힙이 없어서 배열로 힙을 직접 �
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 문제 요약 |
 |---|---|---|---|---|
 | 1 | [1046. Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Easy | 최대 힙에서 꺼내고 다시 넣기를 반복합니다. C로 넣기와 꺼내기를 직접 구현해 볼 수 있는 크기입니다. | [열기](last_stone_weight/) |
 | 2 | [703. Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | k번째로 큰 값을 구할 때 최대 힙이 아니라 크기 k인 최소 힙을 쓰는 이유를 익힙니다. | [열기](kth_largest_element_in_a_stream/) |

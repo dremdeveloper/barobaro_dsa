@@ -1,4 +1,5 @@
 // 56. Merge Intervals
+// 이 문제에서는 [1, 3]과 [3, 5]가 3을 공유하므로 한 구간으로 합칩니다.
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;

@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 17 비교 함수와 정렬 - Comparator, 람다, 기본형 배열 정렬, 뺄셈 비교의 함정, 안정 정렬
+ * 점수가 같은 두 사람의 순서를 무엇으로 정할지 먼저 생각해 보세요.
  */
 import java.util.ArrayList;
 import java.util.Arrays;

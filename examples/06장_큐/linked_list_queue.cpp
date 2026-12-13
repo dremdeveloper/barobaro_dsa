@@ -1,3 +1,4 @@
+// 06.4  마지막 30을 꺼낸 직후 앞과 뒤가 모두 비었는지 보세요. 다음 삽입은 다시 첫 삽입이 됩니다.
 // linked_list_queue.c를 C++로 옮긴 코드입니다. malloc과 free 대신 new와 delete를 씁니다.
 #include <iostream>
 

@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 21 반복자와 순회 - Iterator의 hasNext와 next, 순회 중 삭제와 ConcurrentModificationException, removeIf, Iterable 구현
+ * 순회 중에 지금 보는 원소를 지운다면 다음에는 어느 원소를 볼까요?
  */
 import java.util.ArrayList;
 import java.util.ConcurrentModificationException;

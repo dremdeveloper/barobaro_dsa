@@ -1,3 +1,4 @@
+// 14.2  마지막에 한 칸 왔다면 출발은 바로 아래 계단, 두 칸 왔다면 그 아래 계단입니다.
 // climb_stairs.c를 Java로 옮긴 코드입니다. long long은 Java의 long(64비트)으로 옮깁니다.
 import java.util.Scanner;
 

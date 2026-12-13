@@ -1,3 +1,4 @@
+// 10.2  0의 이웃으로 1을 먼저 넣었는데 2가 먼저 나옵니다. 새 노드를 붙이는 위치를 찾아보세요.
 // adjacency_list_graph.c를 Java로 옮긴 코드입니다. 노드 해제는 가비지 컬렉터가 맡으므로 freeGraph가 없습니다.
 public class AdjacencyListGraph {
     static final int MAX = 100;

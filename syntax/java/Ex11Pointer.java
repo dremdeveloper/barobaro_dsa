@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 11 포인터와 참조 - 기본형과 참조형, 같은 객체를 가리키는 두 변수, null, == 와 equals
+ * 이름이 둘이면 실제로 저장된 대상도 둘인지 확인해 보세요.
  */
 import java.util.Arrays;
 

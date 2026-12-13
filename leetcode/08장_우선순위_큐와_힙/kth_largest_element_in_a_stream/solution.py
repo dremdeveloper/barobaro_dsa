@@ -1,4 +1,5 @@
 # 703. Kth Largest Element in a Stream
+# 상위 k개만 남겨 두면 그중 가장 작은 값이 지금의 k번째로 큰 값입니다.
 import heapq
 from typing import List
 

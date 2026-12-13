@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 04 반복문 - for와 범위 기반 for, while, break와 continue, size_t로 거꾸로 돌 때의 함정, 반복 횟수 세기
+ * 같은 반복문을 한 번 더 이어 쓸 때와 안에 넣을 때, 실행 횟수는 어떻게 달라질까요?
  */
 #include <iostream>
 #include <vector>

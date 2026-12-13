@@ -1,3 +1,4 @@
+// 06.4  마지막 30을 꺼낸 직후 앞과 뒤가 모두 비었는지 보세요. 다음 삽입은 다시 첫 삽입이 됩니다.
 // linked_list_queue.c를 Java로 옮긴 코드입니다. free 대신 가비지 컬렉터가 꺼낸 노드를 정리합니다.
 public class LinkedListQueue {
     // ❶ 노드 클래스 정의

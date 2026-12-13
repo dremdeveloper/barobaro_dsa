@@ -1,3 +1,5 @@
+// 07.2  루트 4에서 왼쪽, 다시 오른쪽으로 가면 3입니다. 자식이 없는 쪽은 어디인지 짚어 보세요.
+
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -11,6 +13,10 @@ typedef struct Node {
 // ❷ 새 노드를 만들고 자식 포인터를 NULL로 초기화
 Node* createNode(int key) {
     Node* node = (Node*)malloc(sizeof(Node));
+    if (node == NULL) {
+        fprintf(stderr, "노드를 만들 메모리가 부족합니다.\n");
+        exit(EXIT_FAILURE);
+    }
     node->key = key;
     node->left = NULL;
     node->right = NULL;

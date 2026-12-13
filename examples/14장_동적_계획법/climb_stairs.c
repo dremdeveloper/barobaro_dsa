@@ -1,3 +1,5 @@
+// 14.2  마지막에 한 칸 왔다면 출발은 바로 아래 계단, 두 칸 왔다면 그 아래 계단입니다.
+
 #include <stdio.h>
 
 #define MAX_STAIRS 50

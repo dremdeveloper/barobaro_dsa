@@ -1,8 +1,9 @@
 /* 912. Sort an Array (병합 정렬) */
+// 둘로 나누던 배열의 길이가 1이 되면 이미 정렬된 상태입니다. 이제 두 묶음을 합칩니다.
 #include <stdlib.h>
 #include <string.h>
 
-/* nums[left..right]를 정렬합니다. temp는 병합할 때 잠시 쓰는 배열입니다. */
+/* nums[left…right]를 정렬합니다. temp는 병합할 때 잠시 쓰는 배열입니다. */
 static void mergeSort(int *nums, int *temp, int left, int right) {
     if (left >= right) {
         return;

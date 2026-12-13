@@ -1,4 +1,5 @@
 # 88. Merge Sorted Array
+# 뒤쪽 빈칸부터 큰 값을 채우면 아직 읽지 않은 앞쪽 숫자를 덮어쓰지 않습니다.
 from typing import List
 
 

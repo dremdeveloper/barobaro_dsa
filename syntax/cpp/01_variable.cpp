@@ -1,6 +1,7 @@
 /*
  * Author : 박경록
  * Topic  : 01 변수와 자료형 - 기본 자료형, bool과 string, auto, 자료형의 범위, 실수 오차, static_cast
+ * 점수를 나눌 때 나눗셈 전과 후 중 언제 실수로 바꿔야 소수 부분이 남을까요?
  */
 #include <iomanip>
 #include <iostream>

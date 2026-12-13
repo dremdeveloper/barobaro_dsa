@@ -1,3 +1,5 @@
+[LeetCode](../../README.md) / [이 장의 세 문제](../README.md) · [책 예제](../../../examples/04장_연결_리스트/README.md)
+
 # 21. Merge Two Sorted Lists
 
 Easy, [LeetCode 문제](https://leetcode.com/problems/merge-two-sorted-lists/)
@@ -8,7 +10,7 @@ Easy, [LeetCode 문제](https://leetcode.com/problems/merge-two-sorted-lists/)
 
 두 리스트의 노드를 이어 붙여 정렬된 리스트 하나로 만들고, 그 head를 돌려줍니다. 새 노드를 만들지 않고 기존 노드의 `next`만 바꿉니다.
 
-## 파일
+## 풀이가 필요할 때
 
 - [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
 - [solution.c](solution.c): C 풀이

@@ -1,7 +1,8 @@
 /* 706. Design HashMap */
+// 1과 1010은 1009로 나눈 나머지가 같습니다. 같은 버킷 안에서 키를 다시 비교합니다.
 #include <stdlib.h>
 
-#define BUCKETS 1009    /* 소수로 잡으면 키가 버킷에 고르게 퍼집니다. */
+#define BUCKETS 1009    /* 키를 1009로 나눈 나머지를 버킷 번호로 씁니다. */
 
 typedef struct Entry {
     int key;
