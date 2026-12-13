@@ -1,4 +1,4 @@
-<img src="assets/cover.jpg" alt="바로바로 자료구조 알고리즘 C언어 편 표지" width="70" align="right">
+<img src="assets/cover.jpg" alt="바로바로 자료구조 알고리즘 C언어 편 표지" width="180" align="right">
 
 # 바로바로 자료구조 알고리즘 C언어 편
 
